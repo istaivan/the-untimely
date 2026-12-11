@@ -1,0 +1,38 @@
+{
+ "errors": [],
+ "dialogue": {
+  "self": "ok",
+  "speakers": 91,
+  "photo": 91,
+  "fallback": [],
+  "claudiaTile": 58,
+  "bands": {
+   "eyeY": 0.375,
+   "eyeDX": 0.115,
+   "eyeRX": 0.075,
+   "eyeRY": 0.028,
+   "mouthY": 0.538,
+   "mouthRX": 0.075,
+   "jaw": 0.025
+  }
+ },
+ "hud": [
+  {
+   "w": 58,
+   "tile": null,
+   "smooth": false
+  },
+  {
+   "w": 58,
+   "tile": null,
+   "smooth": false
+  },
+  {
+   "w": 58,
+   "tile": null,
+   "smooth": false
+  }
+ ],
+ "overlaid": [],
+ "ok": false
+}

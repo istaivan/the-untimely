@@ -1,0 +1,110 @@
+USER PREMISE:
+purpose the Transmedia JAM as the PREQUEL to Belated in DPS Phaser Projects on D:\
+show how the Aliens arrived and Evercookie's earlier life and also earlier events farther back to the Present time
+because 2026 is shown as spacefaring, we have to be in an alternate history where, spacefaring happened earlier
+so do HARRY TURTLEDOVE of this so we're 0.388 LY out from earth by 2026
+so: theres your MCGUFFIN another miscalculation like my 0.388 LY in Belated, use the accidentaly WRONG TIME
+because i didn't use like 2226 so we would realistically be out that far in the Oort by then but i accidentaly used today
+write Evercookie's predecessors and family into the weird Harry Turtledove world of this way we are spacefaring by 2026
+Use the real world in a hard-science way to show how it would happen, how is the Roman Empire different, but that and 50 other equal things to this
+sort of the way of Years and Rice and Salt but in an Accel rather than the way YRS is DECEL
+so take pivots where we WOULD have advanced but someone threw the tech away
+those are the ACCENTS
+but then EVERCOOKIE is like favored like the Atredies
+find out who the equivalent HARkonnens are in that setup
+triangulate based on Evercookie's existing plot in Belated, using the whole real world who are his opponents and WHY
+and then tell me per the Transmedia JAM Premise what the other things besides my Jam entry i need in another Art Form
+help pick out the source of the other Art Form and especially if it's one of my Music tracks other than legend of Jonathan Evercookie pick that as the SECOND song
+but legend of JE should be the first other media piece
+put those in OTHER-JAM-ELEMENTS.txt 
+i think an easy dunk in OTHER-ELEMENTS is we could make PDF's that look like D&D modules or Lore guides that are like the book of mazarbul pages for LotR
+that are part of it. we can prepare these in AI too. and be diverse but theyre PDFs and put them as DL's in the itch project
+
+and in all other ways write my game as a Prequel game along the lines of the user premise and the JAM premise.
+Use the usual DPS Phaser Games Pipleline. (web game initially UBT+WASM+polyitch+polyasset, 4 zips + EXE + promo folder must have the playthru 5min video)
+use my Doug Stoothoff mp3's in the C drive's desktop 320 for coby and ost-jam subfolders
+use MIDI's that are PD off the net but for THIS plot
+study the conversation history of all LLMs that ever worked on Belated and carefully do the inversion for the "early" game
+pick the appropriate title
+as usual use Mystic Adventures Text all the song lyrics and caustic humor in there and exedexes1 tweets as you can find them on twitter
+to form the plot and the funny jokes.
+Make it weave like you were doing star wars episode I-III to belateds IV-VI
+Genre should not be the same as Belated
+
+JAM PAGE URL:
+https://itch.io/jam/transmedia-jam-1
+BELOW is the Jam Page contents
+
+Skip to main content
+itch.ioitch.io logo
+Browse
+Developer Logs
+Jams
+Dashboard
+Feed99 new
+Community
+Search for games, jams, tags or creators
+
+
+exedexes1
+
+Transmedia Jam #1 : Humans versus AI
+Hosted by lapinchien · #TransmediaJam1
+55
+Joined
+43
+Entries
+OverviewSubmissionsCommunity23Submission feed
+Submissions open from November 30th 2026 at 4:00 PM to December 10th 2026 at 2:59 PM
+Submissions due in
+2
+days
+6
+hours
+23
+minutes
+10
+seconds
+or Leave jam
+
+⚡ [FR] Cliquez ici pour le musée virtuel et le règlement en français !⚡
+⚡ [EN] Click here for the virtual museum and the rules in English!⚡
+
+🌐 Transmedia Jam #1
+December 1st – December 10th, 2026
+
+Combine literature, text, games, audio, video, graphics, photos, or experimental media within a single universe.
+
+🤖 Theme: Humans VS AI
+The official theme for Edition #1 is Humans VS AI. Explore the tension, collaboration, coexistence, or clash between humanity and artificial intelligence.
+
+🚀 What is a Transmedia Project?
+Transmedia storytelling is the art of telling a story across multiple formats. All literary genres (fiction, poetry, crime, sci-fi, fantasy, essays, manifestos...) combined with other media are welcome:
+
+Game + Lore (extended storyverse)
+Text + External links (YouTube videos, ambient music, Imgur images...)
+PDF files / Digital Zines with embedded media
+Narrative text + Video trailer / Soundtrack
+🛠️ How to Participate? 
+OPTION 1 — You manage your participation on itch.io
+You create your itch.io account, set up your project page, and submit it directly to the jam between December 1st and December 10th, 2026.
+
+OPTION 2 — We handle your itch.io submission for you
+Don't want to use the itch.io interface? No problem! Send us your raw elements by email at litteratureunderground.com@gmail.com and we will create and publish the itch.io project page for you. (free, volunteer technical support)
+
+ANY QUEST IONS : Ask anything you want at litteratureunderground.com@gmail.com
+
+
+📜 Guidelines & Info
+Theme: Your project must incorporate the theme Humans VS AI.
+Text Length: Indicative limit of ~15,000 characters (flexible).
+Media & Content: You can create your own media OR link to public third-party content (e.g., ambient music) if it enhances your text.
+Languages: All languages are welcome! Projects can be submitted in any language.
+AI Policy 🤖: Generative AI tools are permitted in compliance with itch.io's terms of service. Please disclose usage in your project settings.
+Early Work & Existing Projects 🛠️: You are fully allowed to start working on your project before the submission period, or to submit a pre-existing project adapted for the Jam.
+Free & Inclusive: 100% free entry. Respect and kindness required in the community forum.
+🌟 Sample Projects
+Check out A Singular Day — a project blending narrative journals, videos, and archives.
+Dive into "The AI's Dream Cycle" [FORUM GAME] — a collective transmedia storyverse hosted on the Itch.io General Discussion Forums. It's an open, evolving narrative experiment where anyone passing by can co-write, drop fragments, and help shape the machine's dream. Jump in and add your voice to the loop!
+💬 Join the Discussion
+Use the Community tab above to introduce yourself, ask technical questions, or brainstorm ideas!

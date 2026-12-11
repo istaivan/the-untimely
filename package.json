@@ -1,0 +1,40 @@
+{
+  "name": "the-untimely",
+  "productName": "The Untimely",
+  "version": "1.23.0",
+  "description": "The Untimely: the prequel to The Belated. Turn-based prebuttal tactics across 2,300 years of an accelerated history. Transmedia Jam #1 (theme: Humans versus AI).",
+  "author": "Douglas P. Stoothoff",
+  "license": "UNLICENSED",
+  "private": true,
+  "type": "module",
+  "main": "desktop/main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win portable dir"
+  },
+  "devDependencies": {
+    "@electron/asar": "^3.4.1",
+    "electron": "^43.2.0",
+    "electron-builder": "^26.15.3",
+    "playwright-core": "^1.56.0"
+  },
+  "build": {
+    "appId": "com.stoothoff.theuntimely",
+    "productName": "The Untimely",
+    "copyright": "(c) 2026 Douglas P. Stoothoff",
+    "directories": { "output": "dist-desktop", "buildResources": "build" },
+    "files": [
+      "desktop/**",
+      "live/**",
+      "!live/polyitch/**/*.o",
+      "VERSION",
+      "package.json"
+    ],
+    "asar": true,
+    "win": { "target": ["portable", "dir"], "icon": "build/icon.ico", "requestedExecutionLevel": "asInvoker" },
+    "portable": { "artifactName": "TheUntimely-v${version}-win64.exe" }
+  }
+}
+
+
+

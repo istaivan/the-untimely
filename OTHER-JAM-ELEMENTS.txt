@@ -1,0 +1,122 @@
+OTHER-JAM-ELEMENTS.txt
+THE UNTIMELY — Transmedia Jam #1 (theme: HUMANS VS AI) — the pieces besides the game
+(c) 2026 Douglas P. Stoothoff · written 2026-12-08
+
+The jam asks for one universe told across several media ("Game + Lore", "PDF files / Digital Zines",
+"Narrative text + Video trailer / Soundtrack"). THE UNTIMELY is the game. These are the other media, in the
+order Douglas asked for: his own songs first (The Legend of Jonathan Evercookie FIRST, then a second song of
+his), then the PDFs, then the films. Every item below either exists already (the songs) or is built in this
+folder (the PDFs, the films). Nothing is uploaded by an agent: Douglas uploads.
+
+=======================================================================================================
+1. FIRST: THE SONG — "The Legend of Jonathan Evercookie" (Douglas P. Stoothoff, cat. 1138, 2026)
+=======================================================================================================
+   Spotify   https://open.spotify.com/track/3IPVx1C0ycJriAIPhGWiRH
+   Tidal     http://www.tidal.com/track/526467512
+   SoundCloud https://soundcloud.com/doug-stoothoff/the-legend-of-jonathan-evercookie
+   hearthis  https://hearthis.at/doug-stoothoff/1138doug-stoothoffthe-legend-of-jonathan-evercookie-v4/
+
+   WHY FIRST: it is the title character's own ballad, and the prequel is his family's story. Its lines are
+   in the game's world: "the laurels of Rome lay in the gutter / and the chuds picked them up with the nibs
+   of their pens" (Episode I is the Rome that did not throw its inventions away); "I would rather have
+   questions that can't be answered than answers that can't be questioned" (Felix the glassblower says it
+   on Capri); "there is this thing where people will place a crown upon your head, knowing that it comes
+   with no power" (what happens to Jonathan at the end: crowned the Reckoned One, powerless). Use it as the
+   itch page's first link and as the score of the last Historical File (DIRECTIVE 0.388).
+
+=======================================================================================================
+2. SECOND: THE SONG — "Then Hear It From The Universe" (Douglas P. Stoothoff, cat. 1118, 2026)
+=======================================================================================================
+   Spotify   https://open.spotify.com/track/4AFTL5n7qtY8vNOpvLehhV
+   SoundCloud https://soundcloud.com/doug-stoothoff/then-hear-it-from-the-universe
+   Tidal     http://www.tidal.com/track/511060033
+   Amazon    https://www.amazon.com/dp/B0GVB1LG7G?linkCode=osi&th=1&psc=1
+   Apple     https://geo.music.apple.com/us/album/then-hear-it-from-the-universe/1889238670?i=1889238671&app=music&ls=1
+   YouTube   https://www.youtube.com/watch?v=zOB1DE3lnT8
+   Bandcamp  https://dougstoothoff.bandcamp.com/track/then-hear-it-from-the-universe
+   hearthis  https://hearthis.at/doug-stoothoff/1118doug-stoothoffthen-hear-it-from-the-universe-v2-mastered-with-sunroof-at-100pct/
+
+   WHY THIS ONE (picked from Douglas's whole catalogue for the theme HUMANS VS AI and for this plot):
+   * the title is the plot: humanity does hear it from the universe, as a flickering lamp in 134 BC;
+   * it is the most Humans-versus-AI lyric in the notebooks: "you look like you drop common loot when
+     defeated / and I could probably simulate you on a commercial 4080" (the PROMPT says it in the game),
+     "we're hardening the discriminators the way the medievals folded steel" (an AI line wearing a
+     medieval sword: the whole alternate history in one couplet), "in a world that constantly
+     self-traumatizes about predictions of grey goo, no one sees what you see even if they see it too";
+   * "the world is not out to get you ... there are at most three to fifteen people out to get you" is
+     House Phoebus, the small house that has been throwing the future away for two thousand years.
+
+=======================================================================================================
+3. THIRD (Douglas's suggestion mid-build): "Pause The Rocks – Echoes Of The Grind" (cat. 1110, 2026)
+=======================================================================================================
+   Spotify   https://open.spotify.com/track/1bHwJYj4H4LlEKUuEHGZwB
+   SoundCloud https://soundcloud.com/doug-stoothoff/pause-the-rocks-v7-synth-final
+   Tidal     http://www.tidal.com/track/503438542
+   Amazon    https://music.amazon.com/tracks/B0GQSG2CSN/?ref=dm_ff_amazonmusic_3p
+   Apple     https://geo.music.apple.com/us/album/pause-the-rocks-echoes-of-the-grind-v7-synth-final/1881833019?i=1881833020&app=music&ls=1
+   Bandcamp  https://dougstoothoff.bandcamp.com/track/pause-the-rocks-echoes-of-the-grind-v7-synth-final
+   hearthis  https://hearthis.at/doug-stoothoff/1110doug-stoothoffpause-the-rocks-echoes-of-the-grind-v7-synth-final/
+
+   Douglas's own description: "a little current events piece on decel and the AI debate". It is the
+   decel half of the game's accel story, so it opens the prequel: the cold open THE FIRST PAUSE is its
+   caveman ("an ancient caveman who is long gone said we need to pause rocks until we can figure out
+   what's going on"), placed at Olduvai, where the hand axe really was made the same way for about a
+   million and a half years. House Phoebus traces its line to him. Its AI lines are in the game too:
+   "soul is stored in the markdown files" (the PROMPT, built from Gluck's diaries), "how's your interior
+   life going, is it complex and vibrant" (Jonathan asks the PROMPT), "a real human teacher can teach you
+   things that an app fundamentally never could" (a prebuttal).
+
+   Optional fourth for the page: "The Speed Of Dark" (cat. 1119) — https://open.spotify.com/track/2GLnRKiOW1765ZnwON3W8D
+   ("at least the propaganda of the past was better crafted"; "the horse looked at the carriage and said I drew this").
+
+=======================================================================================================
+4. THE GOODIES: six PDFs from inside the world (built: goodies/v0.70/, also inside the game's Archive)
+=======================================================================================================
+   Douglas: "PDF's that look like D&D modules or Lore guides that are like the book of mazarbul pages for
+   LotR ... be diverse ... put them as DL's in the itch project", built "from this borrowed things too".
+   Use the six finished copies in goodies/v0.70/itch-downloads/. Upload each as a separate itch download (they are small enough), in this order:
+
+   a. the-untimely-chronicle-of-the-ever-biscuit-v0_70.pdf      14 pp. THE BOOK-OF-MAZARBUL ONE.
+      The recovered leaves of the Evercookie family chronicle, one per Keeping, burned at the edges by the
+      game's own fire noise (THE CHRONICLER, Go), each in the hand that wrote it (Greek uncial in Rhodes,
+      a typewriter in 1949, a courier's log in 2001, the envelope in 2026), with an editor's red notes.
+   b. the-untimely-module-u1-the-serapeum-must-not-burn-v0_70.pdf  7 pp. THE MODULE ONE.
+      In the style of a 1980s tabletop adventure module (blue map, keyed rooms, stat blocks, NPCs with
+      portraits, new rules: Copies, the Evercookie Rule, Telegraphs, Prebuttal). No trademark used. Its
+      treasure appendix is the Reliquary: relics of Douglas's earlier games, as magic items.
+   c. the-untimely-accel-almanac-v0_70.pdf                      10 pp. THE LORE GUIDE.
+      All fifty Accents (ours vs. theirs, years, the science, the source), how Rome was different, and the
+      hard-science road to 0.388 light-years by 2026, with numbers computed by the game's kernels.
+   d. the-untimely-field-manual-hd-0388-v0_70.pdf                4 pp. THE DOSSIER. Page 4 is the Shipping Office carbon of the yellow receipt.
+      A Heliospheric Directorate manual, typewritten, stamped and redacted: House Phoebus' lineage, the
+      PROMPT's design (misaligned objective included), Directive 0.388, the files on the Untimely.
+   e. the-untimely-odometric-courtesy-v0_70.pdf                  3 pp. THE ALIEN ZINE. Page 3 translates the mark on the shipping receipt.
+      The Visitors' first-contact primer: the lamp, why they hurried, tally numerals, the annotated envelope.
+   f. the-untimely-reliquary-catalogue-v0_70.pdf                 9 pp. THE AUCTION CATALOGUE.
+      Forty-seven lots: every earlier DPS game kept as a relic, with its own art; the stemma and the
+      apparatus criticus of what this game borrowed.
+
+=======================================================================================================
+5. THE FILMS: a YouTube playlist (Douglas uploads)
+=======================================================================================================
+   a. The playthrough (about five minutes): promo/v0.70/TheUntimely_Gameplay - Itch GameJolt 1280 x 720.mp4
+   b. THE HISTORICAL FILES — cutscene films that stand to the game as Unfinished Tales stands to The
+      Silmarillion (Douglas's brief): archival fragments with an editor's caption card, rendered from the
+      game's own scenes. All seven are rendered in promo/v0.70/; set and order are in ROADMAP.md ("The Historical Files").
+   c. The three songs above, in that order, at the end of the playlist.
+
+=======================================================================================================
+6. THE TEXT ON THE PAGE (the jam's ~15,000-character text)
+=======================================================================================================
+   itch_description.txt holds the page text, inside the indicative limit, with the tools disclosed (the
+   jam's AI policy) and the links above. The sequel, THE BELATED, is linked as "what happens next".
+
+=======================================================================================================
+7. HOW IT IS ONE UNIVERSE (for the judges' first paragraph)
+=======================================================================================================
+   THE BELATED (All Tools Allowed #4) is what happens after 7 December 2026, 0.388 light-years out.
+   THE UNTIMELY is everything before: 2,300 years in which humanity was told the Visitors would arrive in
+   AD 2026 (it should have read 2226: a copyist dropped Σ, which is 200) and hurried, keeping copies of every
+   invention our world threw away, while an old house of forgetting fought it, and finally built an AI out
+   of a good man's sermons. The songs are what that world sounds like. The PDFs are papers from inside it.
+   The films are its archive. Humans versus AI is the family argument at the end of it.

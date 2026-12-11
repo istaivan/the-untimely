@@ -1,0 +1,102 @@
+[
+ {
+  "id": "counsel-refinement",
+  "text": "The utmost refinement of taste is the object aimed at, whereas anything like display is banished with religious horror.",
+  "carrier": "availle",
+  "whisper_heard": "The utmost refinement of taste is the object aimed at, whereas anything like display is banished with religious horror.",
+  "expected_text": "The utmost refinement of taste is the object aimed at, whereas anything like display is banished with religious horror.",
+  "false_friend_pass": true,
+  "seconds": 8.206,
+  "law": "alpha 0.9 clamp 1.4"
+ },
+ {
+  "id": "counsel-side-by-side",
+  "text": "Place the two ideas side by side, and we see that the ultimate idea is one and the same.",
+  "carrier": "availle",
+  "whisper_heard": "Place the two ideas side by side and we see that the ultimate idea is one and the same.",
+  "expected_text": "Place the two ideas side by side, and we see that the ultimate idea is one and the same.",
+  "false_friend_pass": true,
+  "seconds": 6.075,
+  "law": "alpha 0.9 clamp 1.4"
+ },
+ {
+  "id": "counsel-tea-room",
+  "text": "Before entering the quiet precincts of the tea-room, the company assembling to partake of the ceremony laid aside, together with their swords, the ferocity of the battlefield or the cares of government, there to find peace and friendship.",
+  "carrier": "availle",
+  "whisper_heard": "Before entering the quiet precincts of the Tea Room, the company assembling to partake of the ceremony laid aside, together with their swords, the ferocity of the battlefield or the cares of government, there to find peace and friendship.",
+  "expected_text": "Before entering the quiet precincts of the tea-room, the company assembling to partake of the ceremony laid aside, together with their swords, the ferocity of the battlefield or the cares of government, there to find peace and friendship.",
+  "false_friend_pass": true,
+  "seconds": 15.563,
+  "law": "alpha 0.9 clamp 1.4"
+ },
+ {
+  "id": "counsel-tender-feelings",
+  "text": "The cultivation of tender feelings breeds considerate regard for the sufferings of others.",
+  "carrier": "availle",
+  "whisper_heard": "The cultivation of tender feelings breeds considerate regard for the sufferings of others.",
+  "expected_text": "The cultivation of tender feelings breeds considerate regard for the sufferings of others.",
+  "false_friend_pass": true,
+  "seconds": 5.374,
+  "law": "alpha 0.9 clamp 1.4"
+ },
+ {
+  "id": "counsel-weep-rejoice",
+  "text": "Its requirement is that we should weep with those that weep and rejoice with those that rejoice.",
+  "carrier": "availle",
+  "whisper_heard": "Its requirement is that we should weep with those that weep and rejoice with those that rejoice.",
+  "expected_text": "Its requirement is that we should weep with those that weep and rejoice with those that rejoice.",
+  "false_friend_pass": true,
+  "seconds": 5.417,
+  "law": "alpha 0.9 clamp 1.4"
+ },
+ {
+  "id": "pres-balk-plans",
+  "text": "Thus, the highest form of generalship is to balk the enemy's plans.",
+  "carrier": "fogarty",
+  "whisper_heard": "Thus, the highest form of generalship is to balk the enemy's plans.",
+  "expected_text": "Thus, the highest form of generalship is to balk the enemy's plans.",
+  "false_friend_pass": true,
+  "seconds": 3.599,
+  "law": "alpha 0.9 clamp 1.4"
+ },
+ {
+  "id": "pres-know-enemy-know-yourself",
+  "text": "if you know the enemy and know yourself, you need not fear the result of a hundred battles.",
+  "carrier": "fogarty",
+  "whisper_heard": "If you know the enemy and know yourself, you need not fear the result of a hundred battles.",
+  "expected_text": "if you know the enemy and know yourself, you need not fear the result of a hundred battles.",
+  "false_friend_pass": true,
+  "seconds": 5.267,
+  "law": "alpha 0.9 clamp 1.4"
+ },
+ {
+  "id": "pres-shatter-not-so-good",
+  "text": "To shatter and destroy it is not so good.",
+  "carrier": "fogarty",
+  "whisper_heard": "To shatter and destroy it is not so good.",
+  "expected_text": "To shatter and destroy it is not so good.",
+  "false_friend_pass": true,
+  "seconds": 2.657,
+  "law": "alpha 0.9 clamp 1.4"
+ },
+ {
+  "id": "pres-supreme-excellence",
+  "text": "Supreme excellence consists in breaking the enemy's resistance without fighting.",
+  "carrier": "fogarty",
+  "whisper_heard": "Supreme excellence consists in breaking the enemy's resistance without fighting.",
+  "expected_text": "Supreme excellence consists in breaking the enemy's resistance without fighting.",
+  "false_friend_pass": true,
+  "seconds": 4.512,
+  "law": "alpha 0.9 clamp 1.4"
+ },
+ {
+  "id": "pres-whole-and-intact",
+  "text": "In the practical art of war, the best thing of all is to take the enemy's country whole and intact.",
+  "carrier": "fogarty",
+  "whisper_heard": "In the practical art of war, the best thing of all is to take the enemy's country whole and intact.",
+  "expected_text": "In the practical art of war, the best thing of all is to take the enemy's country whole and intact.",
+  "false_friend_pass": true,
+  "seconds": 5.297,
+  "law": "alpha 0.9 clamp 1.4"
+ }
+]

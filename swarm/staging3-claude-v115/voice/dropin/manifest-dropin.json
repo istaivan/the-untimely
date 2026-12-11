@@ -1,0 +1,226 @@
+[
+ {
+  "id": "jon-twa-25",
+  "text": "We agree that we are overworked and need rest.",
+  "whisper_heard": "We agree that we are overworked and need rest.",
+  "seconds": 3.903,
+  "f0_median_hz": 111.3,
+  "file": "tmb3_01.mp3",
+  "span": [
+   39.28,
+   42.82
+  ],
+  "toJonathan": 0.7377,
+  "toCarrier": 0.5665,
+  "sha256": "7f7fed38911fcffffec0b8646c5d0cf34a9e7d5274d93ca142b43fcf6cde3216",
+  "used_in_game": true
+ },
+ {
+  "id": "jon-twa-26",
+  "text": "A week on the Rolling Deep, George suggests the river.",
+  "whisper_heard": "A week on the Rolling Deep, George suggests the river.",
+  "seconds": 6.25,
+  "f0_median_hz": 131.6,
+  "file": "tmb3_01.mp3",
+  "span": [
+   44.52,
+   50.36
+  ],
+  "toJonathan": 0.7169,
+  "toCarrier": 0.7738,
+  "sha256": "a9e9c5a6f56ed91b8a60ca83016b5a10592202ab45a6a83e5e9381490732825b",
+  "used_in_game": false
+ },
+ {
+  "id": "jon-twa-27",
+  "text": "We were sitting in my room smoking and talking about how bad we were.",
+  "whisper_heard": "We were sitting in my room smoking and talking about how bad we were.",
+  "seconds": 4.766,
+  "f0_median_hz": 119.7,
+  "file": "tmb3_01.mp3",
+  "span": [
+   70.52,
+   74.9
+  ],
+  "toJonathan": 0.668,
+  "toCarrier": 0.5062,
+  "sha256": "519b0500c268b5f73b100692717ff528008b9f9885ab8abfb940de16f3ff5981",
+  "used_in_game": false
+ },
+ {
+  "id": "jon-twa-29",
+  "text": "We were all feeling seedy, and we were getting quite nervous about it.",
+  "whisper_heard": "We were all feeling seedy, and we were getting quite nervous about it.",
+  "seconds": 5.064,
+  "f0_median_hz": 122.1,
+  "file": "tmb3_01.mp3",
+  "span": [
+   79.6,
+   84.28
+  ],
+  "toJonathan": 0.7295,
+  "toCarrier": 0.5402,
+  "sha256": "e7717f3afad0f8cc19bbbb8b3c3792865c942fdfe7ad68bfb732d1a1cadaeb0a",
+  "used_in_game": true
+ },
+ {
+  "id": "jon-twa-30",
+  "text": "With me it was my liver that was out of order.",
+  "whisper_heard": "With me, it was my liver that was out of order.",
+  "seconds": 3.519,
+  "f0_median_hz": 117.9,
+  "file": "tmb3_01.mp3",
+  "span": [
+   99.84,
+   103.0
+  ],
+  "toJonathan": 0.6316,
+  "toCarrier": 0.3541,
+  "sha256": "2b9237971dc7095107cef1c6640167cbd574bc6968b2275e101d178277790cd8",
+  "used_in_game": true
+ },
+ {
+  "id": "jon-twa-32",
+  "text": "Hey, fever, I fancy it was.",
+  "whisper_heard": "Hey fever, I fancy it was",
+  "seconds": 2.108,
+  "f0_median_hz": 110.0,
+  "file": "tmb3_01.mp3",
+  "span": [
+   154.62,
+   156.4
+  ],
+  "toJonathan": 0.6527,
+  "toCarrier": 0.5346,
+  "sha256": "32a79ad9c7f972299bc3bc3cec246a3ebf6f5f8aea5034e04a34d2fac6e15276",
+  "used_in_game": false
+ },
+ {
+  "id": "jon-twa-33",
+  "text": "I got down the book and read all I came to read.",
+  "whisper_heard": "I got down the book and read all I came to read.",
+  "seconds": 3.77,
+  "f0_median_hz": 141.1,
+  "file": "tmb3_01.mp3",
+  "span": [
+   157.04,
+   160.44
+  ],
+  "toJonathan": 0.5962,
+  "toCarrier": 0.4377,
+  "sha256": "ca5746a03614a2dd33101b4c35d0086dc770bf2c0aee228f61cef1e1e965997a",
+  "used_in_game": true
+ },
+ {
+  "id": "jon-twa-34",
+  "text": "I felt rather hurt about this at first.",
+  "whisper_heard": "I felt rather hurt about this at first.",
+  "seconds": 3.522,
+  "f0_median_hz": 122.5,
+  "file": "tmb3_01.mp3",
+  "span": [
+   258.44,
+   261.6
+  ],
+  "toJonathan": 0.6131,
+  "toCarrier": 0.5156,
+  "sha256": "e0657dbad9a951f4f6b6914650b9772cb5d84771e026df5f5e0d26bd7eea496c",
+  "used_in_game": true
+ },
+ {
+  "id": "jon-twa-36",
+  "text": "I sat and pondered.",
+  "whisper_heard": "I sat and pondered.",
+  "seconds": 1.887,
+  "f0_median_hz": 134.7,
+  "file": "tmb3_01.mp3",
+  "span": [
+   307.14,
+   308.7
+  ],
+  "toJonathan": 0.6205,
+  "toCarrier": 0.4225,
+  "sha256": "80a7c693fe6041a4f235b84e47bb34cea7ec84989b9ff80e2bf0c5bd2e49a15e",
+  "used_in_game": true
+ },
+ {
+  "id": "jon-twa-38",
+  "text": "What an acquisition I should be to a class.",
+  "whisper_heard": "What an acquisition I should be to a class.",
+  "seconds": 3.602,
+  "f0_median_hz": 120.4,
+  "file": "tmb3_01.mp3",
+  "span": [
+   314.0,
+   317.24
+  ],
+  "toJonathan": 0.6623,
+  "toCarrier": 0.5146,
+  "sha256": "0a073deb2ca86f24f825aaa8dd3a817a51a95a1ebbc0729b519a385f784e38dd",
+  "used_in_game": false
+ },
+ {
+  "id": "jon-twa-39",
+  "text": "Students would have no need to walk the hospitals if they had me.",
+  "whisper_heard": "Students would have no need to walk the hospitals if they had me.",
+  "seconds": 4.501,
+  "f0_median_hz": 117.9,
+  "file": "tmb3_01.mp3",
+  "span": [
+   318.38,
+   322.5
+  ],
+  "toJonathan": 0.612,
+  "toCarrier": 0.3532,
+  "sha256": "806b154986d6011a7bfaf69bf96e6f89b66bcff9aeb0f6894a67a5f8ed94828f",
+  "used_in_game": false
+ },
+ {
+  "id": "jon-twa-40",
+  "text": "I was a hospital in myself.",
+  "whisper_heard": "I was a hospital in myself.",
+  "seconds": 2.156,
+  "f0_median_hz": 140.3,
+  "file": "tmb3_01.mp3",
+  "span": [
+   322.98,
+   324.8
+  ],
+  "toJonathan": 0.4908,
+  "toCarrier": 0.3803,
+  "sha256": "e2ed5b7addb0062fba4f153ae9f8e955d33980a8ebd7a0f5c566ae0a693ee6b5",
+  "used_in_game": true
+ },
+ {
+  "id": "jon-twa-41",
+  "text": "Then I wondered how long I had to live.",
+  "whisper_heard": "Then I wondered how long I had to live.",
+  "seconds": 2.521,
+  "f0_median_hz": 133.9,
+  "file": "tmb3_01.mp3",
+  "span": [
+   331.82,
+   334.0
+  ],
+  "toJonathan": 0.5519,
+  "toCarrier": 0.5348,
+  "sha256": "3d46af85bce7aa837cb364baf3d35a1fd5c56f60cb70f43f74cdbf4b81f5d07e",
+  "used_in_game": true
+ },
+ {
+  "id": "jon-twa-43",
+  "text": "I could not at first feel any pulse at all.",
+  "whisper_heard": "I could not at first feel any pulse at all.",
+  "seconds": 2.705,
+  "f0_median_hz": 148.2,
+  "file": "tmb3_01.mp3",
+  "span": [
+   339.32,
+   341.68
+  ],
+  "toJonathan": 0.5611,
+  "toCarrier": 0.4791,
+  "sha256": "205e5d8faa9a4277433e8ab4c84664bf0937eaceeb892b78318106158c35b7c9",
+  "used_in_game": true
+ }
+]

@@ -1,0 +1,55 @@
+[
+ {
+  "carrier": "fogarty",
+  "file": "fogarty_03-04.mp3",
+  "a": 61,
+  "b": 62,
+  "id": "pres-provided-by-enemy"
+ },
+ {
+  "carrier": "fogarty",
+  "file": "fogarty_03-04.mp3",
+  "a": 86,
+  "b": 87,
+  "id": "pres-no-mistakes-certainty"
+ },
+ {
+  "carrier": "fogarty",
+  "file": "fogarty_03-04.mp3",
+  "a": 94,
+  "b": 96,
+  "id": "pres-consummate-leader"
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_06.mp3",
+  "id": "counsel-poor-virtue",
+  "find": "Politeness is a poor virtue, if it is actuated only by a fear of offending good taste, whereas it should be the outward manifestation of a sympathetic regard for the feelings of others."
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_07.mp3",
+  "id": "counsel-sincerity",
+  "find": "Sincerity is the end and the beginning of all things. Without sincerity there would be nothing."
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_07.mp3",
+  "id": "counsel-weakness",
+  "find": "lying was not condemned as sin, but simply denounced as weakness, and, as such, highly dishonorable."
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_04.mp3",
+  "id": "counsel-tranquility",
+  "find": "Tranquility is courage in repose.",
+  "lead": 0.22
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_11.mp3",
+  "id": "counsel-concealing-thought",
+  "find": "Speech is very often with us, as the Frenchman defined it, the art of concealing thought.",
+  "lead": 0.22
+ }
+]

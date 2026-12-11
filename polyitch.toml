@@ -1,0 +1,15 @@
+# Extra-language Wasm modules ride inside the itch zip.
+# The live/ JS client stays the game. Additive only; every module has a JS twin in
+# live/src/kernels.js and is adopted only if it probe-matches that twin.
+#   tools/wasm/untimely_kernel.c C              THE WRONG CLOCK    Greek numerals, years secured, the Hem year, scores (also UE5)
+#   zig/main.zig                 Zig            THE SCRIPTORIUM    copies surviving, the evercookie respawn, quorum, drift
+#   wat/calendar.wat             WebAssembly    THE CALENDAR       Julian day numbers, AUC, Olympiads, ages (hand-written)
+#   go/main.go                   Go (TinyGo)    THE CHRONICLER     spoken lines, the leaves' hands and burns
+#   assembly/index.ts            AssemblyScript THE CARTEL LEDGER  House Phoebus' planned obsolescence
+#   d/plate.d                    D (-betterC)   THE PUSHER PLATE   pulse propulsion in integers, CTFE-asserted
+#   odin/lamp.odin               Odin           THE LAMP           the Odometrists' courtesy lamp
+graft = true
+canvas_id = "#game-area"
+title = "The Untimely"
+wasm_opt = true
+wasm_opt_level = "Oz"

@@ -1,0 +1,459 @@
+{
+ "by": "claude",
+ "at": "2026-12-09",
+ "legend": {
+  "APPROVE": "fit for a quiet dialogue face",
+  "SPLASH-ONLY": "era plate / splash / board figure only",
+  "REJECT": "do not use"
+ },
+ "openai": {
+  "proper-claudia-02": {
+   "r1c1": {
+    "verdict": "APPROVE",
+    "note": "quiet, Acropolis; face mid-size"
+   },
+   "r1c2": {
+    "verdict": "APPROVE",
+    "note": "quiet, strong 3/4 face"
+   },
+   "r1c3": {
+    "verdict": "SPLASH-ONLY",
+    "note": "weapon-forward: bow drawn"
+   },
+   "r1c4": {
+    "verdict": "SPLASH-ONLY",
+    "note": "weapon-forward: spear throw"
+   },
+   "r1c5": {
+    "verdict": "APPROVE",
+    "note": "quiet, pointing; half-body"
+   },
+   "r1c6": {
+    "verdict": "APPROVE",
+    "note": "Roman armour, helmet under arm, no weapon raised"
+   },
+   "r2c1": {
+    "verdict": "APPROVE",
+    "note": "quiet, reading map; best Classical dialogue face"
+   },
+   "r2c2": {
+    "verdict": "APPROVE",
+    "note": "on horseback, face clear"
+   },
+   "r2c3": {
+    "verdict": "SPLASH-ONLY",
+    "note": "two children's faces in the crop: not a single-speaker face"
+   },
+   "r2c4": {
+    "verdict": "APPROVE",
+    "note": "quiet, dusk"
+   },
+   "r2c5": {
+    "verdict": "APPROVE",
+    "note": "spear held upright, not aimed; note for Cursor"
+   },
+   "r2c6": {
+    "verdict": "APPROVE",
+    "note": "hand shading eyes"
+   },
+   "r3c1": {
+    "verdict": "SPLASH-ONLY",
+    "note": "hood hides the star clip"
+   },
+   "r3c2": {
+    "verdict": "SPLASH-ONLY",
+    "note": "weapon-forward: sword thrust"
+   },
+   "r3c3": {
+    "verdict": "REJECT",
+    "note": "NO clay streak (identity check fails)"
+   },
+   "r3c4": {
+    "verdict": "APPROVE",
+    "note": "armour, fleur-de-lis; face clear"
+   },
+   "r3c5": {
+    "verdict": "SPLASH-ONLY",
+    "note": "weapon-forward: crossbow aimed"
+   },
+   "r3c6": {
+    "verdict": "APPROVE",
+    "note": "candlelit map table; strong face"
+   },
+   "r4c1": {
+    "verdict": "APPROVE",
+    "note": "quiet, arcade gallery"
+   },
+   "r4c2": {
+    "verdict": "APPROVE",
+    "note": "sword sheathed at hip; face clear"
+   },
+   "r4c3": {
+    "verdict": "REJECT",
+    "note": "FACE TILE CLIPPED IN HALF + rifle firing; label era wrong (lever/bolt rifle, not 16th c.)"
+   },
+   "r4c4": {
+    "verdict": "SPLASH-ONLY",
+    "note": "sword drawn"
+   },
+   "r4c5": {
+    "verdict": "SPLASH-ONLY",
+    "note": "weapon-forward: musket aimed"
+   },
+   "r4c6": {
+    "verdict": "REJECT",
+    "note": "NO clay streak + rifle aimed"
+   },
+   "r5c1": {
+    "verdict": "APPROVE",
+    "note": "quiet, workshop greatcoat"
+   },
+   "r5c2": {
+    "verdict": "SPLASH-ONLY",
+    "note": "weapon-forward: rifle firing; label '2026 BC' false"
+   },
+   "r5c3": {
+    "verdict": "SPLASH-ONLY",
+    "note": "full body, face too small for dialogue"
+   },
+   "r5c4": {
+    "verdict": "SPLASH-ONLY",
+    "note": "full body, face too small for dialogue"
+   },
+   "r5c5": {
+    "verdict": "APPROVE",
+    "note": "crouched with rover; clip silver not gold (minor)"
+   },
+   "r5c6": {
+    "verdict": "APPROVE",
+    "note": "holo star-map; clip silver (minor)"
+   },
+   "r6c1": {
+    "verdict": "SPLASH-ONLY",
+    "note": "weapon-forward: assault rifle; clip is a blue gem, off-model"
+   },
+   "r6c2": {
+    "verdict": "APPROVE",
+    "note": "factory floor, tablet"
+   },
+   "r6c3": {
+    "verdict": "APPROVE",
+    "note": "space ladder, face clear"
+   },
+   "r6c4": {
+    "verdict": "APPROVE",
+    "note": "frontal, direct; best universal dialogue face"
+   },
+   "r6c5": {
+    "verdict": "SPLASH-ONLY",
+    "note": "full body running, face too small"
+   },
+   "r6c6": {
+    "verdict": "APPROVE",
+    "note": "quiet, planet backdrop"
+   }
+  },
+  "near-claudia-01": {
+   "r1c1": {
+    "verdict": "SPLASH-ONLY",
+    "note": "Claudia's face (bob + clay streak): NOT an other-woman face"
+   },
+   "r1c2": {
+    "verdict": "SPLASH-ONLY",
+    "note": "Claudia's face (bob + clay streak): NOT an other-woman face"
+   },
+   "r1c3": {
+    "verdict": "SPLASH-ONLY",
+    "note": "Claudia's face (bob + clay streak): NOT an other-woman face"
+   },
+   "r1c4": {
+    "verdict": "SPLASH-ONLY",
+    "note": "Claudia's face (bob + clay streak): NOT an other-woman face"
+   },
+   "r1c5": {
+    "verdict": "SPLASH-ONLY",
+    "note": "Claudia's face (bob + clay streak): NOT an other-woman face"
+   },
+   "r2c1": {
+    "verdict": "SPLASH-ONLY",
+    "note": "Claudia's face (bob + clay streak): NOT an other-woman face"
+   },
+   "r2c2": {
+    "verdict": "SPLASH-ONLY",
+    "note": "Claudia's face (bob + clay streak): NOT an other-woman face"
+   },
+   "r2c3": {
+    "verdict": "SPLASH-ONLY",
+    "note": "Claudia's face (bob + clay streak): NOT an other-woman face"
+   },
+   "r2c4": {
+    "verdict": "SPLASH-ONLY",
+    "note": "streak hidden/absent but same face and bob as Claudia: still a clone if given to another woman"
+   },
+   "r2c5": {
+    "verdict": "SPLASH-ONLY",
+    "note": "Claudia's face (bob + clay streak): NOT an other-woman face"
+   },
+   "r2c6": {
+    "verdict": "SPLASH-ONLY",
+    "note": "streak hidden/absent but same face and bob as Claudia: still a clone if given to another woman"
+   },
+   "r3c1": {
+    "verdict": "SPLASH-ONLY",
+    "note": "Claudia's face (bob + clay streak): NOT an other-woman face"
+   },
+   "r3c2": {
+    "verdict": "SPLASH-ONLY",
+    "note": "Claudia's face (bob + clay streak): NOT an other-woman face"
+   },
+   "r3c3": {
+    "verdict": "SPLASH-ONLY",
+    "note": "Claudia's face (bob + clay streak): NOT an other-woman face"
+   },
+   "r3c4": {
+    "verdict": "SPLASH-ONLY",
+    "note": "Claudia's face (bob + clay streak): NOT an other-woman face"
+   },
+   "r3c5": {
+    "verdict": "SPLASH-ONLY",
+    "note": "streak hidden/absent but same face and bob as Claudia: still a clone if given to another woman"
+   },
+   "r3c6": {
+    "verdict": "SPLASH-ONLY",
+    "note": "Claudia's face (bob + clay streak): NOT an other-woman face"
+   },
+   "r4c1": {
+    "verdict": "SPLASH-ONLY",
+    "note": "streak hidden/absent but same face and bob as Claudia: still a clone if given to another woman"
+   },
+   "r4c2": {
+    "verdict": "SPLASH-ONLY",
+    "note": "Claudia's face (bob + clay streak): NOT an other-woman face"
+   },
+   "r4c3": {
+    "verdict": "SPLASH-ONLY",
+    "note": "Claudia's face (bob + clay streak): NOT an other-woman face"
+   },
+   "r4c4": {
+    "verdict": "SPLASH-ONLY",
+    "note": "Claudia's face (bob + clay streak): NOT an other-woman face"
+   },
+   "r4c5": {
+    "verdict": "SPLASH-ONLY",
+    "note": "streak hidden/absent but same face and bob as Claudia: still a clone if given to another woman"
+   },
+   "r4c6": {
+    "verdict": "SPLASH-ONLY",
+    "note": "streak hidden/absent but same face and bob as Claudia: still a clone if given to another woman"
+   },
+   "r5c1": {
+    "verdict": "SPLASH-ONLY",
+    "note": "Claudia's face (bob + clay streak): NOT an other-woman face"
+   },
+   "r5c2": {
+    "verdict": "SPLASH-ONLY",
+    "note": "Claudia's face (bob + clay streak): NOT an other-woman face"
+   },
+   "r5c3": {
+    "verdict": "SPLASH-ONLY",
+    "note": "Claudia's face (bob + clay streak): NOT an other-woman face"
+   },
+   "r5c4": {
+    "verdict": "SPLASH-ONLY",
+    "note": "Claudia's face (bob + clay streak): NOT an other-woman face"
+   },
+   "r5c5": {
+    "verdict": "SPLASH-ONLY",
+    "note": "streak hidden/absent but same face and bob as Claudia: still a clone if given to another woman"
+   },
+   "r5c6": {
+    "verdict": "SPLASH-ONLY",
+    "note": "streak hidden/absent but same face and bob as Claudia: still a clone if given to another woman"
+   },
+   "r6c1": {
+    "verdict": "SPLASH-ONLY",
+    "note": "streak hidden/absent but same face and bob as Claudia: still a clone if given to another woman"
+   },
+   "r6c2": {
+    "verdict": "SPLASH-ONLY",
+    "note": "streak hidden/absent but same face and bob as Claudia: still a clone if given to another woman"
+   },
+   "r6c3": {
+    "verdict": "SPLASH-ONLY",
+    "note": "streak hidden/absent but same face and bob as Claudia: still a clone if given to another woman"
+   },
+   "r6c4": {
+    "verdict": "SPLASH-ONLY",
+    "note": "Claudia's face (bob + clay streak): NOT an other-woman face"
+   },
+   "r6c5": {
+    "verdict": "SPLASH-ONLY",
+    "note": "Claudia's face (bob + clay streak): NOT an other-woman face"
+   },
+   "r6c6": {
+    "verdict": "SPLASH-ONLY",
+    "note": "streak hidden/absent but same face and bob as Claudia: still a clone if given to another woman"
+   }
+  },
+  "proper-males-01": {
+   "r1c1": {
+    "verdict": "SPLASH-ONLY",
+    "note": "heavily painted fantasy-art render (musculature/HDR): era plate at most"
+   },
+   "r1c2": {
+    "verdict": "SPLASH-ONLY",
+    "note": "heavily painted fantasy-art render (musculature/HDR): era plate at most"
+   },
+   "r1c3": {
+    "verdict": "SPLASH-ONLY",
+    "note": "digital-painting/HDR look and action pose: below the live atlas's photographic men for dialogue"
+   },
+   "r1c4": {
+    "verdict": "SPLASH-ONLY",
+    "note": "heavily painted fantasy-art render (musculature/HDR): era plate at most"
+   },
+   "r1c5": {
+    "verdict": "SPLASH-ONLY",
+    "note": "digital-painting/HDR look and action pose: below the live atlas's photographic men for dialogue"
+   },
+   "r1c6": {
+    "verdict": "SPLASH-ONLY",
+    "note": "digital-painting/HDR look and action pose: below the live atlas's photographic men for dialogue"
+   },
+   "r2c1": {
+    "verdict": "SPLASH-ONLY",
+    "note": "heavily painted fantasy-art render (musculature/HDR): era plate at most"
+   },
+   "r2c2": {
+    "verdict": "SPLASH-ONLY",
+    "note": "digital-painting/HDR look and action pose: below the live atlas's photographic men for dialogue"
+   },
+   "r2c3": {
+    "verdict": "SPLASH-ONLY",
+    "note": "digital-painting/HDR look and action pose: below the live atlas's photographic men for dialogue"
+   },
+   "r2c4": {
+    "verdict": "SPLASH-ONLY",
+    "note": "digital-painting/HDR look and action pose: below the live atlas's photographic men for dialogue"
+   },
+   "r2c5": {
+    "verdict": "SPLASH-ONLY",
+    "note": "digital-painting/HDR look and action pose: below the live atlas's photographic men for dialogue"
+   },
+   "r2c6": {
+    "verdict": "SPLASH-ONLY",
+    "note": "heavily painted fantasy-art render (musculature/HDR): era plate at most"
+   },
+   "r3c1": {
+    "verdict": "SPLASH-ONLY",
+    "note": "digital-painting/HDR look and action pose: below the live atlas's photographic men for dialogue"
+   },
+   "r3c2": {
+    "verdict": "SPLASH-ONLY",
+    "note": "heavily painted fantasy-art render (musculature/HDR): era plate at most"
+   },
+   "r3c3": {
+    "verdict": "SPLASH-ONLY",
+    "note": "digital-painting/HDR look and action pose: below the live atlas's photographic men for dialogue"
+   },
+   "r3c4": {
+    "verdict": "SPLASH-ONLY",
+    "note": "digital-painting/HDR look and action pose: below the live atlas's photographic men for dialogue"
+   },
+   "r3c5": {
+    "verdict": "SPLASH-ONLY",
+    "note": "digital-painting/HDR look and action pose: below the live atlas's photographic men for dialogue"
+   },
+   "r3c6": {
+    "verdict": "SPLASH-ONLY",
+    "note": "digital-painting/HDR look and action pose: below the live atlas's photographic men for dialogue"
+   },
+   "r4c1": {
+    "verdict": "SPLASH-ONLY",
+    "note": "digital-painting/HDR look and action pose: below the live atlas's photographic men for dialogue"
+   },
+   "r4c2": {
+    "verdict": "SPLASH-ONLY",
+    "note": "digital-painting/HDR look and action pose: below the live atlas's photographic men for dialogue"
+   },
+   "r4c3": {
+    "verdict": "SPLASH-ONLY",
+    "note": "skeleton prop (anatomist): splash only"
+   },
+   "r4c4": {
+    "verdict": "SPLASH-ONLY",
+    "note": "digital-painting/HDR look and action pose: below the live atlas's photographic men for dialogue"
+   },
+   "r4c5": {
+    "verdict": "SPLASH-ONLY",
+    "note": "digital-painting/HDR look and action pose: below the live atlas's photographic men for dialogue"
+   },
+   "r4c6": {
+    "verdict": "SPLASH-ONLY",
+    "note": "digital-painting/HDR look and action pose: below the live atlas's photographic men for dialogue"
+   },
+   "r5c1": {
+    "verdict": "SPLASH-ONLY",
+    "note": "digital-painting/HDR look and action pose: below the live atlas's photographic men for dialogue"
+   },
+   "r5c2": {
+    "verdict": "SPLASH-ONLY",
+    "note": "digital-painting/HDR look and action pose: below the live atlas's photographic men for dialogue"
+   },
+   "r5c3": {
+    "verdict": "SPLASH-ONLY",
+    "note": "digital-painting/HDR look and action pose: below the live atlas's photographic men for dialogue"
+   },
+   "r5c4": {
+    "verdict": "SPLASH-ONLY",
+    "note": "heavily painted fantasy-art render (musculature/HDR): era plate at most"
+   },
+   "r5c5": {
+    "verdict": "SPLASH-ONLY",
+    "note": "digital-painting/HDR look and action pose: below the live atlas's photographic men for dialogue"
+   },
+   "r5c6": {
+    "verdict": "SPLASH-ONLY",
+    "note": "digital-painting/HDR look and action pose: below the live atlas's photographic men for dialogue"
+   },
+   "r6c1": {
+    "verdict": "SPLASH-ONLY",
+    "note": "digital-painting/HDR look and action pose: below the live atlas's photographic men for dialogue"
+   },
+   "r6c2": {
+    "verdict": "SPLASH-ONLY",
+    "note": "heavily painted fantasy-art render (musculature/HDR): era plate at most"
+   },
+   "r6c3": {
+    "verdict": "SPLASH-ONLY",
+    "note": "contains a grey alien: canon check (Odometrist look vs HESH #28) before any use"
+   },
+   "r6c4": {
+    "verdict": "SPLASH-ONLY",
+    "note": "digital-painting/HDR look and action pose: below the live atlas's photographic men for dialogue"
+   },
+   "r6c5": {
+    "verdict": "SPLASH-ONLY",
+    "note": "heavily painted fantasy-art render (musculature/HDR): era plate at most"
+   },
+   "r6c6": {
+    "verdict": "SPLASH-ONLY",
+    "note": "digital-painting/HDR look and action pose: below the live atlas's photographic men for dialogue"
+   }
+  }
+ },
+ "claudia120": {
+  "sheetC-advisor-loops-16": {
+   "verdict": "APPROVE",
+   "note": "all 16 frames on-model (adult, one clay streak, star clip), photographic; 4 eras x rest/speak/blink/turn. Native ~312x208 per frame: fine for the 140 px dialogue box, NOT for full screen."
+  },
+  "sheetA-disguises-16": {
+   "verdict": "APPROVE",
+   "note": "photographic, consistent face across 16 periods. USE as board side-figure / small plates only at this resolution. r4c3 (hangar) REJECT: no clay streak. r2c2 (headscarf) hides the clip: acceptable as a disguise."
+  },
+  "sheetB-aliens-16": {
+   "verdict": "APPROVE",
+   "note": "photographic. Same resolution limit. HOLD r4c2 (hooded faceless figure taking a book): if that is THE PRIOR it breaks 'never seen, testimony only' -> Cursor canon call. Greys match HESH #28 (Odometrist look) -> Cursor confirm."
+  }
+ }
+}

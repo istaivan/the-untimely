@@ -1,0 +1,58 @@
+EXPLAIN: "YOU'RE DOING CAPRICA TO BELATED'S BSG"
+THE UNTIMELY (this folder) is to THE BELATED what Caprica was to Battlestar Galactica (2004).
+Written 2026-12-08 for Douglas P. Stoothoff.
+
+WHAT CAPRICA DID FOR BSG
+Battlestar Galactica (2004) opens after the catastrophe: the Cylons, machines humanity built, have come
+back and nearly wiped humanity out. Caprica (2010) went back about fifty-eight years and showed how the
+machines were made. Its engine was a grieving genius (Daniel Graystone) and a girl's digital footprint
+(Zoe's avatar) that became the first Cylon mind; two family dynasties (Graystone and Adama) whose feud ran
+under everything; a monotheist cult that the machines would one day inherit; and a society that did not
+see what it was building. You watch it knowing how it ends, and the dread is the point.
+
+WHAT THE UNTIMELY DOES FOR THE BELATED
+The Belated opens after its own catastrophe: on 7 December 2026, 0.388 light-years from the Sun, the
+Odometrists worship Jonathan Evercookie's scratch note as scripture, the Prompt persecutes everyone beyond
+the Shell as LATE, and an archdeacon called Gluck the Well-Wisher calls the Synod. The Untimely goes back
+and shows how all of that was made:
+
+  * the AI: the PROMPT ("Predictive Rescheduler Of Mankind's Planetary Timetable") is built in 2019 by
+    Jonathan's cousin Gluck, a genuinely kind man who swore humanity would never be late again after the
+    first contact went wrong. He trains it on his own sermons and diaries ("soul is stored in the markdown
+    files"), goes into it, and it keeps his face and voice. That is Caprica's Zoe-avatar move, and it is
+    the origin of Belated's Gluck: the villain of the sequel is the tragic hero of the prequel.
+  * the dynasties: the Evercookies (keepers of copies, "favoured like the Atreides") against House Phoebus,
+    the house of planned forgetting, from Nero's real freedman Phoebus to the real 1924 Phoebus light-bulb
+    cartel to Belated's Heliospheric Directorate and its Director Vance.
+  * the cult: the Odometrists' faction "the Prompt" is the AI's doctrine taken up by people who had just
+    learned to fear lateness, because they hurried two hundred years to keep humanity's mistaken
+    appointment.
+  * the society that did not see it: the Directorate funds the AI, engineers the late reply to the
+    Visitors that radicalised Gluck, and draws the Shell at 0.388 light-years using Jonathan's joke.
+
+THE SHAPE, LIKE STAR WARS I-III TO IV-VI (Douglas's other instruction)
+  EPISODE I  · THE PHANTOM SIGMA      (88 BC – AD 525)   the prophecy, the first Keepings, Rome made
+                                                          different, and the dropped sigma at the end
+  EPISODE II · ATTACK OF THE COPIES   (1127 – 1842)      copies everywhere; the wrong date spreads with them
+  EPISODE III· REVENGE OF THE PROMPT  (1949 – 2026)      the space age, the Arrival, the fall of Gluck,
+                                                          Directive 0.388; ends on the first frame of Belated
+Jonathan is the Obi-Wan of it (he fails to stop his kinsman's fall and walks into exile, past the Hem, to
+be the reluctant old hand of the sequel); Gluck is the Anakin; Vance is the Palpatine; and the last line is
+the line the sequel starts from: "I'm not a messiah. I play one on TV."
+
+"BUT NOT THE SAME AT ALL IN PARTICULARS" (Douglas's caveat, kept)
+  * a different genre: Caprica was a drama after an action show; The Untimely is a turn-based tactics game
+    after a 3D flight game (Phaser 2D, not Three.js);
+  * a different span: not fifty-eight years but two thousand three hundred, through fifty real moments
+    where our world threw an invention away (the Accents);
+  * a different tone: comic, built from Douglas's lyric notebooks, where Caprica was grim;
+  * a different engine of history: not one company's robot, but a copying error (one Greek letter, Σ =
+    200) that made the whole world hurry; the wrong date comes true because everyone keeps it;
+  * no Cylon, no V-World, no Graystone, no Adama, nothing borrowed but the shape: a prequel about the making
+    of the thing the sequel's people are already living under.
+
+THE JAM'S THEME, HUMANS VS AI, IS WHERE THE TWO MEET
+Both prequels answer the same question: how does a good person build the machine that ruins things? In
+Caprica it was grief. In The Untimely it is punctuality, a well-wisher's kindness and a house that profits
+from forgetting. The Keepers fight to keep human-made originals from being "summarised into slop"; the
+last Keeping is a cousin against the AI that wears his cousin's face.

@@ -1,0 +1,30 @@
+[
+ {
+  "carrier": "availle",
+  "file": "availle_03.mp3",
+  "id": "counsel-as-nothing",
+  "find": "With it the lack of accomplishments is as nothing.",
+  "lead": 0.22
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_03.mp3",
+  "id": "counsel-onerous",
+  "find": "The instant duty becomes onerous. Right reason steps in to prevent our shirking it.",
+  "lead": 0.22
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_06.mp3",
+  "id": "counsel-metal-feathers",
+  "find": "Metal is heavier than feathers.",
+  "lead": 0.22
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_11.mp3",
+  "id": "counsel-soil-of-soul",
+  "find": "Dost thou feel the soil of thy soul stirred with tender thoughts?",
+  "lead": 0.22
+ }
+]

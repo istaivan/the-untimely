@@ -1,0 +1,13 @@
+{
+  "lane": "release-gates-v090",
+  "owner": "freebuff",
+  "pid": null,
+  "writes": [
+    "swarm/staging4-freebuff-v090",
+    "swarm/reports/freebuff-v090"
+  ],
+  "task": "0.90 release gates: promo 4/4 + Historical Files 7/7 inputs, itemized media inventory, independent cheat and Sara-voice accounting",
+  "claimedAt": 1796815283701,
+  "heartbeat": 1796815283701,
+  "status": "working"
+}

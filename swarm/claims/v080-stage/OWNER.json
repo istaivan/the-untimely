@@ -1,0 +1,12 @@
+{
+  "lane": "v080-stage",
+  "owner": "cursor",
+  "pid": null,
+  "writes": [
+    "swarm/staging/v080"
+  ],
+  "task": "v0.80 production copy: dossiers, board text, PD, MIDI, flights, timeline spec",
+  "claimedAt": 1796792617278,
+  "heartbeat": 1796792617278,
+  "status": "working"
+}

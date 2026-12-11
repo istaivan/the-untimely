@@ -1,0 +1,210 @@
+[
+ {
+  "output": "counsel-as-nothing.opus",
+  "output_sha256": "3e84c4e671630ea57657a042fb8e43df3951b28606c0335f113b29e5f4064808",
+  "bytes": 15307,
+  "seconds": 3.642,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_03.mp3",
+    "sha256": "09c077ae1a0a36e0104f8351791e9d0860115d30fc274895237c93dac370c5a8",
+    "span": [
+     82.78,
+     86.21000000000001
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.23,
+   "peak_db": -1.96,
+   "mel_cosine_to_A": 0.7101,
+   "mel_cosine_to_B": 0.9613,
+   "mel_l2_shift_from_A": 5.1656
+  },
+  "whisper_heard": "With it, the lack of accomplishments is as nothing.",
+  "expected_text": "With it the lack of accomplishments is as nothing.",
+  "false_friend_pass": true,
+  "id": "counsel-as-nothing",
+  "text": "With it the lack of accomplishments is as nothing.",
+  "carrier": "availle",
+  "seg": [
+   "availle_03.mp3",
+   189,
+   197
+  ]
+ },
+ {
+  "output": "counsel-onerous.opus",
+  "output_sha256": "662e2d6442ec4a7c77bf5fa92b4ca00268c6041fde1831fc11c97c4815915179",
+  "bytes": 30932,
+  "seconds": 7.443,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_03.mp3",
+    "sha256": "09c077ae1a0a36e0104f8351791e9d0860115d30fc274895237c93dac370c5a8",
+    "span": [
+     274.96,
+     281.96999999999997
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -21.04,
+   "peak_db": -0.85,
+   "mel_cosine_to_A": 0.7308,
+   "mel_cosine_to_B": 0.9532,
+   "mel_l2_shift_from_A": 4.2389
+  },
+  "whisper_heard": "The instant duty becomes onerous. Right reason steps in to prevent us shirking it.",
+  "expected_text": "The instant duty becomes onerous. Right reason steps in to prevent our shirking it.",
+  "false_friend_pass": false,
+  "id": "counsel-onerous",
+  "text": "The instant duty becomes onerous. Right reason steps in to prevent our shirking it.",
+  "carrier": "availle",
+  "seg": [
+   "availle_03.mp3",
+   687,
+   700
+  ]
+ },
+ {
+  "output": "counsel-metal-feathers.opus",
+  "output_sha256": "c17643a86a9bbb6f8fcd55c4317c9bad69c8796cb91fc16475ab14da8e5310d5",
+  "bytes": 8576,
+  "seconds": 1.997,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_06.mp3",
+    "sha256": "a6f7a342fe4608a7dee0dc41eefa9e9a0f46ed009ac1292e88c050779b0f472e",
+    "span": [
+     760.22,
+     762.11
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -23.05,
+   "peak_db": -2.82,
+   "mel_cosine_to_A": 0.7925,
+   "mel_cosine_to_B": 0.864,
+   "mel_l2_shift_from_A": 3.6608
+  },
+  "whisper_heard": "Metal is heavier than feathers.",
+  "expected_text": "Metal is heavier than feathers.",
+  "false_friend_pass": true,
+  "id": "counsel-metal-feathers",
+  "text": "Metal is heavier than feathers.",
+  "carrier": "availle",
+  "seg": [
+   "availle_06.mp3",
+   1932,
+   1936
+  ]
+ },
+ {
+  "output": "counsel-soil-of-soul.opus",
+  "output_sha256": "b1d5174174463283acca00ec0f8e766f6365e4e2b0e8374271b076a496cca9c7",
+  "bytes": 18226,
+  "seconds": 4.318,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_11.mp3",
+    "sha256": "f63f0597542c182f0c92c2941d2dcc5306c243d7215cc573a48fc3fe04da1803",
+    "span": [
+     276.82,
+     280.89
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.63,
+   "peak_db": -2.09,
+   "mel_cosine_to_A": 0.8017,
+   "mel_cosine_to_B": 0.8994,
+   "mel_l2_shift_from_A": 3.3162
+  },
+  "whisper_heard": "Dost thou feel the soil of thy soul stirred with tender thoughts?",
+  "expected_text": "Dost thou feel the soil of thy soul stirred with tender thoughts?",
+  "false_friend_pass": true,
+  "id": "counsel-soil-of-soul",
+  "text": "Dost thou feel the soil of thy soul stirred with tender thoughts?",
+  "carrier": "availle",
+  "seg": [
+   "availle_11.mp3",
+   652,
+   663
+  ]
+ }
+]

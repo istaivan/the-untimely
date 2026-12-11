@@ -1,0 +1,4524 @@
+[
+ {
+  "output": "sara-sun-tzu-said-art.opus",
+  "output_sha256": "1b8dcb2228273901cc27a38dac3986b1b37f2562d6d2d8eb6c1a67a588c731ce",
+  "bytes": 23081,
+  "seconds": 5.506,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     25.6,
+     31.289999999999996
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.5,
+   "peak_db": -1.11,
+   "mel_cosine_to_A": -0.0463,
+   "mel_cosine_to_B": 0.9192,
+   "mel_l2_shift_from_A": 9.1954
+  },
+  "whisper_heard": "Sun Tzu said, the art of war is of vital importance to the state.",
+  "expected_text": "Sun Tzu said, The art of war is of vital importance to the state.",
+  "false_friend_pass": true,
+  "id": "sara-sun-tzu-said-art",
+  "text": "Sun Tzu said, The art of war is of vital importance to the state.",
+  "seg": [
+   2,
+   2
+  ],
+  "pass2": [
+   -0.45,
+   -0.1
+  ]
+ },
+ {
+  "output": "sara-matter-life-and-death.opus",
+  "output_sha256": "8dd2cc4f9eef670a8ffc2c2aadadcd46e2fff505143393f71c38710485613b7d",
+  "bytes": 23501,
+  "seconds": 5.598,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     31.189999999999998,
+     36.97
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.86,
+   "peak_db": -2.31,
+   "mel_cosine_to_A": 0.0454,
+   "mel_cosine_to_B": 0.9109,
+   "mel_l2_shift_from_A": 9.3038
+  },
+  "whisper_heard": "It is a matter of life and death, a road either to safety or to ruin.",
+  "expected_text": "It is a matter of life and death, a road either to safety or to ruin.",
+  "false_friend_pass": true,
+  "id": "sara-matter-life-and-death",
+  "text": "It is a matter of life and death, a road either to safety or to ruin.",
+  "seg": [
+   3,
+   3
+  ]
+ },
+ {
+  "output": "sara-hence-subject-inquiry-which.opus",
+  "output_sha256": "9d149e3f55df4edf68188366f0b5d3c9afee7ec01e1347739cd7f48a2bab7459",
+  "bytes": 22252,
+  "seconds": 5.332,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     36.32,
+     41.83
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.45,
+   "peak_db": -2.26,
+   "mel_cosine_to_A": 0.3153,
+   "mel_cosine_to_B": 0.9217,
+   "mel_l2_shift_from_A": 8.1104
+  },
+  "whisper_heard": "Hence, it is a subject of inquiry, which can on no account be neglected.",
+  "expected_text": "Hence it is a subject of inquiry which can on no account be neglected.",
+  "false_friend_pass": true,
+  "id": "sara-hence-subject-inquiry-which",
+  "text": "Hence it is a subject of inquiry which can on no account be neglected.",
+  "seg": [
+   4,
+   4
+  ],
+  "pass2": [
+   -0.45,
+   -0.1
+  ]
+ },
+ {
+  "output": "sara-method-and-discipline.opus",
+  "output_sha256": "36d0c0098478796b08ba92ead91ebc31c9f4a6910656bc6e526538204016e08d",
+  "bytes": 12719,
+  "seconds": 3.045,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     62.82,
+     65.97000000000001
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.29,
+   "peak_db": -0.35,
+   "mel_cosine_to_A": -0.4143,
+   "mel_cosine_to_B": 0.9258,
+   "mel_l2_shift_from_A": 14.9261
+  },
+  "whisper_heard": "The method and discipline.",
+  "expected_text": "Method and Discipline",
+  "false_friend_pass": false,
+  "id": "sara-method-and-discipline",
+  "text": "Method and Discipline",
+  "seg": [
+   12,
+   12
+  ],
+  "pass2": [
+   -0.45,
+   -0.1
+  ]
+ },
+ {
+  "output": "sara-heaven-signifies-night-and.opus",
+  "output_sha256": "3d1e239c473eb93a53e3b79da3b497e274df405658ecd5138b98d333ae4424c2",
+  "bytes": 26856,
+  "seconds": 6.441,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     75.5,
+     82.16000000000001
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.62,
+   "peak_db": -2.42,
+   "mel_cosine_to_A": 0.1698,
+   "mel_cosine_to_B": 0.9084,
+   "mel_l2_shift_from_A": 8.2595
+  },
+  "whisper_heard": "Heaven signifies night and day, cold and heat, times and seasons.",
+  "expected_text": "Heaven signifies night and day, cold and heat, times and seasons.",
+  "false_friend_pass": true,
+  "id": "sara-heaven-signifies-night-and",
+  "text": "Heaven signifies night and day, cold and heat, times and seasons.",
+  "seg": [
+   15,
+   15
+  ],
+  "pass2": [
+   -0.45,
+   -0.55
+  ]
+ },
+ {
+  "output": "sara-commander-stands-for-virtues.opus",
+  "output_sha256": "7dcbe3d0c546a98e7314420048a272e261092d09fa3d6bd48162064b5a4eac2f",
+  "bytes": 32173,
+  "seconds": 7.585,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     93.39,
+     101.23
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.12,
+   "peak_db": -0.48,
+   "mel_cosine_to_A": 0.0158,
+   "mel_cosine_to_B": 0.9374,
+   "mel_l2_shift_from_A": 8.6737
+  },
+  "whisper_heard": "The Commander stands for the virtues of wisdom, sincerity, benevolence, courage, and strictness.",
+  "expected_text": "The Commander stands for the virtues of wisdom, sincerity, benevolence, courage, and strictness.",
+  "false_friend_pass": true,
+  "id": "sara-commander-stands-for-virtues",
+  "text": "The Commander stands for the virtues of wisdom, sincerity, benevolence, courage, and strictness.",
+  "seg": [
+   18,
+   18
+  ]
+ },
+ {
+  "output": "sara-these-five-heads-should.opus",
+  "output_sha256": "11b0fd961d08748e6ac03bf9c91ecbe060a0a531d1b64c2536f1719bd2ca8f7e",
+  "bytes": 13877,
+  "seconds": 3.288,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     116.47,
+     119.87
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -18.47,
+   "peak_db": -1.05,
+   "mel_cosine_to_A": 0.347,
+   "mel_cosine_to_B": 0.9415,
+   "mel_l2_shift_from_A": 8.4101
+  },
+  "whisper_heard": "These five heads should be familiar to every general.",
+  "expected_text": "These five heads should be familiar to every general.",
+  "false_friend_pass": true,
+  "id": "sara-these-five-heads-should",
+  "text": "These five heads should be familiar to every general.",
+  "seg": [
+   22,
+   22
+  ]
+ },
+ {
+  "output": "sara-he-who-knows-them.opus",
+  "output_sha256": "b86df6d7754e0a4086e848340dd2a7597e4b9bbffef3be9fcdb192a91e3ba0d6",
+  "bytes": 10905,
+  "seconds": 2.59,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     119.67,
+     122.35000000000001
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -18.1,
+   "peak_db": -2.59,
+   "mel_cosine_to_A": 0.1978,
+   "mel_cosine_to_B": 0.8972,
+   "mel_l2_shift_from_A": 9.1698
+  },
+  "whisper_heard": "He who knows them will be victorious.",
+  "expected_text": "He who knows them will be victorious.",
+  "false_friend_pass": true,
+  "id": "sara-he-who-knows-them",
+  "text": "He who knows them will be victorious.",
+  "seg": [
+   23,
+   23
+  ]
+ },
+ {
+  "output": "sara-which-two-sovereigns-imbued.opus",
+  "output_sha256": "fcd4839bc7bfff04b76fe83af1517ac970df7fcae32c7cbd9b02472b1fec0539",
+  "bytes": 16525,
+  "seconds": 3.975,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     135.14,
+     139.25
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.96,
+   "peak_db": -3.37,
+   "mel_cosine_to_A": 0.291,
+   "mel_cosine_to_B": 0.8501,
+   "mel_l2_shift_from_A": 8.4696
+  },
+  "whisper_heard": "Which of the two sovereigns is imbued with the moral law?",
+  "expected_text": "Which of the two sovereigns is imbued with the moral law?",
+  "false_friend_pass": true,
+  "id": "sara-which-two-sovereigns-imbued",
+  "text": "Which of the two sovereigns is imbued with the moral law?",
+  "seg": [
+   28,
+   28
+  ],
+  "pass2": [
+   -0.45,
+   -0.1
+  ]
+ },
+ {
+  "output": "sara-which-two-generals-has.opus",
+  "output_sha256": "88405d1cd381cf70c1d646fe7a15af9ec99f341b969f840cc297f7a512c5f5d3",
+  "bytes": 12175,
+  "seconds": 2.825,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     140.42999999999998,
+     143.35
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -24.84,
+   "peak_db": -5.66,
+   "mel_cosine_to_A": 0.7983,
+   "mel_cosine_to_B": 0.8434,
+   "mel_l2_shift_from_A": 3.4256
+  },
+  "whisper_heard": "Which of the two generals has most ability?",
+  "expected_text": "which of the two generals has most ability.",
+  "false_friend_pass": true,
+  "id": "sara-which-two-generals-has",
+  "text": "which of the two generals has most ability.",
+  "seg": [
+   30,
+   30
+  ]
+ },
+ {
+  "output": "sara-with-whom-lie-advantages.opus",
+  "output_sha256": "6e9403b0c3b25dd941b9395ed12eced0b121fd668a9e6d87a032a3c351e18bd3",
+  "bytes": 16194,
+  "seconds": 3.868,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     144.23,
+     148.23000000000002
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.15,
+   "peak_db": -2.71,
+   "mel_cosine_to_A": 0.2129,
+   "mel_cosine_to_B": 0.9113,
+   "mel_l2_shift_from_A": 8.7163
+  },
+  "whisper_heard": "With whom lie the advantages derived from heaven and earth.",
+  "expected_text": "With whom lie the advantages derived from heaven and earth.",
+  "false_friend_pass": true,
+  "id": "sara-with-whom-lie-advantages",
+  "text": "With whom lie the advantages derived from heaven and earth.",
+  "seg": [
+   32,
+   32
+  ]
+ },
+ {
+  "output": "sara-on-which-side-discipline.opus",
+  "output_sha256": "ec8f59f165672c9fcd9e785c065e9880cf3eb969a4408c95b87601ccfebd1133",
+  "bytes": 15290,
+  "seconds": 3.522,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     149.10999999999999,
+     152.75
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.58,
+   "peak_db": -2.71,
+   "mel_cosine_to_A": 0.1142,
+   "mel_cosine_to_B": 0.9277,
+   "mel_l2_shift_from_A": 8.3071
+  },
+  "whisper_heard": "On which side is discipline most rigorously enforced?",
+  "expected_text": "On which side is discipline most rigorously enforced.",
+  "false_friend_pass": true,
+  "id": "sara-on-which-side-discipline",
+  "text": "On which side is discipline most rigorously enforced.",
+  "seg": [
+   34,
+   34
+  ]
+ },
+ {
+  "output": "sara-which-army-stronger.opus",
+  "output_sha256": "0fdbd9b443722f7302fc6dad219c8ededa0dddc57b353b4db70154c286ffe026",
+  "bytes": 8699,
+  "seconds": 2.051,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     153.58999999999997,
+     155.71
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -22.5,
+   "peak_db": -5.84,
+   "mel_cosine_to_A": 0.138,
+   "mel_cosine_to_B": 0.8932,
+   "mel_l2_shift_from_A": 8.4105
+  },
+  "whisper_heard": "Which army is stronger?",
+  "expected_text": "Which army is stronger.",
+  "false_friend_pass": true,
+  "id": "sara-which-army-stronger",
+  "text": "Which army is stronger.",
+  "seg": [
+   36,
+   36
+  ]
+ },
+ {
+  "output": "sara-on-which-side-are.opus",
+  "output_sha256": "397d72127813c4a00bb888e7b767c92cf28962af60e91cccf78874b1da730d12",
+  "bytes": 15639,
+  "seconds": 3.715,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     156.63,
+     160.47
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.3,
+   "peak_db": -3.65,
+   "mel_cosine_to_A": 0.2274,
+   "mel_cosine_to_B": 0.9221,
+   "mel_l2_shift_from_A": 8.0665
+  },
+  "whisper_heard": "On which side are officers and men more highly trained?",
+  "expected_text": "On which side are officers and men more highly trained.",
+  "false_friend_pass": true,
+  "id": "sara-on-which-side-are",
+  "text": "On which side are officers and men more highly trained.",
+  "seg": [
+   38,
+   38
+  ]
+ },
+ {
+  "output": "sara-which-army-there-greater.opus",
+  "output_sha256": "2a0f23997ea2d7aa5712b4f6b0c62c5a11f2afb3d102323398c2f97a7aefac13",
+  "bytes": 22803,
+  "seconds": 5.477,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     161.42999999999998,
+     167.09
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.73,
+   "peak_db": -1.36,
+   "mel_cosine_to_A": 0.2005,
+   "mel_cosine_to_B": 0.8847,
+   "mel_l2_shift_from_A": 9.2031
+  },
+  "whisper_heard": "In which army is there the greater constancy, both in reward and punishment?",
+  "expected_text": "In which army is there the greater constancy both in reward and punishment.",
+  "false_friend_pass": true,
+  "id": "sara-which-army-there-greater",
+  "text": "In which army is there the greater constancy both in reward and punishment.",
+  "seg": [
+   40,
+   40
+  ]
+ },
+ {
+  "output": "sara-by-means-these-seven.opus",
+  "output_sha256": "e2d6bb12ce394d76c114b2480dc4eba8839902f423b4d40a50bba9f24a0e2182",
+  "bytes": 21926,
+  "seconds": 5.135,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     166.89,
+     172.20000000000002
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.37,
+   "peak_db": -1.91,
+   "mel_cosine_to_A": 0.2392,
+   "mel_cosine_to_B": 0.8995,
+   "mel_l2_shift_from_A": 7.6792
+  },
+  "whisper_heard": "By means of these seven considerations, I can forecast victory or defeat.",
+  "expected_text": "By means of these seven considerations I can forecast victory or defeat.",
+  "false_friend_pass": true,
+  "id": "sara-by-means-these-seven",
+  "text": "By means of these seven considerations I can forecast victory or defeat.",
+  "seg": [
+   41,
+   41
+  ],
+  "pass2": [
+   0.0,
+   -0.45
+  ]
+ },
+ {
+  "output": "sara-general-that-harkens-my.opus",
+  "output_sha256": "85d77e9bbb1b047373fd34e443674c4f299b7ce66447efc6ab0c808d4d8bcfcd",
+  "bytes": 16255,
+  "seconds": 3.821,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     172.45,
+     176.4
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.62,
+   "peak_db": -3.66,
+   "mel_cosine_to_A": 0.5288,
+   "mel_cosine_to_B": 0.8836,
+   "mel_l2_shift_from_A": 7.4502
+  },
+  "whisper_heard": "The general that hearkens to my council and acts upon it will conquer.",
+  "expected_text": "The general that harkens to my counsel and acts upon it will conquer.",
+  "false_friend_pass": false,
+  "id": "sara-general-that-harkens-my",
+  "text": "The general that harkens to my counsel and acts upon it will conquer.",
+  "seg": [
+   42,
+   42
+  ],
+  "pass2": [
+   0.0,
+   -0.45
+  ]
+ },
+ {
+  "output": "sara-let-such-one-be.opus",
+  "output_sha256": "7000db23360323a124924026eff2422addc98f8a9ab7320defb1669bd76a0047",
+  "bytes": 11676,
+  "seconds": 2.814,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     176.64999999999998,
+     179.56000000000003
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -22.38,
+   "peak_db": -2.66,
+   "mel_cosine_to_A": 0.8772,
+   "mel_cosine_to_B": 0.7743,
+   "mel_l2_shift_from_A": 3.2033
+  },
+  "whisper_heard": "Let such a one be retained in command.",
+  "expected_text": "Let such a one be retained in command.",
+  "false_friend_pass": true,
+  "id": "sara-let-such-one-be",
+  "text": "Let such a one be retained in command.",
+  "seg": [
+   43,
+   43
+  ],
+  "pass2": [
+   0.0,
+   -0.45
+  ]
+ },
+ {
+  "output": "sara-general-that-harkens-not.opus",
+  "output_sha256": "87955094ec1d640feb5eaa453d815836b012c2eb83379a5e81cc2ad5030aa6cb",
+  "bytes": 19576,
+  "seconds": 4.594,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     179.81,
+     184.56000000000003
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -18.97,
+   "peak_db": -1.93,
+   "mel_cosine_to_A": 0.5332,
+   "mel_cosine_to_B": 0.8777,
+   "mel_l2_shift_from_A": 7.2562
+  },
+  "whisper_heard": "The general that hearkens not to my counsel, nor acts upon it, will suffer defeat.",
+  "expected_text": "The general that harkens not to my counsel nor acts upon it will suffer defeat.",
+  "false_friend_pass": false,
+  "id": "sara-general-that-harkens-not",
+  "text": "The general that harkens not to my counsel nor acts upon it will suffer defeat.",
+  "seg": [
+   44,
+   44
+  ],
+  "pass2": [
+   0.0,
+   -0.45
+  ]
+ },
+ {
+  "output": "sara-hence-when-able-attack.opus",
+  "output_sha256": "de9150d4317275fc86b73cf04748d156df00523430ae7f1975b70b99dc8b4eec",
+  "bytes": 18363,
+  "seconds": 4.334,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     202.97,
+     207.45000000000002
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.27,
+   "peak_db": -2.15,
+   "mel_cosine_to_A": 0.144,
+   "mel_cosine_to_B": 0.9212,
+   "mel_l2_shift_from_A": 9.6712
+  },
+  "whisper_heard": "Hence, when able to attack, we must seem unable.",
+  "expected_text": "Hence, when able to attack, we must seem unable.",
+  "false_friend_pass": true,
+  "id": "sara-hence-when-able-attack",
+  "text": "Hence, when able to attack, we must seem unable.",
+  "seg": [
+   50,
+   50
+  ]
+ },
+ {
+  "output": "sara-when-using-our-forces.opus",
+  "output_sha256": "81af29c3b8fafad2bbd460ee70328a6f45ca5fc31a7c415eed9bccb7d695128c",
+  "bytes": 14576,
+  "seconds": 3.482,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     207.25,
+     210.85
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -18.82,
+   "peak_db": -3.32,
+   "mel_cosine_to_A": 0.1999,
+   "mel_cosine_to_B": 0.9287,
+   "mel_l2_shift_from_A": 8.9068
+  },
+  "whisper_heard": "When using our forces, we must seem inactive.",
+  "expected_text": "When using our forces, we must seem inactive.",
+  "false_friend_pass": true,
+  "id": "sara-when-using-our-forces",
+  "text": "When using our forces, we must seem inactive.",
+  "seg": [
+   51,
+   51
+  ]
+ },
+ {
+  "output": "sara-when-we-are-near.opus",
+  "output_sha256": "c72e3698a26ab41bca81e1816594c8751cf0061e81251c206f053bd564012aa2",
+  "bytes": 15881,
+  "seconds": 3.761,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     210.64999999999998,
+     214.54000000000002
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -18.49,
+   "peak_db": -1.3,
+   "mel_cosine_to_A": 0.5025,
+   "mel_cosine_to_B": 0.8375,
+   "mel_l2_shift_from_A": 8.2685
+  },
+  "whisper_heard": "When we are near, we must make the enemy believe we are far away.",
+  "expected_text": "When we are near, we must make the enemy believe we are far away.",
+  "false_friend_pass": true,
+  "id": "sara-when-we-are-near",
+  "text": "When we are near, we must make the enemy believe we are far away.",
+  "seg": [
+   52,
+   52
+  ],
+  "pass2": [
+   0.0,
+   -0.45
+  ]
+ },
+ {
+  "output": "sara-when-far-away-we.opus",
+  "output_sha256": "046d5f113fc411147162f062c58791efdd51029569f3cded9f133267dc5956a1",
+  "bytes": 15176,
+  "seconds": 3.648,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     214.34,
+     218.10999999999999
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.55,
+   "peak_db": -0.48,
+   "mel_cosine_to_A": 0.2933,
+   "mel_cosine_to_B": 0.8268,
+   "mel_l2_shift_from_A": 9.6479
+  },
+  "whisper_heard": "When far away, we must make him believe we are near.",
+  "expected_text": "When far away, we must make him believe we are near.",
+  "false_friend_pass": true,
+  "id": "sara-when-far-away-we",
+  "text": "When far away, we must make him believe we are near.",
+  "seg": [
+   53,
+   53
+  ]
+ },
+ {
+  "output": "sara-hold-out-baits-entice.opus",
+  "output_sha256": "bd63f4f57c53cf0f2bcc0c053d5a6fa44304f64b12dc55b4ee923ab296b8de07",
+  "bytes": 13717,
+  "seconds": 3.109,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     218.16,
+     221.37
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -18.89,
+   "peak_db": -2.82,
+   "mel_cosine_to_A": 0.6544,
+   "mel_cosine_to_B": 0.9353,
+   "mel_l2_shift_from_A": 5.6702
+  },
+  "whisper_heard": "Hold out baits to entice the enemy.",
+  "expected_text": "Hold out baits to entice the enemy.",
+  "false_friend_pass": true,
+  "id": "sara-hold-out-baits-entice",
+  "text": "Hold out baits to entice the enemy.",
+  "seg": [
+   54,
+   54
+  ],
+  "pass2": [
+   -0.45,
+   -0.4
+  ]
+ },
+ {
+  "output": "sara-feign-disorder-and-crush.opus",
+  "output_sha256": "be85fb685bb41631b5673a9ebaa8cd1a1932c7e5a068669b55ece7462b8ee064",
+  "bytes": 12038,
+  "seconds": 2.913,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     221.12,
+     224.13
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -21.53,
+   "peak_db": -0.83,
+   "mel_cosine_to_A": 0.1087,
+   "mel_cosine_to_B": 0.937,
+   "mel_l2_shift_from_A": 8.9579
+  },
+  "whisper_heard": "feign disorder and crush him",
+  "expected_text": "Feign disorder, and crush him.",
+  "false_friend_pass": true,
+  "id": "sara-feign-disorder-and-crush",
+  "text": "Feign disorder, and crush him.",
+  "seg": [
+   55,
+   55
+  ],
+  "pass2": [
+   -0.45,
+   -0.4
+  ]
+ },
+ {
+  "output": "sara-if-he-secure-at.opus",
+  "output_sha256": "b051b53dc4c27fa8a5c675150120e9e4a72b41f194ba9c52668c04e3ae74e516",
+  "bytes": 14725,
+  "seconds": 3.504,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     224.32999999999998,
+     227.95000000000002
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.01,
+   "peak_db": -1.46,
+   "mel_cosine_to_A": 0.133,
+   "mel_cosine_to_B": 0.945,
+   "mel_l2_shift_from_A": 9.1373
+  },
+  "whisper_heard": "If he is secure at all points, be prepared for him. If he is secure at all points, be prepared for him. If he is secure at all points, be prepared for him.",
+  "expected_text": "If he is secure at all points, be prepared for him.",
+  "false_friend_pass": false,
+  "id": "sara-if-he-secure-at",
+  "text": "If he is secure at all points, be prepared for him.",
+  "seg": [
+   56,
+   56
+  ]
+ },
+ {
+  "output": "sara-if-he-superior-strength.opus",
+  "output_sha256": "25303f10bce9bfd92f951c636617f08a4908fd02f5dd53dcdc41d05c13539941",
+  "bytes": 15035,
+  "seconds": 3.621,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     227.75,
+     231.49
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.43,
+   "peak_db": -2.77,
+   "mel_cosine_to_A": 0.0627,
+   "mel_cosine_to_B": 0.9194,
+   "mel_l2_shift_from_A": 10.4016
+  },
+  "whisper_heard": "If he is in superior strength, evade him.",
+  "expected_text": "If he is in superior strength, evade him.",
+  "false_friend_pass": true,
+  "id": "sara-if-he-superior-strength",
+  "text": "If he is in superior strength, evade him.",
+  "seg": [
+   57,
+   57
+  ]
+ },
+ {
+  "output": "sara-if-your-opponent-choleric.opus",
+  "output_sha256": "bb4e6e2acba58ca0e1414208808072dcde51e490ebe9fd56ea13e4c4319a4d64",
+  "bytes": 17897,
+  "seconds": 4.261,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     231.29,
+     235.69
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.32,
+   "peak_db": -3.15,
+   "mel_cosine_to_A": 0.2922,
+   "mel_cosine_to_B": 0.9444,
+   "mel_l2_shift_from_A": 8.319
+  },
+  "whisper_heard": "If your opponent is of choleric temper, seek to irritate him.",
+  "expected_text": "If your opponent is of choleric temper, seek to irritate him.",
+  "false_friend_pass": true,
+  "id": "sara-if-your-opponent-choleric",
+  "text": "If your opponent is of choleric temper, seek to irritate him.",
+  "seg": [
+   58,
+   58
+  ]
+ },
+ {
+  "output": "sara-pretend-be-weak-that.opus",
+  "output_sha256": "33a022ee9d78813eb2bf83b767576f37f1cdcc4ecada234ce3a8c736db627695",
+  "bytes": 14100,
+  "seconds": 3.329,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     235.48999999999998,
+     238.93
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -18.67,
+   "peak_db": -2.77,
+   "mel_cosine_to_A": 0.1782,
+   "mel_cosine_to_B": 0.908,
+   "mel_l2_shift_from_A": 10.1603
+  },
+  "whisper_heard": "Pretend to be weak, that he may grow arrogant.",
+  "expected_text": "Pretend to be weak, that he may grow arrogant.",
+  "false_friend_pass": true,
+  "id": "sara-pretend-be-weak-that",
+  "text": "Pretend to be weak, that he may grow arrogant.",
+  "seg": [
+   59,
+   59
+  ]
+ },
+ {
+  "output": "sara-if-he-taking-his.opus",
+  "output_sha256": "7dd3575fc5b2517b25db5321436378debaa3fed51d79045798a99a319e360254",
+  "bytes": 14269,
+  "seconds": 3.389,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     238.73,
+     242.23000000000002
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -18.63,
+   "peak_db": -2.28,
+   "mel_cosine_to_A": 0.3665,
+   "mel_cosine_to_B": 0.8947,
+   "mel_l2_shift_from_A": 7.9646
+  },
+  "whisper_heard": "If he is taking his ease, give him no rest.",
+  "expected_text": "If he is taking his ease, give him no rest.",
+  "false_friend_pass": true,
+  "id": "sara-if-he-taking-his",
+  "text": "If he is taking his ease, give him no rest.",
+  "seg": [
+   60,
+   60
+  ]
+ },
+ {
+  "output": "sara-if-his-forces-are.opus",
+  "output_sha256": "16b1117b59b98a1cd4d2457389c247f7463076ec75726a7c26b1f81e2694e6be",
+  "bytes": 16370,
+  "seconds": 3.926,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     242.03,
+     246.09
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.87,
+   "peak_db": -2.79,
+   "mel_cosine_to_A": 0.7789,
+   "mel_cosine_to_B": 0.9512,
+   "mel_l2_shift_from_A": 5.2023
+  },
+  "whisper_heard": "If his forces are united, separate them.",
+  "expected_text": "If his forces are united, separate them.",
+  "false_friend_pass": true,
+  "id": "sara-if-his-forces-are",
+  "text": "If his forces are united, separate them.",
+  "seg": [
+   61,
+   61
+  ]
+ },
+ {
+  "output": "sara-attack-him-where-he.opus",
+  "output_sha256": "6ede72a5eeab6bbca09f3bf800963c94d6ffb3cbd4a91a757a2be781c41752a3",
+  "bytes": 11740,
+  "seconds": 2.871,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     245.44,
+     248.41
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -27.45,
+   "peak_db": -10.81,
+   "mel_cosine_to_A": 0.9796,
+   "mel_cosine_to_B": 0.5065,
+   "mel_l2_shift_from_A": 1.6033
+  },
+  "whisper_heard": "Attack him where he is unprepared.",
+  "expected_text": "Attack him where he is unprepared.",
+  "false_friend_pass": true,
+  "id": "sara-attack-him-where-he",
+  "text": "Attack him where he is unprepared.",
+  "seg": [
+   62,
+   62
+  ],
+  "pass2": [
+   -0.45,
+   -0.4
+  ]
+ },
+ {
+  "output": "sara-appear-where-you-are.opus",
+  "output_sha256": "e339d58a2705a977b0b25ead375d86b1fa8f6a2660a2a9c4ead76debf6af54e0",
+  "bytes": 14529,
+  "seconds": 3.476,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     248.16,
+     251.75
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -17.99,
+   "peak_db": -2.2,
+   "mel_cosine_to_A": -0.3415,
+   "mel_cosine_to_B": 0.9273,
+   "mel_l2_shift_from_A": 14.7329
+  },
+  "whisper_heard": "appear where you are not expected.",
+  "expected_text": "Appear where you are not expected.",
+  "false_friend_pass": true,
+  "id": "sara-appear-where-you-are",
+  "text": "Appear where you are not expected.",
+  "seg": [
+   63,
+   63
+  ],
+  "pass2": [
+   -0.45,
+   -0.1
+  ]
+ },
+ {
+  "output": "sara-these-military-devices-leading.opus",
+  "output_sha256": "51bd789a28142988783c80062bd141377ad3fa6be74543a6780a1331ee5476fb",
+  "bytes": 27574,
+  "seconds": 6.497,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     251.64999999999998,
+     258.37
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.4,
+   "peak_db": -2.68,
+   "mel_cosine_to_A": 0.504,
+   "mel_cosine_to_B": 0.9014,
+   "mel_l2_shift_from_A": 6.7995
+  },
+  "whisper_heard": "These military devices, leading to victory, must not be divulged beforehand.",
+  "expected_text": "These military devices, leading to victory, must not be divulged beforehand.",
+  "false_friend_pass": true,
+  "id": "sara-these-military-devices-leading",
+  "text": "These military devices, leading to victory, must not be divulged beforehand.",
+  "seg": [
+   64,
+   64
+  ]
+ },
+ {
+  "output": "sara-general-who-loses-battle.opus",
+  "output_sha256": "e5bd4c76cfec666d923839a9fd66f59c435d7dcec11f14f97c2613658d67d669",
+  "bytes": 19169,
+  "seconds": 4.517,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     263.89,
+     268.56
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.46,
+   "peak_db": -2.92,
+   "mel_cosine_to_A": 0.1148,
+   "mel_cosine_to_B": 0.9163,
+   "mel_l2_shift_from_A": 9.7643
+  },
+  "whisper_heard": "The general who loses a battle makes but few calculations beforehand.",
+  "expected_text": "The general who loses a battle makes but few calculations beforehand.",
+  "false_friend_pass": true,
+  "id": "sara-general-who-loses-battle",
+  "text": "The general who loses a battle makes but few calculations beforehand.",
+  "seg": [
+   67,
+   67
+  ],
+  "pass2": [
+   0.0,
+   -0.45
+  ]
+ },
+ {
+  "output": "sara-thus-do-many-calculations.opus",
+  "output_sha256": "e3aab5a55a597b0f2815282181d9f567a5196418df4b6452faf573f352c0bc17",
+  "bytes": 22435,
+  "seconds": 5.322,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     268.81,
+     274.31
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.85,
+   "peak_db": -1.13,
+   "mel_cosine_to_A": 0.1802,
+   "mel_cosine_to_B": 0.9239,
+   "mel_l2_shift_from_A": 8.8659
+  },
+  "whisper_heard": "Thus, do many calculations lead to victory and few calculations to defeat.",
+  "expected_text": "Thus do many calculations lead to victory, and few calculations to defeat.",
+  "false_friend_pass": true,
+  "id": "sara-thus-do-many-calculations",
+  "text": "Thus do many calculations lead to victory, and few calculations to defeat.",
+  "seg": [
+   68,
+   68
+  ]
+ },
+ {
+  "output": "sara-by-attention-this-point.opus",
+  "output_sha256": "8a9c60818137e91ca1a87d90713c25813d63239b96abedcf58655fc3c4c83c3e",
+  "bytes": 48531,
+  "seconds": 11.801,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     277.17,
+     289.37
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.75,
+   "peak_db": -1.43,
+   "mel_cosine_to_A": 0.5088,
+   "mel_cosine_to_B": 0.8391,
+   "mel_l2_shift_from_A": 7.5309
+  },
+  "whisper_heard": "It is by attention to this point that I can foresee who is likely to win or lose.",
+  "expected_text": "It is by attention to this point that I can foresee who is likely to win or lose.",
+  "false_friend_pass": true,
+  "id": "sara-by-attention-this-point",
+  "text": "It is by attention to this point that I can foresee who is likely to win or lose.",
+  "seg": [
+   71,
+   71
+  ]
+ },
+ {
+  "output": "sara-such-cost-raising-army.opus",
+  "output_sha256": "081c12e9bd32b20a594e19307b9876e139edcf849ad1f4dcadfefceba19a8652",
+  "bytes": 18905,
+  "seconds": 4.535,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     314.48,
+     319.17
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.6,
+   "peak_db": -1.23,
+   "mel_cosine_to_A": -0.0601,
+   "mel_cosine_to_B": 0.9301,
+   "mel_l2_shift_from_A": 11.1923
+  },
+  "whisper_heard": "Such is the cost of raising an army of 100,000 men.",
+  "expected_text": "Such is the cost of raising an army of a hundred thousand men.",
+  "false_friend_pass": false,
+  "id": "sara-such-cost-raising-army",
+  "text": "Such is the cost of raising an army of a hundred thousand men.",
+  "seg": [
+   77,
+   77
+  ],
+  "pass2": [
+   -0.45,
+   -0.4
+  ]
+ },
+ {
+  "output": "sara-if-you-lay-siege.opus",
+  "output_sha256": "43aa0ba319ae574fb89203d95bf58fb870b4edaa03c8d2343e6cf069fcdb6f98",
+  "bytes": 15883,
+  "seconds": 3.794,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     326.57,
+     330.48999999999995
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.8,
+   "peak_db": -4.76,
+   "mel_cosine_to_A": 0.0342,
+   "mel_cosine_to_B": 0.9433,
+   "mel_l2_shift_from_A": 9.5284
+  },
+  "whisper_heard": "If you lay siege to a town, you will exhaust your strength.",
+  "expected_text": "If you lay siege to a town, you will exhaust your strength.",
+  "false_friend_pass": true,
+  "id": "sara-if-you-lay-siege",
+  "text": "If you lay siege to a town, you will exhaust your strength.",
+  "seg": [
+   80,
+   80
+  ]
+ },
+ {
+  "output": "sara-then-no-man-however.opus",
+  "output_sha256": "f6f599975e8f9e8b9fc36ace7d3fbf5f034dbe83d04f90f15f6174007360fd28",
+  "bytes": 22879,
+  "seconds": 5.443,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     346.56,
+     352.18999999999994
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.4,
+   "peak_db": -2.75,
+   "mel_cosine_to_A": 0.3034,
+   "mel_cosine_to_B": 0.8901,
+   "mel_l2_shift_from_A": 8.2111
+  },
+  "whisper_heard": "Then no man, however wise, will be able to avert the consequences that must ensue.",
+  "expected_text": "Then no man, however wise, will be able to avert the consequences that must ensue.",
+  "false_friend_pass": true,
+  "id": "sara-then-no-man-however",
+  "text": "Then no man, however wise, will be able to avert the consequences that must ensue.",
+  "seg": [
+   85,
+   85
+  ],
+  "pass2": [
+   -0.45,
+   -0.1
+  ]
+ },
+ {
+  "output": "sara-there-no-instance-country.opus",
+  "output_sha256": "bf10ef8bded99fa243387d14cea63a11786e0e88edadad22a86f09275d83ada1",
+  "bytes": 18487,
+  "seconds": 4.393,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     360.65,
+     365.19
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.66,
+   "peak_db": -0.63,
+   "mel_cosine_to_A": 0.217,
+   "mel_cosine_to_B": 0.9017,
+   "mel_l2_shift_from_A": 8.7212
+  },
+  "whisper_heard": "There is no instance of a country having benefited from prolonged warfare.",
+  "expected_text": "There is no instance of a country having benefited from prolonged warfare.",
+  "false_friend_pass": true,
+  "id": "sara-there-no-instance-country",
+  "text": "There is no instance of a country having benefited from prolonged warfare.",
+  "seg": [
+   88,
+   88
+  ]
+ },
+ {
+  "output": "sara-skillful-soldier-does-not.opus",
+  "output_sha256": "98d3bcb123e1d73b7db381a5ca3fe03c5f6842f1bac8c0002a7ed124edebdd7b",
+  "bytes": 14685,
+  "seconds": 3.513,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     372.69,
+     376.32
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.88,
+   "peak_db": -3.35,
+   "mel_cosine_to_A": 0.0391,
+   "mel_cosine_to_B": 0.9362,
+   "mel_l2_shift_from_A": 9.2417
+  },
+  "whisper_heard": "The skillful soldier does not raise a second levy.",
+  "expected_text": "The skillful soldier does not raise a second levy.",
+  "false_friend_pass": true,
+  "id": "sara-skillful-soldier-does-not",
+  "text": "The skillful soldier does not raise a second levy.",
+  "seg": [
+   91,
+   91
+  ],
+  "pass2": [
+   0.0,
+   -0.45
+  ]
+ },
+ {
+  "output": "sara-neither-are-his-supply.opus",
+  "output_sha256": "e880c4149d61411287a0edce8bf6f53b8dd6d40d467ade00f4a38618312ed7b9",
+  "bytes": 16441,
+  "seconds": 3.855,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     376.12,
+     380.10999999999996
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.13,
+   "peak_db": -0.72,
+   "mel_cosine_to_A": -0.0275,
+   "mel_cosine_to_B": 0.9092,
+   "mel_l2_shift_from_A": 10.1563
+  },
+  "whisper_heard": "Neither are his supply wagons loaded more than twice.",
+  "expected_text": "Neither are his supply wagons loaded more than twice.",
+  "false_friend_pass": true,
+  "id": "sara-neither-are-his-supply",
+  "text": "Neither are his supply wagons loaded more than twice.",
+  "seg": [
+   92,
+   92
+  ],
+  "pass2": [
+   -0.45,
+   -0.1
+  ]
+ },
+ {
+  "output": "sara-contributing-maintain-army-at.opus",
+  "output_sha256": "430677d6352e4ffad310945250edfa6ebefcb0680aad1e6e6eb73b7f980361c8",
+  "bytes": 19308,
+  "seconds": 4.534,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     393.2,
+     397.89
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.49,
+   "peak_db": -2.43,
+   "mel_cosine_to_A": 0.3115,
+   "mel_cosine_to_B": 0.9106,
+   "mel_l2_shift_from_A": 8.6242
+  },
+  "whisper_heard": "Contributing to maintain an army at a distance causes the people to be impoverished.",
+  "expected_text": "Contributing to maintain an army at a distance causes the people to be impoverished.",
+  "false_friend_pass": true,
+  "id": "sara-contributing-maintain-army-at",
+  "text": "Contributing to maintain an army at a distance causes the people to be impoverished.",
+  "seg": [
+   96,
+   96
+  ],
+  "pass2": [
+   -0.45,
+   -0.4
+  ]
+ },
+ {
+  "output": "sara-when-their-substance-drained.opus",
+  "output_sha256": "ebdfa451e2203dfc74247f4a2126a99deda69ab0c37eaf52c8aeaa4cc57d2ec4",
+  "bytes": 22641,
+  "seconds": 5.377,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     406.65,
+     412.21
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.75,
+   "peak_db": -2.79,
+   "mel_cosine_to_A": 0.3372,
+   "mel_cosine_to_B": 0.9355,
+   "mel_l2_shift_from_A": 7.6635
+  },
+  "whisper_heard": "When their substance is drained away, the peasantry will be afflicted by heavy exactions.",
+  "expected_text": "When their substance is drained away, the peasantry will be afflicted by heavy exactions.",
+  "false_friend_pass": true,
+  "id": "sara-when-their-substance-drained",
+  "text": "When their substance is drained away, the peasantry will be afflicted by heavy exactions.",
+  "seg": [
+   99,
+   99
+  ]
+ },
+ {
+  "output": "sara-hence-wise-general-makes.opus",
+  "output_sha256": "13450a5107c0d9907ff7c81132bb8a6755aaef5493aecbcd56ea71ef3b0cbea3",
+  "bytes": 19675,
+  "seconds": 4.681,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     434.34999999999997,
+     439.19
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.11,
+   "peak_db": -1.08,
+   "mel_cosine_to_A": -0.0065,
+   "mel_cosine_to_B": 0.8977,
+   "mel_l2_shift_from_A": 10.5057
+  },
+  "whisper_heard": "Hence, a wise general makes a point of foraging on the enemy.",
+  "expected_text": "Hence, a wise general makes a point of foraging on the enemy.",
+  "false_friend_pass": true,
+  "id": "sara-hence-wise-general-makes",
+  "text": "Hence, a wise general makes a point of foraging on the enemy.",
+  "seg": [
+   105,
+   105
+  ]
+ },
+ {
+  "output": "sara-one-cart-load-enemy.opus",
+  "output_sha256": "647c960fb1e1204bdc1b06edbf3d683a55353030172a35f3199d9ca5c2999ef8",
+  "bytes": 19767,
+  "seconds": 4.493,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     438.99,
+     443.63
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -18.9,
+   "peak_db": -1.4,
+   "mel_cosine_to_A": 0.2541,
+   "mel_cosine_to_B": 0.9106,
+   "mel_l2_shift_from_A": 9.056
+  },
+  "whisper_heard": "One cartload of the enemy's provisions is equivalent to 20 of one's own.",
+  "expected_text": "One cart-load of the enemy's provisions is equivalent to twenty of one's own.",
+  "false_friend_pass": false,
+  "id": "sara-one-cart-load-enemy",
+  "text": "One cart-load of the enemy's provisions is equivalent to twenty of one's own.",
+  "seg": [
+   106,
+   106
+  ]
+ },
+ {
+  "output": "sara-captured-soldiers-should-be.opus",
+  "output_sha256": "e8443bf1b3b337022b5b2081261ecb38eaf80f527b4ccd6067351776540bf02a",
+  "bytes": 16541,
+  "seconds": 3.917,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     471.75,
+     475.78999999999996
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.5,
+   "peak_db": -1.67,
+   "mel_cosine_to_A": -0.0274,
+   "mel_cosine_to_B": 0.9547,
+   "mel_l2_shift_from_A": 11.1251
+  },
+  "whisper_heard": "The captured soldiers should be kindly treated and kept.",
+  "expected_text": "The captured soldiers should be kindly treated and kept.",
+  "false_friend_pass": true,
+  "id": "sara-captured-soldiers-should-be",
+  "text": "The captured soldiers should be kindly treated and kept.",
+  "seg": [
+   114,
+   114
+  ]
+ },
+ {
+  "output": "sara-this-called-using-conquered.opus",
+  "output_sha256": "6161b49187a8cdcb3e2e6df65cda08236e177fad9489b2838e164a73a076a9c5",
+  "bytes": 19426,
+  "seconds": 4.642,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     475.59,
+     480.39
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -18.98,
+   "peak_db": -3.21,
+   "mel_cosine_to_A": 0.0586,
+   "mel_cosine_to_B": 0.8924,
+   "mel_l2_shift_from_A": 10.0086
+  },
+  "whisper_heard": "This is called using the conquered foe to augment one's own strength.",
+  "expected_text": "This is called, Using the Conquered Foe to Augment One's Own Strength.",
+  "false_friend_pass": true,
+  "id": "sara-this-called-using-conquered",
+  "text": "This is called, Using the Conquered Foe to Augment One's Own Strength.",
+  "seg": [
+   115,
+   115
+  ]
+ },
+ {
+  "output": "sara-war-then-let-your.opus",
+  "output_sha256": "2bd2fef8686993040c3e9ef5be10575f2d955a20aba4124941ad9eebcfcd4e05",
+  "bytes": 22221,
+  "seconds": 5.174,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     479.74,
+     485.09
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.16,
+   "peak_db": -2.19,
+   "mel_cosine_to_A": 0.2175,
+   "mel_cosine_to_B": 0.8504,
+   "mel_l2_shift_from_A": 9.8337
+  },
+  "whisper_heard": "In more, then, let your great object be victory, not lengthy campaigns.",
+  "expected_text": "In war, then, let your great object be victory, not lengthy campaigns.",
+  "false_friend_pass": false,
+  "id": "sara-war-then-let-your",
+  "text": "In war, then, let your great object be victory, not lengthy campaigns.",
+  "seg": [
+   116,
+   116
+  ],
+  "pass2": [
+   -0.45,
+   -0.1
+  ]
+ },
+ {
+  "output": "sara-art-war-then-governed.opus",
+  "output_sha256": "d39760abdc4f1aedcfb4b3fb1338650614300d7440eab82cc4dd249238be24eb",
+  "bytes": 45790,
+  "seconds": 10.947,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     41.730000000000004,
+     53.05
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.28,
+   "peak_db": -2.27,
+   "mel_cosine_to_A": 0.6018,
+   "mel_cosine_to_B": 0.8938,
+   "mel_l2_shift_from_A": 5.9215
+  },
+  "whisper_heard": "The art of war, then, is governed by five constant factors, to be taken into account in one's deliberations, one seeking to determine the conditions obtaining in the field. These are the three main factors of the art of war. The art of war, then, is governed by five constant factors, to be taken into account in one's deliberations, one seeking to determine the conditions obtaining in the field. These are the three main factors of the art of war. The art of war, then, is governed by five constant factors, to be taken into account in one's deliberations, one seeking to determine the conditions obtaining in the field. These are the three main factors of the art of war. The art of war, then, is governed by five constant factors, to be taken into account in one's deliberations, one seeking to determine the conditions obtaining in the field.",
+  "expected_text": "The art of war, then, is governed by five constant factors, to be taken into account in one's deliberations, one seeking to determine the conditions obtaining in the field.",
+  "false_friend_pass": false,
+  "id": "sara-art-war-then-governed",
+  "text": "The art of war, then, is governed by five constant factors, to be taken into account in one's deliberations, one seeking to determine the conditions obtaining in the field.",
+  "seg": [
+   5,
+   6
+  ]
+ },
+ {
+  "output": "sara-moral-law-causes-people.opus",
+  "output_sha256": "d3a0a1b77c08d223ae6f00194fc919efaa08923a7f5fdc9934cc9f109a238f60",
+  "bytes": 42287,
+  "seconds": 9.949,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     65.87,
+     76.15
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.02,
+   "peak_db": -1.81,
+   "mel_cosine_to_A": 0.293,
+   "mel_cosine_to_B": 0.9076,
+   "mel_l2_shift_from_A": 8.2076
+  },
+  "whisper_heard": "The moral law causes the people to be in complete accord with their ruler, so that they will follow him regardless of their lives, undismayed by any danger.",
+  "expected_text": "The Moral Law causes the people to be in complete accord with their ruler so that they will follow him regardless of their lives, undismayed by any danger.",
+  "false_friend_pass": true,
+  "id": "sara-moral-law-causes-people",
+  "text": "The Moral Law causes the people to be in complete accord with their ruler so that they will follow him regardless of their lives, undismayed by any danger.",
+  "seg": [
+   13,
+   14
+  ]
+ },
+ {
+  "output": "sara-earth-comprises-distances-great.opus",
+  "output_sha256": "bdcf192302d650ef750f1d09c521ed3cdfcca792ae996bc205ca1612fb848868",
+  "bytes": 44654,
+  "seconds": 10.714,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     82.51,
+     93.59
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.97,
+   "peak_db": -1.06,
+   "mel_cosine_to_A": 0.0912,
+   "mel_cosine_to_B": 0.9392,
+   "mel_l2_shift_from_A": 9.1048
+  },
+  "whisper_heard": "The Earth comprises distances, great and small, danger and security, open ground and narrow passes, the chances of life and death.",
+  "expected_text": "Earth comprises distances, great and small, danger and security, open ground and narrow passes, the chances of life and death.",
+  "false_friend_pass": false,
+  "id": "sara-earth-comprises-distances-great",
+  "text": "The Earth comprises distances, great and small, danger and security, open ground and narrow passes, the chances of life and death.",
+  "seg": [
+   16,
+   17
+  ]
+ },
+ {
+  "output": "sara-by-method-and-discipline.opus",
+  "output_sha256": "15fd19f399d61e49752a8a98a017425cf8d0e929a80b40dd6c0a749e6eb6297e",
+  "bytes": 63683,
+  "seconds": 15.13,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     101.03,
+     116.67
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.98,
+   "peak_db": -0.73,
+   "mel_cosine_to_A": 0.3852,
+   "mel_cosine_to_B": 0.9163,
+   "mel_l2_shift_from_A": 7.2589
+  },
+  "whisper_heard": "By method and discipline are to be understood the marshalling of the Army in its proper subdivisions, the graduations of rank among the officers, the maintenance of roads by which supplies may reach the Army, and the control of military expenditure.",
+  "expected_text": "By method and discipline are to be understood the marshalling of the Army in its proper subdivisions, the graduations of rank among the officers, the maintenance of roads by which supplies may reach the army, and the control of military expenditure.",
+  "false_friend_pass": true,
+  "id": "sara-by-method-and-discipline",
+  "text": "By method and discipline are to be understood the marshalling of the Army in its proper subdivisions, the graduations of rank among the officers, the maintenance of roads by which supplies may reach the army, and the control of military expenditure.",
+  "seg": [
+   19,
+   21
+  ]
+ },
+ {
+  "output": "sara-therefore-your-deliberations-when.opus",
+  "output_sha256": "59ffba335d219ba97b41dbecfe37b8f2ebca4cad6acd39dc99a2f8df225f983a",
+  "bytes": 36537,
+  "seconds": 8.692,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     125.5,
+     134.49
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.25,
+   "peak_db": -2.58,
+   "mel_cosine_to_A": 0.5403,
+   "mel_cosine_to_B": 0.871,
+   "mel_l2_shift_from_A": 5.9769
+  },
+  "whisper_heard": "Therefore, in your deliberations, when seeking to determine the military conditions, let them be made the basis of a comparison in this wise.",
+  "expected_text": "Therefore in your deliberations, when seeking to determine the military conditions, let them be made the basis of a comparison in this wise.",
+  "false_friend_pass": true,
+  "id": "sara-therefore-your-deliberations-when",
+  "text": "Therefore in your deliberations, when seeking to determine the military conditions, let them be made the basis of a comparison in this wise.",
+  "seg": [
+   25,
+   26
+  ],
+  "pass2": [
+   -0.45,
+   -0.1
+  ]
+ },
+ {
+  "output": "sara-while-heeding-profit-my.opus",
+  "output_sha256": "ad602770759e5d238946ea2cc48210fabce66686f21434a7f0c9408a860a0b91",
+  "bytes": 32668,
+  "seconds": 7.738,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     187.64999999999998,
+     195.65
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.55,
+   "peak_db": -2.01,
+   "mel_cosine_to_A": 0.7719,
+   "mel_cosine_to_B": 0.8877,
+   "mel_l2_shift_from_A": 4.7826
+  },
+  "whisper_heard": "While heeding the profit of my counsel, avail yourself also of any helpful circumstances over and beyond the ordinary rules.",
+  "expected_text": "While heeding the profit of my counsel, avail yourself also of any helpful circumstances over and beyond the ordinary rules.",
+  "false_friend_pass": true,
+  "id": "sara-while-heeding-profit-my",
+  "text": "While heeding the profit of my counsel, avail yourself also of any helpful circumstances over and beyond the ordinary rules.",
+  "seg": [
+   46,
+   47
+  ]
+ },
+ {
+  "output": "sara-now-general-who-wins.opus",
+  "output_sha256": "50207885ba9a154188a9a3757484be7b1517b82b9bd14fb50a9128d505491e85",
+  "bytes": 24118,
+  "seconds": 5.729,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     258.17,
+     264.09
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.77,
+   "peak_db": -2.67,
+   "mel_cosine_to_A": 0.6618,
+   "mel_cosine_to_B": 0.8704,
+   "mel_l2_shift_from_A": 5.7835
+  },
+  "whisper_heard": "Now the general who wins a battle makes many calculations in his temple ere the battle is fought.",
+  "expected_text": "Now the general who wins a battle makes many calculations in his temple ere the battle is fought.",
+  "false_friend_pass": true,
+  "id": "sara-now-general-who-wins",
+  "text": "Now the general who wins a battle makes many calculations in his temple ere the battle is fought.",
+  "seg": [
+   65,
+   66
+  ]
+ },
+ {
+  "output": "sara-how-much-more-no.opus",
+  "output_sha256": "74bc75f16487e1355609c479afcc29040bde0247c4ee4af0a06a2bbbd9192722",
+  "bytes": 13364,
+  "seconds": 3.157,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     274.11,
+     277.37
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -18.38,
+   "peak_db": -1.02,
+   "mel_cosine_to_A": 0.2082,
+   "mel_cosine_to_B": 0.8948,
+   "mel_l2_shift_from_A": 10.2006
+  },
+  "whisper_heard": "How much more? No calculation at all.",
+  "expected_text": "How much more? No calculation at all.",
+  "false_friend_pass": true,
+  "id": "sara-how-much-more-no",
+  "text": "How much more? No calculation at all.",
+  "seg": [
+   69,
+   70
+  ]
+ },
+ {
+  "output": "sara-sun-tzu-said-operations.opus",
+  "output_sha256": "bee78708666b89ca6de5ed019fd33e9ad513da67ab25e732474d5337d884165d",
+  "bytes": 105598,
+  "seconds": 25.106,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     289.17,
+     315.13
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.8,
+   "peak_db": -0.67,
+   "mel_cosine_to_A": 0.2794,
+   "mel_cosine_to_B": 0.9236,
+   "mel_l2_shift_from_A": 7.922
+  },
+  "whisper_heard": "Sun Tzu said, in the operations of war, where there are in the field a thousand swift chariots, as many heavy chariots, and a hundred thousand male-clad soldiers, with provisions enough to carry them a thousand li, the expenditure at home and at the front, including entertainment of guests, small items such as glue and paint, and some spent on chariots and armour, will reach the total of 1,000 ounces of silver per day.",
+  "expected_text": "Sun Tzu said, in the operations of war, where there are in the field a thousand swift chariots, as many heavy chariots, and a hundred thousand male-clad soldiers, with provisions enough to carry them a thousand li, the expenditure at home and at the front, including entertainment of guests, small items such as glue and paint, and some spent on chariots and armor, will reach the total of a thousand ounces of silver per day.",
+  "false_friend_pass": false,
+  "id": "sara-sun-tzu-said-operations",
+  "text": "Sun Tzu said, in the operations of war, where there are in the field a thousand swift chariots, as many heavy chariots, and a hundred thousand mail-clad soldiers, with provisions enough to carry them a thousand li, the expenditure at home and at the front, including entertainment of guests, small items such as glue and paint, and some spent on chariots and armor, will reach the total of a thousand ounces of silver per day.",
+  "seg": [
+   72,
+   76
+  ]
+ },
+ {
+  "output": "sara-when-you-engage-actual.opus",
+  "output_sha256": "d55a7935e490e74348e4d51066ce4748ead07e6218584b03ef976daea4594c5f",
+  "bytes": 30530,
+  "seconds": 7.158,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     319.37,
+     326.77
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.42,
+   "peak_db": -1.93,
+   "mel_cosine_to_A": 0.5179,
+   "mel_cosine_to_B": 0.865,
+   "mel_l2_shift_from_A": 7.075
+  },
+  "whisper_heard": "When you engage in actual fighting, if victory is long in coming, then men's weapons will grow dull and their ardor will be damped.",
+  "expected_text": "When you engage in actual fighting, if victory is long in coming, then men's weapons will grow dull and their ardor will be damped.",
+  "false_friend_pass": true,
+  "id": "sara-when-you-engage-actual",
+  "text": "When you engage in actual fighting, if victory is long in coming, then men's weapons will grow dull and their ardor will be damped.",
+  "seg": [
+   78,
+   79
+  ]
+ },
+ {
+  "output": "sara-again-if-campaign-protracted.opus",
+  "output_sha256": "e2d5195b52f1ada86b97b23448d6661fa131ffd61ad55607b2b721f9db046e4b",
+  "bytes": 25569,
+  "seconds": 6.054,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     330.28999999999996,
+     336.54999999999995
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.38,
+   "peak_db": -1.39,
+   "mel_cosine_to_A": 0.2517,
+   "mel_cosine_to_B": 0.8958,
+   "mel_l2_shift_from_A": 8.5958
+  },
+  "whisper_heard": "Again, if the campaign is protracted, the resources of the state will not be equal to the strain.",
+  "expected_text": "Again, if the campaign is protracted, the resources of the state will not be equal to the strain.",
+  "false_friend_pass": true,
+  "id": "sara-again-if-campaign-protracted",
+  "text": "Again, if the campaign is protracted, the resources of the state will not be equal to the strain.",
+  "seg": [
+   81,
+   82
+  ]
+ },
+ {
+  "output": "sara-now-when-your-weapons.opus",
+  "output_sha256": "8cdd553901398caaba475d74fb363c67ea5f8bc5f9197f7bf3a5d8f3d328b040",
+  "bytes": 42040,
+  "seconds": 10.068,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     336.34999999999997,
+     346.76
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.38,
+   "peak_db": -2.15,
+   "mel_cosine_to_A": 0.4068,
+   "mel_cosine_to_B": 0.8752,
+   "mel_l2_shift_from_A": 7.9761
+  },
+  "whisper_heard": "Now, when your weapons are dulled, your art are damped, your strength exhausted and your treasure spent, other chieftains will spring up to take advantage of your extremity.",
+  "expected_text": "Now, when your weapons are dulled, your ardor damped, your strength exhausted, and your treasure spent, other chieftains will spring up to take advantage of your extremity.",
+  "false_friend_pass": false,
+  "id": "sara-now-when-your-weapons",
+  "text": "Now, when your weapons are dulled, your ardor damped, your strength exhausted, and your treasure spent, other chieftains will spring up to take advantage of your extremity.",
+  "seg": [
+   83,
+   84
+  ],
+  "pass2": [
+   0.0,
+   -0.45
+  ]
+ },
+ {
+  "output": "sara-thus-though-we-have.opus",
+  "output_sha256": "4c2ee892fdcf5e8a15c2ab841816b2ebbff1cee5a1c6da20aea4f868a90839b5",
+  "bytes": 35392,
+  "seconds": 8.475,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     352.09,
+     360.84999999999997
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.73,
+   "peak_db": -1.55,
+   "mel_cosine_to_A": 0.4295,
+   "mel_cosine_to_B": 0.8656,
+   "mel_l2_shift_from_A": 5.878
+  },
+  "whisper_heard": "Thus, though we have heard of stupid haste in war, cleverness has never been seen associated with long delays.",
+  "expected_text": "Thus, though we have heard of stupid haste in war, cleverness has never been seen associated with long delays.",
+  "false_friend_pass": true,
+  "id": "sara-thus-though-we-have",
+  "text": "Thus, though we have heard of stupid haste in war, cleverness has never been seen associated with long delays.",
+  "seg": [
+   86,
+   87
+  ]
+ },
+ {
+  "output": "sara-only-one-who-thoroughly.opus",
+  "output_sha256": "2d7666d36cc86f228abe5d7b85a0781bc1c4bc1167a6975a8cd1128c2a994a44",
+  "bytes": 32096,
+  "seconds": 7.64,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     364.99,
+     372.89
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.5,
+   "peak_db": -0.52,
+   "mel_cosine_to_A": 0.2802,
+   "mel_cosine_to_B": 0.8622,
+   "mel_l2_shift_from_A": 8.7408
+  },
+  "whisper_heard": "It is only one who is thoroughly acquainted with the evils of war that can thoroughly understand the profitable way of carrying it on.",
+  "expected_text": "It is only one who is thoroughly acquainted with the evils of war that can thoroughly understand the profitable way of carrying it on.",
+  "false_friend_pass": true,
+  "id": "sara-only-one-who-thoroughly",
+  "text": "It is only one who is thoroughly acquainted with the evils of war that can thoroughly understand the profitable way of carrying it on.",
+  "seg": [
+   89,
+   90
+  ]
+ },
+ {
+  "output": "sara-bring-war-material-with.opus",
+  "output_sha256": "bc657bfec3e654d172ab61fa30ace7697b72a9993c309d2c02bcd9479d36ccda",
+  "bytes": 30101,
+  "seconds": 7.219,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     380.01,
+     387.47999999999996
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.85,
+   "peak_db": -2.66,
+   "mel_cosine_to_A": 0.213,
+   "mel_cosine_to_B": 0.8545,
+   "mel_l2_shift_from_A": 8.7089
+  },
+  "whisper_heard": "Bring war material with you from home, but forage on the enemy. Thus the army will have food enough for its needs.",
+  "expected_text": "Bring war material with you from home, but forage on the enemy, thus the army will have food enough for its needs.",
+  "false_friend_pass": true,
+  "id": "sara-bring-war-material-with",
+  "text": "Bring war material with you from home, but forage on the enemy, thus the army will have food enough for its needs.",
+  "seg": [
+   93,
+   94
+  ],
+  "pass2": [
+   0.0,
+   -0.45
+  ]
+ },
+ {
+  "output": "sara-on-other-hand-proximity.opus",
+  "output_sha256": "f4f365ce7ead5a5089c3e6150af4d77606b75fddcb408d6aa03ce77e0e3f919f",
+  "bytes": 36000,
+  "seconds": 8.474,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     398.09,
+     406.84999999999997
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.67,
+   "peak_db": 0.0,
+   "mel_cosine_to_A": 0.1929,
+   "mel_cosine_to_B": 0.9336,
+   "mel_l2_shift_from_A": 9.2377
+  },
+  "whisper_heard": "On the other hand, the proximity of an army causes prices to go up and high prices cause the people's substance to be drained away.",
+  "expected_text": "On the other hand, the proximity of an army causes prices to go up, and high prices cause the people's substance to be drained away.",
+  "false_friend_pass": true,
+  "id": "sara-on-other-hand-proximity",
+  "text": "On the other hand, the proximity of an army causes prices to go up, and high prices cause the people's substance to be drained away.",
+  "seg": [
+   97,
+   98
+  ]
+ },
+ {
+  "output": "sara-with-this-loss-substance.opus",
+  "output_sha256": "7d67bae886949cfc9327fd8fc92197e63052c9ea2c9b0e1697030ac52e805944",
+  "bytes": 35703,
+  "seconds": 8.497,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     412.01,
+     420.78999999999996
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.38,
+   "peak_db": -1.49,
+   "mel_cosine_to_A": 0.2278,
+   "mel_cosine_to_B": 0.9206,
+   "mel_l2_shift_from_A": 7.944
+  },
+  "whisper_heard": "With this loss of substance and exhaustion of strength, the homes of the people will be stripped bare, and three tenths of their income will be dissipated.",
+  "expected_text": "With this loss of substance and exhaustion of strength, the homes of the people will be stripped bare, and three-tenths of their income will be dissipated.",
+  "false_friend_pass": true,
+  "id": "sara-with-this-loss-substance",
+  "text": "With this loss of substance and exhaustion of strength, the homes of the people will be stripped bare, and three-tenths of their income will be dissipated.",
+  "seg": [
+   100,
+   101
+  ]
+ },
+ {
+  "output": "sara-while-government-expenses-for.opus",
+  "output_sha256": "b78f6a45eb8163232f9a60e49f9126aaf5acb4ff93477d4a4b0a4e224f393c98",
+  "bytes": 57872,
+  "seconds": 13.838,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     420.14,
+     434.44999999999993
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.98,
+   "peak_db": -0.74,
+   "mel_cosine_to_A": 0.751,
+   "mel_cosine_to_B": 0.9238,
+   "mel_l2_shift_from_A": 5.2102
+  },
+  "whisper_heard": "While government expenses for broken chariots, worn out horses, breastplates and helmets, bows and arrows, spears and shields, protective mantles, draught dachshund and heavy wagons will amount to four tenths of its total revenue.",
+  "expected_text": "While government expenses for broken chariots, worn-out horses, breast-plates and helmets, bows and arrows, spears and shields, protective mantles, draught dachshund and heavy wagons will amount to four-tenths of its total revenue.",
+  "false_friend_pass": false,
+  "id": "sara-while-government-expenses-for",
+  "text": "While government expenses for broken chariots, worn-out horses, breast-plates and helmets, bows and arrows, spears and shields, protective mantles, draught dachshund and heavy wagons will amount to four-tenths of its total revenue.",
+  "seg": [
+   102,
+   104
+  ],
+  "pass2": [
+   -0.45,
+   -0.1
+  ]
+ },
+ {
+  "output": "sara-now-order-kill-enemy.opus",
+  "output_sha256": "92a47675929411b14213b96b2bac6cfc97dc350c2f392391404745a13500315b",
+  "bytes": 34766,
+  "seconds": 8.195,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     449.89,
+     458.36
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -18.79,
+   "peak_db": -2.93,
+   "mel_cosine_to_A": 0.2143,
+   "mel_cosine_to_B": 0.8942,
+   "mel_l2_shift_from_A": 9.4398
+  },
+  "whisper_heard": "Now in order to kill the enemy, our men must be roused to anger. But there may be advantage from defeating the enemy. They must have their rewards.",
+  "expected_text": "Now in order to kill the enemy our men must be roused to anger, but there may be advantage from defeating the enemy, they must have their rewards.",
+  "false_friend_pass": true,
+  "id": "sara-now-order-kill-enemy",
+  "text": "Now in order to kill the enemy our men must be roused to anger, but there may be advantage from defeating the enemy, they must have their rewards.",
+  "seg": [
+   108,
+   109
+  ],
+  "pass2": [
+   0.0,
+   -0.45
+  ]
+ },
+ {
+  "output": "sara-therefore-chariot-fighting-when.opus",
+  "output_sha256": "1f3ad70af529a8fe3eccd4238b48dab5619e0e2c36aa4664a440c7f655f151c0",
+  "bytes": 27076,
+  "seconds": 6.452,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     458.16,
+     464.8299999999999
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.79,
+   "peak_db": -2.88,
+   "mel_cosine_to_A": 0.8833,
+   "mel_cosine_to_B": 0.8431,
+   "mel_l2_shift_from_A": 3.5352
+  },
+  "whisper_heard": "Therefore, in chariot fighting, when ten or more chariots have been taken, those should be rewarded who took the first.",
+  "expected_text": "Therefore in chariot fighting, when ten or more chariots have been taken, those should be rewarded who took the first.",
+  "false_friend_pass": true,
+  "id": "sara-therefore-chariot-fighting-when",
+  "text": "Therefore in chariot fighting, when ten or more chariots have been taken, those should be rewarded who took the first.",
+  "seg": [
+   110,
+   111
+  ],
+  "pass2": [
+   -0.45,
+   -0.1
+  ]
+ },
+ {
+  "output": "sara-our-own-flags-should.opus",
+  "output_sha256": "9decf4ce701e3fe36f182c0906896847253b9168f9badd881149940fe9cdd991",
+  "bytes": 29788,
+  "seconds": 6.983,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     464.72999999999996,
+     471.95
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.51,
+   "peak_db": -1.88,
+   "mel_cosine_to_A": 0.1571,
+   "mel_cosine_to_B": 0.9157,
+   "mel_l2_shift_from_A": 9.3183
+  },
+  "whisper_heard": "Our own flags should be substituted for those of the enemy, and their chariots mingled and used in conjunction with ours.",
+  "expected_text": "Our own flags should be substituted for those of the enemy, and their chariots mingled and used in conjunction with ours.",
+  "false_friend_pass": true,
+  "id": "sara-our-own-flags-should",
+  "text": "Our own flags should be substituted for those of the enemy, and their chariots mingled and used in conjunction with ours.",
+  "seg": [
+   112,
+   113
+  ]
+ },
+ {
+  "output": "sara-thus-may-be-known.opus",
+  "output_sha256": "79a221521409c1a4b267e83ea3eaa046f18c629b5dbfd2d676b4b5043fadd525",
+  "bytes": 42051,
+  "seconds": 10.061,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     484.99,
+     495.39
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.42,
+   "peak_db": -1.19,
+   "mel_cosine_to_A": 0.1286,
+   "mel_cosine_to_B": 0.8942,
+   "mel_l2_shift_from_A": 10.1104
+  },
+  "whisper_heard": "Thus it may be known that the leader of armies is the arbiter of the people's fate, the man on whom it depends whether the nation shall be in peace or in peril.",
+  "expected_text": "Thus it may be known that the Leader of Armies is the arbiter of the people's fate, the man on whom it depends whether the nation shall be in peace or in peril.",
+  "false_friend_pass": true,
+  "id": "sara-thus-may-be-known",
+  "text": "Thus it may be known that the Leader of Armies is the arbiter of the people's fate, the man on whom it depends whether the nation shall be in peace or in peril.",
+  "seg": [
+   117,
+   118
+  ]
+ },
+ {
+  "output": "sara-according-circumstances-are-favourable.opus",
+  "output_sha256": "ba028045114c4ad8bbad246e5cc7cb316f3e127b69c41fc3cf6246cfbb18aa6c",
+  "bytes": 21173,
+  "seconds": 5.035,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     195.05,
+     200.25
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.32,
+   "peak_db": -2.83,
+   "mel_cosine_to_A": 0.3275,
+   "mel_cosine_to_B": 0.8518,
+   "mel_l2_shift_from_A": 8.5851
+  },
+  "whisper_heard": "According as circumstances are favorable, one should modify one's plans.",
+  "expected_text": "According as circumstances are favorable, one should modify one's plans.",
+  "false_friend_pass": true,
+  "id": "sara-according-circumstances-are-favourable",
+  "text": "According as circumstances are favorable, one should modify one's plans.",
+  "seg": [
+   48,
+   48
+  ]
+ },
+ {
+  "output": "sara-and-likewise-single-picul.opus",
+  "output_sha256": "a38ce7b537183129b8bb2b9c54c545b210acd7d9072ffee89fc131e48731a5f9",
+  "bytes": 27259,
+  "seconds": 6.538,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f.mp3",
+    "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+    "span": [
+     443.13,
+     449.89
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.27,
+   "peak_db": -2.1,
+   "mel_cosine_to_A": -0.0697,
+   "mel_cosine_to_B": 0.8967,
+   "mel_l2_shift_from_A": 10.7586
+  },
+  "whisper_heard": "And likewise, a single pickle of his Proventer is equivalent to 20 from one's own store.",
+  "expected_text": "And likewise a single picul of his provender is equivalent to twenty from one's own store.",
+  "false_friend_pass": false,
+  "id": "sara-and-likewise-single-picul",
+  "text": "And likewise a single picul of his provender is equivalent to twenty from one's own store.",
+  "seg": [
+   107,
+   107
+  ]
+ },
+ {
+  "output": "sara-thus-highest-form-generalship.opus",
+  "output_sha256": "2931618440cb855f16f1915bb32df42e1fd0e70d78bcec96f8517c13c5c46646",
+  "bytes": 41195,
+  "seconds": 9.922,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     54.67,
+     59.8
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -21.83,
+   "peak_db": -2.16,
+   "mel_cosine_to_A": 0.4294,
+   "mel_cosine_to_B": 0.4464,
+   "mel_l2_shift_from_A": 11.5194
+  },
+  "whisper_heard": "Thus the highest fan of generalship is to bulk the enemy's plans.",
+  "expected_text": "Thus, the highest form of generalship is to balk the enemy's plans.",
+  "false_friend_pass": false,
+  "id": "sara-thus-highest-form-generalship",
+  "text": "Thus, the highest form of generalship is to balk the enemy's plans.",
+  "seg": [
+   8,
+   8
+  ],
+  "carrier": "suntzu_f_03-04.mp3"
+ },
+ {
+  "output": "sara-next-best-prevent-junction.opus",
+  "output_sha256": "23d50140883975e68cc2514fe13ff3fb055098e440bf555d1c92fc3353ed7ee4",
+  "bytes": 32773,
+  "seconds": 7.639,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     59.55,
+     63.5
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.21,
+   "peak_db": -3.09,
+   "mel_cosine_to_A": 0.23,
+   "mel_cosine_to_B": 0.5789,
+   "mel_l2_shift_from_A": 11.405
+  },
+  "whisper_heard": "The next best is to prevent the junction of the enemy's forces.",
+  "expected_text": "The next best is to prevent the junction of the enemy's forces.",
+  "false_friend_pass": true,
+  "id": "sara-next-best-prevent-junction",
+  "text": "The next best is to prevent the junction of the enemy's forces.",
+  "seg": [
+   9,
+   9
+  ],
+  "carrier": "suntzu_f_03-04.mp3"
+ },
+ {
+  "output": "sara-and-worst-policy-all.opus",
+  "output_sha256": "437317e89eee00a99a25c15977ab85cf995d84141e37677e893cc1c920aa8815",
+  "bytes": 36643,
+  "seconds": 8.683,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     67.35000000000001,
+     71.84
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.34,
+   "peak_db": -3.82,
+   "mel_cosine_to_A": 0.4452,
+   "mel_cosine_to_B": 0.391,
+   "mel_l2_shift_from_A": 10.9592
+  },
+  "whisper_heard": "And the worst policy of all is to besiege world cities.",
+  "expected_text": "And the worst policy of all is to besiege walled cities.",
+  "false_friend_pass": false,
+  "id": "sara-and-worst-policy-all",
+  "text": "And the worst policy of all is to besiege walled cities.",
+  "seg": [
+   11,
+   11
+  ],
+  "carrier": "suntzu_f_03-04.mp3"
+ },
+ {
+  "output": "sara-therefore-skillful-leader-subdues.opus",
+  "output_sha256": "1b56c8853a337f3e4add689f255e8a8b6739b802b60837f07ca75d4e8127fe15",
+  "bytes": 35950,
+  "seconds": 8.297,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     102.99000000000001,
+     107.28
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.43,
+   "peak_db": -3.75,
+   "mel_cosine_to_A": 0.4073,
+   "mel_cosine_to_B": 0.4689,
+   "mel_l2_shift_from_A": 11.3222
+  },
+  "whisper_heard": "Therefore, the Skyfall Leader subdues the enemy's troops without any fighting.",
+  "expected_text": "Therefore the skillful leader subdues the enemy's troops without any fighting.",
+  "false_friend_pass": false,
+  "id": "sara-therefore-skillful-leader-subdues",
+  "text": "Therefore the skillful leader subdues the enemy's troops without any fighting.",
+  "seg": [
+   19,
+   19
+  ],
+  "carrier": "suntzu_f_03-04.mp3"
+ },
+ {
+  "output": "sara-he-captures-their-cities.opus",
+  "output_sha256": "0a6fa20ad593e48d449ffaea15254b84e003af575b352b935444f1f510d5f3dc",
+  "bytes": 25337,
+  "seconds": 6.054,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     107.03,
+     110.16000000000001
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.02,
+   "peak_db": -0.4,
+   "mel_cosine_to_A": 0.2561,
+   "mel_cosine_to_B": 0.506,
+   "mel_l2_shift_from_A": 11.3233
+  },
+  "whisper_heard": "He captures their cities without laying siege to them.",
+  "expected_text": "He captures their cities without laying siege to them.",
+  "false_friend_pass": true,
+  "id": "sara-he-captures-their-cities",
+  "text": "He captures their cities without laying siege to them.",
+  "seg": [
+   20,
+   20
+  ],
+  "carrier": "suntzu_f_03-04.mp3"
+ },
+ {
+  "output": "sara-he-overthrows-their-kingdom.opus",
+  "output_sha256": "eb03a91ef86df47dcdbfae3ea0d28e8c560d3b253a3e9989dd7509b6eb8861a2",
+  "bytes": 39390,
+  "seconds": 9.457,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     109.91000000000001,
+     114.80000000000001
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.84,
+   "peak_db": -3.86,
+   "mel_cosine_to_A": 0.649,
+   "mel_cosine_to_B": 0.3894,
+   "mel_l2_shift_from_A": 10.6304
+  },
+  "whisper_heard": "He overthrows their kingdom without lengthy operations in the field.",
+  "expected_text": "He overthrows their kingdom without lengthy operations in the field.",
+  "false_friend_pass": true,
+  "id": "sara-he-overthrows-their-kingdom",
+  "text": "He overthrows their kingdom without lengthy operations in the field.",
+  "seg": [
+   21,
+   21
+  ],
+  "carrier": "suntzu_f_03-04.mp3"
+ },
+ {
+  "output": "sara-this-method-attacking-by.opus",
+  "output_sha256": "b9e0a21db88e004d4352f15e2cd08fb1a04b1f2f944f24ad14659760133c0382",
+  "bytes": 31295,
+  "seconds": 7.641,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     122.45,
+     126.4
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -22.2,
+   "peak_db": -2.74,
+   "mel_cosine_to_A": 0.3117,
+   "mel_cosine_to_B": 0.4563,
+   "mel_l2_shift_from_A": 11.4072
+  },
+  "whisper_heard": "This is the method of attacking my stratagem.",
+  "expected_text": "This is the method of attacking by stratagem.",
+  "false_friend_pass": false,
+  "id": "sara-this-method-attacking-by",
+  "text": "This is the method of attacking by stratagem.",
+  "seg": [
+   24,
+   24
+  ],
+  "carrier": "suntzu_f_03-04.mp3"
+ },
+ {
+  "output": "sara-now-general-bulwark-state.opus",
+  "output_sha256": "87b3ad8553a20d421048e155e3a02962b7e73835f81029ccd72462af52d47f6e",
+  "bytes": 24350,
+  "seconds": 5.899,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     154.73000000000002,
+     157.78
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.72,
+   "peak_db": -4.28,
+   "mel_cosine_to_A": 0.3995,
+   "mel_cosine_to_B": 0.4702,
+   "mel_l2_shift_from_A": 11.1809
+  },
+  "whisper_heard": "Now the general is the ball yacht of the state.",
+  "expected_text": "Now the general is the bulwark of the state.",
+  "false_friend_pass": false,
+  "id": "sara-now-general-bulwark-state",
+  "text": "Now the general is the bulwark of the state.",
+  "seg": [
+   32,
+   32
+  ],
+  "carrier": "suntzu_f_03-04.mp3"
+ },
+ {
+  "output": "sara-if-bulwark-defective-state.opus",
+  "output_sha256": "17aae0c877e115f8a876a3b8c53dc5706e67317795e330151e6ce72b48da9baa",
+  "bytes": 30291,
+  "seconds": 7.174,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     161.25,
+     164.96
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.64,
+   "peak_db": -0.47,
+   "mel_cosine_to_A": 0.1977,
+   "mel_cosine_to_B": 0.5175,
+   "mel_l2_shift_from_A": 12.7418
+  },
+  "whisper_heard": "If a bulwark is defective, the state will be weak.",
+  "expected_text": "If the bulwark is defective, the state will be weak.",
+  "false_friend_pass": false,
+  "id": "sara-if-bulwark-defective-state",
+  "text": "If the bulwark is defective, the state will be weak.",
+  "seg": [
+   34,
+   34
+  ],
+  "carrier": "suntzu_f_03-04.mp3"
+ },
+ {
+  "output": "sara-lift-autumn-hair-no.opus",
+  "output_sha256": "24aa874a7437167fc68b6ae99c0196a22c26958abbfa92b8d1663868eb17f96a",
+  "bytes": 33007,
+  "seconds": 7.638,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     346.39,
+     350.34
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.16,
+   "peak_db": -2.9,
+   "mel_cosine_to_A": 0.4156,
+   "mel_cosine_to_B": 0.5512,
+   "mel_l2_shift_from_A": 11.3432
+  },
+  "whisper_heard": "To lift an autumn hair is no sign of great strength.",
+  "expected_text": "To lift an autumn hair is no sign of great strength.",
+  "false_friend_pass": true,
+  "id": "sara-lift-autumn-hair-no",
+  "text": "To lift an autumn hair is no sign of great strength.",
+  "seg": [
+   78,
+   78
+  ],
+  "carrier": "suntzu_f_03-04.mp3"
+ },
+ {
+  "output": "sara-he-wins-his-battles.opus",
+  "output_sha256": "fe300ab37326a73cb55079f28f0dfe43eae2ca5e5f8412bd86b1adb4468d5a20",
+  "bytes": 31102,
+  "seconds": 7.295,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     370.63,
+     374.4
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.38,
+   "peak_db": -1.83,
+   "mel_cosine_to_A": 0.4502,
+   "mel_cosine_to_B": 0.4087,
+   "mel_l2_shift_from_A": 11.2221
+  },
+  "whisper_heard": "He wins his battles by making no mistakes.",
+  "expected_text": "He wins his battles by making no mistakes.",
+  "false_friend_pass": true,
+  "id": "sara-he-wins-his-battles",
+  "text": "He wins his battles by making no mistakes.",
+  "seg": [
+   84,
+   84
+  ],
+  "carrier": "suntzu_f_03-04.mp3"
+ },
+ {
+  "output": "sara-consummate-leader-cultivates-moral.opus",
+  "output_sha256": "a2a2d8e4df9a6573f0659b6394e879ad7904ddbc532432ca4a18fc763b56dee6",
+  "bytes": 52247,
+  "seconds": 11.63,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     402.22999999999996,
+     408.23999999999995
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -18.81,
+   "peak_db": -1.74,
+   "mel_cosine_to_A": 0.4018,
+   "mel_cosine_to_B": 0.4965,
+   "mel_l2_shift_from_A": 11.1441
+  },
+  "whisper_heard": "The consummate leader cultivates the now I know, and strictly adheres to method and discipline.",
+  "expected_text": "The consummate leader cultivates the moral law and strictly adheres to method and discipline.",
+  "false_friend_pass": false,
+  "id": "sara-consummate-leader-cultivates-moral",
+  "text": "The consummate leader cultivates the moral law and strictly adheres to method and discipline.",
+  "seg": [
+   91,
+   91
+  ],
+  "carrier": "suntzu_f_03-04.mp3"
+ },
+ {
+  "output": "sara-with-his-forces-intact.opus",
+  "output_sha256": "b48898837008d34d77b0b1c149f93cdbe6452309a1446b82847e6fb25cfb4026",
+  "bytes": 67045,
+  "seconds": 15.763,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     114.55000000000001,
+     122.7
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.48,
+   "peak_db": -2.2,
+   "mel_cosine_to_A": 0.501,
+   "mel_cosine_to_B": 0.4733,
+   "mel_l2_shift_from_A": 11.1868
+  },
+  "whisper_heard": "With his forces intact, he will dispute the mastery of the Empire, and thus, without losing a man, his triumph will be complete.",
+  "expected_text": "With his forces intact he will dispute the mastery of the Empire, and thus without losing a man his triumph will be complete.",
+  "false_friend_pass": true,
+  "id": "sara-with-his-forces-intact",
+  "text": "With his forces intact he will dispute the mastery of the Empire, and thus without losing a man his triumph will be complete.",
+  "seg": [
+   22,
+   23
+  ],
+  "carrier": "suntzu_f_03-04.mp3"
+ },
+ {
+  "output": "sara-hence-skillful-fighter-puts.opus",
+  "output_sha256": "9ac52660c01730a7e6c453017a6a0ae796c1ba80816ca831f7a5a83c7274061b",
+  "bytes": 73287,
+  "seconds": 17.395,
+  "weights": {
+   "carrier_A": 0.62,
+   "timbre_B": 0.38
+  },
+  "normalization": {
+   "f0_semitones": -1.8,
+   "formant_scale": 0.93,
+   "tempo_scale": 0.95,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "suntzu_f_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     381.40999999999997,
+     390.4
+    ]
+   },
+   "B": {
+    "file": "epictetus.mp3",
+    "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+    "span": [
+     84.88,
+     90.24
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.33,
+   "peak_db": -2.05,
+   "mel_cosine_to_A": 0.3446,
+   "mel_cosine_to_B": 0.5049,
+   "mel_l2_shift_from_A": 11.0081
+  },
+  "whisper_heard": "Hence the skillful fighter puts himself into a position which makes defeat impossible and does not miss the moment for defeating the enemy.",
+  "expected_text": "Hence the skillful fighter puts himself into a position which makes defeat impossible and does not miss the moment for defeating the enemy.",
+  "false_friend_pass": true,
+  "id": "sara-hence-skillful-fighter-puts",
+  "text": "Hence the skillful fighter puts himself into a position which makes defeat impossible and does not miss the moment for defeating the enemy.",
+  "seg": [
+   87,
+   88
+  ],
+  "carrier": "suntzu_f_03-04.mp3"
+ }
+]

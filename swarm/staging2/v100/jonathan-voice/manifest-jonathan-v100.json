@@ -1,0 +1,2195 @@
+[
+  {
+    "output": "jon-epi-01.opus",
+    "output_sha256": "a13b7deb8f6da6c83b8200d8294521706f7a6af1e25820d54edec5b3e6f8ab2b",
+    "bytes": 7409,
+    "seconds": 1.701,
+    "weights": {
+      "carrier_A": 0.12,
+      "timbre_B": 0.88
+    },
+    "normalization": {
+      "f0_semitones": 0.0,
+      "formant_scale": 1.0,
+      "tempo_scale": 0.98,
+      "loudnorm_lufs": -18.0
+    },
+    "sources": {
+      "A": {
+        "file": "epictetus.mp3",
+        "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+        "span": [
+          84.89999999999999,
+          86.58000000000001
+        ]
+      },
+      "B": {
+        "file": "jonathan_timbre.wav",
+        "sha256": "4cbd6e19563b1bf4c9d6e257fdc221c1adb71d87dafddc27f3c6acf30660c154",
+        "span": [
+          null,
+          null
+        ]
+      }
+    },
+    "metrics": {
+      "rms_db": -19.31,
+      "peak_db": -1.47,
+      "mel_cosine_to_A": 0.8805,
+      "mel_cosine_to_B": 0.418,
+      "mel_l2_shift_from_A": 4.3622
+    },
+    "whisper_heard": "You will do nothing against your will.",
+    "expected_text": "You will do nothing against your will.",
+    "false_friend_pass": true,
+    "id": "jon-epi-01",
+    "donor": "epictetus",
+    "text": "You will do nothing against your will.",
+    "span": [
+      84.94,
+      86.46
+    ]
+  },
+  {
+    "output": "jon-epi-02.opus",
+    "output_sha256": "08c5a52d4599863b77241f1d0b98de9371a9e730373ad64bdc6e526ca02b9b47",
+    "bytes": 15898,
+    "seconds": 3.725,
+    "weights": {
+      "carrier_A": 0.12,
+      "timbre_B": 0.88
+    },
+    "normalization": {
+      "f0_semitones": 0.0,
+      "formant_scale": 1.0,
+      "tempo_scale": 0.98,
+      "loudnorm_lufs": -18.0
+    },
+    "sources": {
+      "A": {
+        "file": "epictetus.mp3",
+        "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+        "span": [
+          86.7,
+          90.36
+        ]
+      },
+      "B": {
+        "file": "jonathan_timbre.wav",
+        "sha256": "4cbd6e19563b1bf4c9d6e257fdc221c1adb71d87dafddc27f3c6acf30660c154",
+        "span": [
+          null,
+          null
+        ]
+      }
+    },
+    "metrics": {
+      "rms_db": -19.22,
+      "peak_db": -0.58,
+      "mel_cosine_to_A": 0.8879,
+      "mel_cosine_to_B": 0.329,
+      "mel_l2_shift_from_A": 4.6555
+    },
+    "whisper_heard": "No one will hurt you, you will have no enemies, and you will not be harmed.",
+    "expected_text": "No one will hurt you, you will have no enemies, and you will not be harmed.",
+    "false_friend_pass": true,
+    "id": "jon-epi-02",
+    "donor": "epictetus",
+    "text": "No one will hurt you, you will have no enemies, and you will not be harmed.",
+    "span": [
+      86.74,
+      90.24
+    ]
+  },
+  {
+    "output": "jon-epi-03.opus",
+    "output_sha256": "9fcd3dbff06df6910d4cb01747868a2c45ef81f342046e2bd7b35be74146072b",
+    "bytes": 16428,
+    "seconds": 3.887,
+    "weights": {
+      "carrier_A": 0.12,
+      "timbre_B": 0.88
+    },
+    "normalization": {
+      "f0_semitones": 0.0,
+      "formant_scale": 1.0,
+      "tempo_scale": 0.98,
+      "loudnorm_lufs": -18.0
+    },
+    "sources": {
+      "A": {
+        "file": "epictetus.mp3",
+        "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+        "span": [
+          347.75,
+          351.57
+        ]
+      },
+      "B": {
+        "file": "jonathan_timbre.wav",
+        "sha256": "4cbd6e19563b1bf4c9d6e257fdc221c1adb71d87dafddc27f3c6acf30660c154",
+        "span": [
+          null,
+          null
+        ]
+      }
+    },
+    "metrics": {
+      "rms_db": -19.57,
+      "peak_db": -0.83,
+      "mel_cosine_to_A": 0.8197,
+      "mel_cosine_to_B": 0.3535,
+      "mel_l2_shift_from_A": 5.2173
+    },
+    "whisper_heard": "Someone just starting instruction will lay the fault on himself.",
+    "expected_text": "Someone just starting instruction will lay the fault on himself.",
+    "false_friend_pass": true,
+    "id": "jon-epi-03",
+    "donor": "epictetus",
+    "text": "Someone just starting instruction will lay the fault on himself.",
+    "span": [
+      347.79,
+      351.45
+    ]
+  },
+  {
+    "output": "jon-epi-04.opus",
+    "output_sha256": "264e5b3d91be91b67f1923b6032e6ca7ec14fbd7ac650a239e23bdcf8836ac3e",
+    "bytes": 17997,
+    "seconds": 4.261,
+    "weights": {
+      "carrier_A": 0.12,
+      "timbre_B": 0.88
+    },
+    "normalization": {
+      "f0_semitones": 0.0,
+      "formant_scale": 1.0,
+      "tempo_scale": 0.98,
+      "loudnorm_lufs": -18.0
+    },
+    "sources": {
+      "A": {
+        "file": "epictetus.mp3",
+        "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+        "span": [
+          362.21,
+          366.39
+        ]
+      },
+      "B": {
+        "file": "jonathan_timbre.wav",
+        "sha256": "4cbd6e19563b1bf4c9d6e257fdc221c1adb71d87dafddc27f3c6acf30660c154",
+        "span": [
+          null,
+          null
+        ]
+      }
+    },
+    "metrics": {
+      "rms_db": -18.84,
+      "peak_db": -0.98,
+      "mel_cosine_to_A": 0.8499,
+      "mel_cosine_to_B": 0.3224,
+      "mel_l2_shift_from_A": 5.3156
+    },
+    "whisper_heard": "Don't be prideful with any excellence that is not your own.",
+    "expected_text": "Don't be prideful with any excellence that is not your own.",
+    "false_friend_pass": true,
+    "id": "jon-epi-04",
+    "donor": "epictetus",
+    "text": "Don't be prideful with any excellence that is not your own.",
+    "span": [
+      362.25,
+      366.27
+    ]
+  },
+  {
+    "output": "jon-epi-05.opus",
+    "output_sha256": "6fd3dc9c94d7a94bdf11c7f14fa47225f304f880d69379f2e946fb80f1e08b48",
+    "bytes": 7645,
+    "seconds": 1.704,
+    "weights": {
+      "carrier_A": 0.12,
+      "timbre_B": 0.88
+    },
+    "normalization": {
+      "f0_semitones": 0.0,
+      "formant_scale": 1.0,
+      "tempo_scale": 0.98,
+      "loudnorm_lufs": -18.0
+    },
+    "sources": {
+      "A": {
+        "file": "epictetus.mp3",
+        "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+        "span": [
+          382.09,
+          383.77
+        ]
+      },
+      "B": {
+        "file": "jonathan_timbre.wav",
+        "sha256": "4cbd6e19563b1bf4c9d6e257fdc221c1adb71d87dafddc27f3c6acf30660c154",
+        "span": [
+          null,
+          null
+        ]
+      }
+    },
+    "metrics": {
+      "rms_db": -18.84,
+      "peak_db": -3.12,
+      "mel_cosine_to_A": 0.8984,
+      "mel_cosine_to_B": 0.3509,
+      "mel_l2_shift_from_A": 4.65
+    },
+    "whisper_heard": "What, then, is your own?",
+    "expected_text": "What then is your own?",
+    "false_friend_pass": true,
+    "id": "jon-epi-05",
+    "donor": "epictetus",
+    "text": "What then is your own?",
+    "span": [
+      382.13,
+      383.65
+    ]
+  },
+  {
+    "output": "jon-epi-06.opus",
+    "output_sha256": "f2b367f8eb4b593e107776c26d255c2e5bb539cce4b15fe9e33dd075f6094213",
+    "bytes": 11791,
+    "seconds": 2.722,
+    "weights": {
+      "carrier_A": 0.12,
+      "timbre_B": 0.88
+    },
+    "normalization": {
+      "f0_semitones": 0.0,
+      "formant_scale": 1.0,
+      "tempo_scale": 0.98,
+      "loudnorm_lufs": -18.0
+    },
+    "sources": {
+      "A": {
+        "file": "epictetus.mp3",
+        "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+        "span": [
+          384.19,
+          386.87
+        ]
+      },
+      "B": {
+        "file": "jonathan_timbre.wav",
+        "sha256": "4cbd6e19563b1bf4c9d6e257fdc221c1adb71d87dafddc27f3c6acf30660c154",
+        "span": [
+          null,
+          null
+        ]
+      }
+    },
+    "metrics": {
+      "rms_db": -18.42,
+      "peak_db": -2.33,
+      "mel_cosine_to_A": 0.8645,
+      "mel_cosine_to_B": 0.4189,
+      "mel_l2_shift_from_A": 4.7498
+    },
+    "whisper_heard": "Only your reaction to the appearances of things.",
+    "expected_text": "Only your reaction to the appearances of things.",
+    "false_friend_pass": true,
+    "id": "jon-epi-06",
+    "donor": "epictetus",
+    "text": "Only your reaction to the appearances of things.",
+    "span": [
+      384.23,
+      386.75
+    ]
+  },
+  {
+    "output": "jon-epi-07.opus",
+    "output_sha256": "5e3514df068adae9da754cd725250d29afacf74bbacd21b0df358af2b35c3339",
+    "bytes": 5782,
+    "seconds": 1.353,
+    "weights": {
+      "carrier_A": 0.12,
+      "timbre_B": 0.88
+    },
+    "normalization": {
+      "f0_semitones": 0.0,
+      "formant_scale": 1.0,
+      "tempo_scale": 0.98,
+      "loudnorm_lufs": -18.0
+    },
+    "sources": {
+      "A": {
+        "file": "epictetus.mp3",
+        "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+        "span": [
+          425.95,
+          427.29
+        ]
+      },
+      "B": {
+        "file": "jonathan_timbre.wav",
+        "sha256": "4cbd6e19563b1bf4c9d6e257fdc221c1adb71d87dafddc27f3c6acf30660c154",
+        "span": [
+          null,
+          null
+        ]
+      }
+    },
+    "metrics": {
+      "rms_db": -19.42,
+      "peak_db": -1.21,
+      "mel_cosine_to_A": 0.7835,
+      "mel_cosine_to_B": 0.3832,
+      "mel_l2_shift_from_A": 5.8816
+    },
+    "whisper_heard": "So it is with life.",
+    "expected_text": "So it is with life.",
+    "false_friend_pass": true,
+    "id": "jon-epi-07",
+    "donor": "epictetus",
+    "text": "So it is with life.",
+    "span": [
+      425.99,
+      427.17
+    ]
+  },
+  {
+    "output": "jon-sun-08.opus",
+    "output_sha256": "14534b2d58b7a323c6d8cd96c1041052bbedd2361e39cd6be96c739b7a0a321a",
+    "bytes": 17956,
+    "seconds": 4.234,
+    "weights": {
+      "carrier_A": 0.12,
+      "timbre_B": 0.88
+    },
+    "normalization": {
+      "f0_semitones": 0.0,
+      "formant_scale": 1.0,
+      "tempo_scale": 0.98,
+      "loudnorm_lufs": -18.0
+    },
+    "sources": {
+      "A": {
+        "file": "suntzu_m.mp3",
+        "sha256": "9267b54c8c8133b280f34bae5ec6081b3eb0f8655f260648a6b237495a4f29aa",
+        "span": [
+          172.27,
+          176.43
+        ]
+      },
+      "B": {
+        "file": "jonathan_timbre.wav",
+        "sha256": "4cbd6e19563b1bf4c9d6e257fdc221c1adb71d87dafddc27f3c6acf30660c154",
+        "span": [
+          null,
+          null
+        ]
+      }
+    },
+    "metrics": {
+      "rms_db": -18.5,
+      "peak_db": -1.67,
+      "mel_cosine_to_A": 0.7714,
+      "mel_cosine_to_B": 0.16,
+      "mel_l2_shift_from_A": 12.5686
+    },
+    "whisper_heard": "These five heads should be familiar to every general.",
+    "expected_text": "These five heads should be familiar to every general.",
+    "false_friend_pass": true,
+    "id": "jon-sun-08",
+    "donor": "suntzu_m",
+    "text": "These five heads should be familiar to every general.",
+    "span": [
+      172.31,
+      176.31
+    ]
+  },
+  {
+    "output": "jon-sun-09.opus",
+    "output_sha256": "a5d53091f68dcbae07ead30c8e52b3e0724f291d3a71146e42f48749ea1d4986",
+    "bytes": 10381,
+    "seconds": 2.399,
+    "weights": {
+      "carrier_A": 0.12,
+      "timbre_B": 0.88
+    },
+    "normalization": {
+      "f0_semitones": 0.0,
+      "formant_scale": 1.0,
+      "tempo_scale": 0.98,
+      "loudnorm_lufs": -18.0
+    },
+    "sources": {
+      "A": {
+        "file": "suntzu_m.mp3",
+        "sha256": "9267b54c8c8133b280f34bae5ec6081b3eb0f8655f260648a6b237495a4f29aa",
+        "span": [
+          177.67000000000002,
+          180.03
+        ]
+      },
+      "B": {
+        "file": "jonathan_timbre.wav",
+        "sha256": "4cbd6e19563b1bf4c9d6e257fdc221c1adb71d87dafddc27f3c6acf30660c154",
+        "span": [
+          null,
+          null
+        ]
+      }
+    },
+    "metrics": {
+      "rms_db": -17.83,
+      "peak_db": -2.07,
+      "mel_cosine_to_A": 0.7832,
+      "mel_cosine_to_B": 0.2312,
+      "mel_l2_shift_from_A": 12.0604
+    },
+    "whisper_heard": "He who knows them will be victorious.",
+    "expected_text": "He who knows them will be victorious.",
+    "false_friend_pass": true,
+    "id": "jon-sun-09",
+    "donor": "suntzu_m",
+    "text": "He who knows them will be victorious.",
+    "span": [
+      177.71,
+      179.91
+    ]
+  },
+  {
+    "output": "jon-sun-10.opus",
+    "output_sha256": "3d72bf16f1c76e02df80de2dc70185cf01ef01c644fd27929bd4ade9b67d96d3",
+    "bytes": 10699,
+    "seconds": 2.501,
+    "weights": {
+      "carrier_A": 0.12,
+      "timbre_B": 0.88
+    },
+    "normalization": {
+      "f0_semitones": 0.0,
+      "formant_scale": 1.0,
+      "tempo_scale": 0.98,
+      "loudnorm_lufs": -18.0
+    },
+    "sources": {
+      "A": {
+        "file": "suntzu_m.mp3",
+        "sha256": "9267b54c8c8133b280f34bae5ec6081b3eb0f8655f260648a6b237495a4f29aa",
+        "span": [
+          181.07000000000002,
+          183.53
+        ]
+      },
+      "B": {
+        "file": "jonathan_timbre.wav",
+        "sha256": "4cbd6e19563b1bf4c9d6e257fdc221c1adb71d87dafddc27f3c6acf30660c154",
+        "span": [
+          null,
+          null
+        ]
+      }
+    },
+    "metrics": {
+      "rms_db": -18.4,
+      "peak_db": -1.85,
+      "mel_cosine_to_A": 0.7743,
+      "mel_cosine_to_B": 0.2071,
+      "mel_l2_shift_from_A": 12.5607
+    },
+    "whisper_heard": "He who knows them not will fail.",
+    "expected_text": "He who knows them not will fail.",
+    "false_friend_pass": true,
+    "id": "jon-sun-10",
+    "donor": "suntzu_m",
+    "text": "He who knows them not will fail.",
+    "span": [
+      181.11,
+      183.41
+    ]
+  },
+  {
+    "output": "jon-sun-11.opus",
+    "output_sha256": "4a8d3cd9880b881ef5f90660b2bcbc3d3c800b701430c532affdafee44f069d0",
+    "bytes": 15871,
+    "seconds": 3.663,
+    "weights": {
+      "carrier_A": 0.12,
+      "timbre_B": 0.88
+    },
+    "normalization": {
+      "f0_semitones": 0.0,
+      "formant_scale": 1.0,
+      "tempo_scale": 0.98,
+      "loudnorm_lufs": -18.0
+    },
+    "sources": {
+      "A": {
+        "file": "suntzu_m.mp3",
+        "sha256": "9267b54c8c8133b280f34bae5ec6081b3eb0f8655f260648a6b237495a4f29aa",
+        "span": [
+          203.06,
+          206.66
+        ]
+      },
+      "B": {
+        "file": "jonathan_timbre.wav",
+        "sha256": "4cbd6e19563b1bf4c9d6e257fdc221c1adb71d87dafddc27f3c6acf30660c154",
+        "span": [
+          null,
+          null
+        ]
+      }
+    },
+    "metrics": {
+      "rms_db": -18.86,
+      "peak_db": -1.33,
+      "mel_cosine_to_A": 0.8398,
+      "mel_cosine_to_B": 0.2695,
+      "mel_l2_shift_from_A": 11.7265
+    },
+    "whisper_heard": "Which of the two sovereigns is imbued with the moral law?",
+    "expected_text": "Which of the two sovereigns is imbued with the Moral Law?",
+    "false_friend_pass": true,
+    "id": "jon-sun-11",
+    "donor": "suntzu_m",
+    "text": "Which of the two sovereigns is imbued with the Moral Law?",
+    "span": [
+      203.1,
+      206.54
+    ]
+  },
+  {
+    "output": "jon-sun-12.opus",
+    "output_sha256": "0a4b27b7ea1863d012c1e387efec28cde89eeed7311264fdc85331669b561eee",
+    "bytes": 14611,
+    "seconds": 3.112,
+    "weights": {
+      "carrier_A": 0.12,
+      "timbre_B": 0.88
+    },
+    "normalization": {
+      "f0_semitones": 0.0,
+      "formant_scale": 1.0,
+      "tempo_scale": 0.98,
+      "loudnorm_lufs": -18.0
+    },
+    "sources": {
+      "A": {
+        "file": "suntzu_m.mp3",
+        "sha256": "9267b54c8c8133b280f34bae5ec6081b3eb0f8655f260648a6b237495a4f29aa",
+        "span": [
+          209.3,
+          212.36
+        ]
+      },
+      "B": {
+        "file": "jonathan_timbre.wav",
+        "sha256": "4cbd6e19563b1bf4c9d6e257fdc221c1adb71d87dafddc27f3c6acf30660c154",
+        "span": [
+          null,
+          null
+        ]
+      }
+    },
+    "metrics": {
+      "rms_db": -17.91,
+      "peak_db": -1.04,
+      "mel_cosine_to_A": 0.8757,
+      "mel_cosine_to_B": 0.0912,
+      "mel_l2_shift_from_A": 10.4198
+    },
+    "whisper_heard": "Which of the two generals has most ability?",
+    "expected_text": "Which of the two generals has most ability?",
+    "false_friend_pass": true,
+    "id": "jon-sun-12",
+    "donor": "suntzu_m",
+    "text": "Which of the two generals has most ability?",
+    "span": [
+      209.34,
+      212.24
+    ]
+  },
+  {
+    "output": "jon-sun-13.opus",
+    "output_sha256": "ee216fda97725a053b88fb38d41f3efb23368b280468b892a01d1520179ac5e4",
+    "bytes": 18398,
+    "seconds": 4.277,
+    "weights": {
+      "carrier_A": 0.12,
+      "timbre_B": 0.88
+    },
+    "normalization": {
+      "f0_semitones": 0.0,
+      "formant_scale": 1.0,
+      "tempo_scale": 0.98,
+      "loudnorm_lufs": -18.0
+    },
+    "sources": {
+      "A": {
+        "file": "suntzu_m.mp3",
+        "sha256": "9267b54c8c8133b280f34bae5ec6081b3eb0f8655f260648a6b237495a4f29aa",
+        "span": [
+          215.24,
+          219.44
+        ]
+      },
+      "B": {
+        "file": "jonathan_timbre.wav",
+        "sha256": "4cbd6e19563b1bf4c9d6e257fdc221c1adb71d87dafddc27f3c6acf30660c154",
+        "span": [
+          null,
+          null
+        ]
+      }
+    },
+    "metrics": {
+      "rms_db": -18.76,
+      "peak_db": -1.04,
+      "mel_cosine_to_A": 0.8607,
+      "mel_cosine_to_B": 0.2145,
+      "mel_l2_shift_from_A": 11.1738
+    },
+    "whisper_heard": "With whom lie the advantages derived from heaven and earth.",
+    "expected_text": "With whom lie the advantages derived from heaven and earth?",
+    "false_friend_pass": true,
+    "id": "jon-sun-13",
+    "donor": "suntzu_m",
+    "text": "With whom lie the advantages derived from heaven and earth?",
+    "span": [
+      215.28,
+      219.32
+    ]
+  },
+  {
+    "output": "jon-sun-14.opus",
+    "output_sha256": "c7668397d20e3f129b817b09e3c660de4c572f002d5ab7eae9a02086ca0f56df",
+    "bytes": 16679,
+    "seconds": 3.867,
+    "weights": {
+      "carrier_A": 0.12,
+      "timbre_B": 0.88
+    },
+    "normalization": {
+      "f0_semitones": 0.0,
+      "formant_scale": 1.0,
+      "tempo_scale": 0.98,
+      "loudnorm_lufs": -18.0
+    },
+    "sources": {
+      "A": {
+        "file": "suntzu_m.mp3",
+        "sha256": "9267b54c8c8133b280f34bae5ec6081b3eb0f8655f260648a6b237495a4f29aa",
+        "span": [
+          233.94,
+          237.74
+        ]
+      },
+      "B": {
+        "file": "jonathan_timbre.wav",
+        "sha256": "4cbd6e19563b1bf4c9d6e257fdc221c1adb71d87dafddc27f3c6acf30660c154",
+        "span": [
+          null,
+          null
+        ]
+      }
+    },
+    "metrics": {
+      "rms_db": -18.83,
+      "peak_db": -0.57,
+      "mel_cosine_to_A": 0.8396,
+      "mel_cosine_to_B": 0.2237,
+      "mel_l2_shift_from_A": 11.5633
+    },
+    "whisper_heard": "On which side are officers and men more highly trained?",
+    "expected_text": "On which side are officers and men more highly trained?",
+    "false_friend_pass": true,
+    "id": "jon-sun-14",
+    "donor": "suntzu_m",
+    "text": "On which side are officers and men more highly trained?",
+    "span": [
+      233.98,
+      237.62
+    ]
+  },
+  {
+    "output": "jon-sun-15.opus",
+    "output_sha256": "851dcf9dac6d7ae51c18e831e023527c822e7f734346d540c50e345ae909d105",
+    "bytes": 13095,
+    "seconds": 3.032,
+    "weights": {
+      "carrier_A": 0.12,
+      "timbre_B": 0.88
+    },
+    "normalization": {
+      "f0_semitones": 0.0,
+      "formant_scale": 1.0,
+      "tempo_scale": 0.98,
+      "loudnorm_lufs": -18.0
+    },
+    "sources": {
+      "A": {
+        "file": "suntzu_m.mp3",
+        "sha256": "9267b54c8c8133b280f34bae5ec6081b3eb0f8655f260648a6b237495a4f29aa",
+        "span": [
+          268.27,
+          271.25
+        ]
+      },
+      "B": {
+        "file": "jonathan_timbre.wav",
+        "sha256": "4cbd6e19563b1bf4c9d6e257fdc221c1adb71d87dafddc27f3c6acf30660c154",
+        "span": [
+          null,
+          null
+        ]
+      }
+    },
+    "metrics": {
+      "rms_db": -18.93,
+      "peak_db": -0.21,
+      "mel_cosine_to_A": 0.8108,
+      "mel_cosine_to_B": 0.2867,
+      "mel_l2_shift_from_A": 11.9468
+    },
+    "whisper_heard": "Let such a one be retained in command.",
+    "expected_text": "Let such a one be retained in command.",
+    "false_friend_pass": true,
+    "id": "jon-sun-15",
+    "donor": "suntzu_m",
+    "text": "Let such a one be retained in command.",
+    "span": [
+      268.31,
+      271.13
+    ]
+  },
+  {
+    "output": "jon-sun-16.opus",
+    "output_sha256": "6c8c88119141e1b8831b65bd49842d9a828e060d933cd579be8602dd0aa0e360",
+    "bytes": 13425,
+    "seconds": 3.09,
+    "weights": {
+      "carrier_A": 0.12,
+      "timbre_B": 0.88
+    },
+    "normalization": {
+      "f0_semitones": 0.0,
+      "formant_scale": 1.0,
+      "tempo_scale": 0.98,
+      "loudnorm_lufs": -18.0
+    },
+    "sources": {
+      "A": {
+        "file": "suntzu_m.mp3",
+        "sha256": "9267b54c8c8133b280f34bae5ec6081b3eb0f8655f260648a6b237495a4f29aa",
+        "span": [
+          309.35999999999996,
+          312.4
+        ]
+      },
+      "B": {
+        "file": "jonathan_timbre.wav",
+        "sha256": "4cbd6e19563b1bf4c9d6e257fdc221c1adb71d87dafddc27f3c6acf30660c154",
+        "span": [
+          null,
+          null
+        ]
+      }
+    },
+    "metrics": {
+      "rms_db": -17.88,
+      "peak_db": -1.69,
+      "mel_cosine_to_A": 0.8674,
+      "mel_cosine_to_B": 0.1221,
+      "mel_l2_shift_from_A": 10.825
+    },
+    "whisper_heard": "All warfare is based on deception.",
+    "expected_text": "All warfare is based on deception.",
+    "false_friend_pass": true,
+    "id": "jon-sun-16",
+    "donor": "suntzu_m",
+    "text": "All warfare is based on deception.",
+    "span": [
+      309.4,
+      312.28
+    ]
+  },
+  {
+    "output": "jon-sun-17.opus",
+    "output_sha256": "43990e12497f32edf51d6545695d83c798461852c26421c7b183ab99a869cd77",
+    "bytes": 18388,
+    "seconds": 4.359,
+    "weights": {
+      "carrier_A": 0.12,
+      "timbre_B": 0.88
+    },
+    "normalization": {
+      "f0_semitones": 0.0,
+      "formant_scale": 1.0,
+      "tempo_scale": 0.98,
+      "loudnorm_lufs": -18.0
+    },
+    "sources": {
+      "A": {
+        "file": "suntzu_m.mp3",
+        "sha256": "9267b54c8c8133b280f34bae5ec6081b3eb0f8655f260648a6b237495a4f29aa",
+        "span": [
+          348.59999999999997,
+          352.88
+        ]
+      },
+      "B": {
+        "file": "jonathan_timbre.wav",
+        "sha256": "4cbd6e19563b1bf4c9d6e257fdc221c1adb71d87dafddc27f3c6acf30660c154",
+        "span": [
+          null,
+          null
+        ]
+      }
+    },
+    "metrics": {
+      "rms_db": -19.3,
+      "peak_db": -1.59,
+      "mel_cosine_to_A": 0.7857,
+      "mel_cosine_to_B": 0.203,
+      "mel_l2_shift_from_A": 12.5076
+    },
+    "whisper_heard": "If he is secure at all points, be prepared for him.",
+    "expected_text": "If he is secure at all points, be prepared for him.",
+    "false_friend_pass": true,
+    "id": "jon-sun-17",
+    "donor": "suntzu_m",
+    "text": "If he is secure at all points, be prepared for him.",
+    "span": [
+      348.64,
+      352.76
+    ]
+  },
+  {
+    "output": "jon-sun-18.opus",
+    "output_sha256": "318a8ce77e6b37086a5dfd5196fad9956920bad46820b732eaa7f5e43d15b890",
+    "bytes": 16511,
+    "seconds": 3.969,
+    "weights": {
+      "carrier_A": 0.12,
+      "timbre_B": 0.88
+    },
+    "normalization": {
+      "f0_semitones": 0.0,
+      "formant_scale": 1.0,
+      "tempo_scale": 0.98,
+      "loudnorm_lufs": -18.0
+    },
+    "sources": {
+      "A": {
+        "file": "suntzu_m.mp3",
+        "sha256": "9267b54c8c8133b280f34bae5ec6081b3eb0f8655f260648a6b237495a4f29aa",
+        "span": [
+          353.41999999999996,
+          357.32
+        ]
+      },
+      "B": {
+        "file": "jonathan_timbre.wav",
+        "sha256": "4cbd6e19563b1bf4c9d6e257fdc221c1adb71d87dafddc27f3c6acf30660c154",
+        "span": [
+          null,
+          null
+        ]
+      }
+    },
+    "metrics": {
+      "rms_db": -18.6,
+      "peak_db": -1.1,
+      "mel_cosine_to_A": 0.7452,
+      "mel_cosine_to_B": 0.2086,
+      "mel_l2_shift_from_A": 13.1754
+    },
+    "whisper_heard": "If he is in superior strength, evade him.",
+    "expected_text": "If he is in superior strength, evade him.",
+    "false_friend_pass": true,
+    "id": "jon-sun-18",
+    "donor": "suntzu_m",
+    "text": "If he is in superior strength, evade him.",
+    "span": [
+      353.46,
+      357.2
+    ]
+  },
+  {
+    "output": "jon-sun-19.opus",
+    "output_sha256": "16ea13d614d3f9ec41e8685f5e18513b65664e1f8a056a1bf4d0cbf0014ec6c1",
+    "bytes": 13621,
+    "seconds": 3.193,
+    "weights": {
+      "carrier_A": 0.12,
+      "timbre_B": 0.88
+    },
+    "normalization": {
+      "f0_semitones": 0.0,
+      "formant_scale": 1.0,
+      "tempo_scale": 0.98,
+      "loudnorm_lufs": -18.0
+    },
+    "sources": {
+      "A": {
+        "file": "suntzu_m.mp3",
+        "sha256": "9267b54c8c8133b280f34bae5ec6081b3eb0f8655f260648a6b237495a4f29aa",
+        "span": [
+          366.85999999999996,
+          370.0
+        ]
+      },
+      "B": {
+        "file": "jonathan_timbre.wav",
+        "sha256": "4cbd6e19563b1bf4c9d6e257fdc221c1adb71d87dafddc27f3c6acf30660c154",
+        "span": [
+          null,
+          null
+        ]
+      }
+    },
+    "metrics": {
+      "rms_db": -17.95,
+      "peak_db": -1.24,
+      "mel_cosine_to_A": 0.7677,
+      "mel_cosine_to_B": 0.2665,
+      "mel_l2_shift_from_A": 12.6062
+    },
+    "whisper_heard": "Pretend to be weak, that he may grow arrogant.",
+    "expected_text": "Pretend to be weak, that he may grow arrogant.",
+    "false_friend_pass": true,
+    "id": "jon-sun-19",
+    "donor": "suntzu_m",
+    "text": "Pretend to be weak, that he may grow arrogant.",
+    "span": [
+      366.9,
+      369.88
+    ]
+  },
+  {
+    "output": "jon-sun-20.opus",
+    "output_sha256": "35ab4b6778126c2e48036a24d7a1e8b126a87fa92e002f55e66660f96fa3cb0a",
+    "bytes": 13402,
+    "seconds": 3.109,
+    "weights": {
+      "carrier_A": 0.12,
+      "timbre_B": 0.88
+    },
+    "normalization": {
+      "f0_semitones": 0.0,
+      "formant_scale": 1.0,
+      "tempo_scale": 0.98,
+      "loudnorm_lufs": -18.0
+    },
+    "sources": {
+      "A": {
+        "file": "suntzu_m.mp3",
+        "sha256": "9267b54c8c8133b280f34bae5ec6081b3eb0f8655f260648a6b237495a4f29aa",
+        "span": [
+          373.4,
+          376.46
+        ]
+      },
+      "B": {
+        "file": "jonathan_timbre.wav",
+        "sha256": "4cbd6e19563b1bf4c9d6e257fdc221c1adb71d87dafddc27f3c6acf30660c154",
+        "span": [
+          null,
+          null
+        ]
+      }
+    },
+    "metrics": {
+      "rms_db": -18.53,
+      "peak_db": -0.33,
+      "mel_cosine_to_A": 0.7711,
+      "mel_cosine_to_B": 0.1842,
+      "mel_l2_shift_from_A": 12.8849
+    },
+    "whisper_heard": "If he is taking his ease, give him no rest.",
+    "expected_text": "If he is taking his ease, give him no rest.",
+    "false_friend_pass": true,
+    "id": "jon-sun-20",
+    "donor": "suntzu_m",
+    "text": "If he is taking his ease, give him no rest.",
+    "span": [
+      373.44,
+      376.34
+    ]
+  },
+  {
+    "output": "jon-sun-21.opus",
+    "output_sha256": "a39885ceddb9ee1c9726050c3828e6347a1fb93399608b1ce4dbb30a3c7a17cc",
+    "bytes": 18752,
+    "seconds": 4.415,
+    "weights": {
+      "carrier_A": 0.12,
+      "timbre_B": 0.88
+    },
+    "normalization": {
+      "f0_semitones": 0.0,
+      "formant_scale": 1.0,
+      "tempo_scale": 0.98,
+      "loudnorm_lufs": -18.0
+    },
+    "sources": {
+      "A": {
+        "file": "suntzu_m.mp3",
+        "sha256": "9267b54c8c8133b280f34bae5ec6081b3eb0f8655f260648a6b237495a4f29aa",
+        "span": [
+          377.06,
+          381.4
+        ]
+      },
+      "B": {
+        "file": "jonathan_timbre.wav",
+        "sha256": "4cbd6e19563b1bf4c9d6e257fdc221c1adb71d87dafddc27f3c6acf30660c154",
+        "span": [
+          null,
+          null
+        ]
+      }
+    },
+    "metrics": {
+      "rms_db": -18.55,
+      "peak_db": 0.13,
+      "mel_cosine_to_A": 0.7494,
+      "mel_cosine_to_B": 0.0941,
+      "mel_l2_shift_from_A": 12.8015
+    },
+    "whisper_heard": "If his forces are united, separate them.",
+    "expected_text": "If his forces are united, separate them.",
+    "false_friend_pass": true,
+    "id": "jon-sun-21",
+    "donor": "suntzu_m",
+    "text": "If his forces are united, separate them.",
+    "span": [
+      377.1,
+      381.28
+    ]
+  },
+  {
+    "output": "jon-sun-22.opus",
+    "output_sha256": "1958cebd424df349be762605d8ee57dbf19a5650a7bc6610be8f1797e75e871b",
+    "bytes": 9506,
+    "seconds": 2.196,
+    "weights": {
+      "carrier_A": 0.12,
+      "timbre_B": 0.88
+    },
+    "normalization": {
+      "f0_semitones": 0.0,
+      "formant_scale": 1.0,
+      "tempo_scale": 0.98,
+      "loudnorm_lufs": -18.0
+    },
+    "sources": {
+      "A": {
+        "file": "suntzu_m.mp3",
+        "sha256": "9267b54c8c8133b280f34bae5ec6081b3eb0f8655f260648a6b237495a4f29aa",
+        "span": [
+          384.7,
+          386.86
+        ]
+      },
+      "B": {
+        "file": "jonathan_timbre.wav",
+        "sha256": "4cbd6e19563b1bf4c9d6e257fdc221c1adb71d87dafddc27f3c6acf30660c154",
+        "span": [
+          null,
+          null
+        ]
+      }
+    },
+    "metrics": {
+      "rms_db": -18.76,
+      "peak_db": -1.31,
+      "mel_cosine_to_A": 0.7819,
+      "mel_cosine_to_B": 0.1852,
+      "mel_l2_shift_from_A": 12.5599
+    },
+    "whisper_heard": "Attack him where he is unprepared.",
+    "expected_text": "Attack him where he is unprepared.",
+    "false_friend_pass": true,
+    "id": "jon-sun-22",
+    "donor": "suntzu_m",
+    "text": "Attack him where he is unprepared.",
+    "span": [
+      384.74,
+      386.74
+    ]
+  },
+  {
+    "output": "jon-sun-23.opus",
+    "output_sha256": "be533fe2014728737f8390001fde19bfe486379abfe0f06898985e68fffba5cd",
+    "bytes": 10687,
+    "seconds": 2.525,
+    "weights": {
+      "carrier_A": 0.12,
+      "timbre_B": 0.88
+    },
+    "normalization": {
+      "f0_semitones": 0.0,
+      "formant_scale": 1.0,
+      "tempo_scale": 0.98,
+      "loudnorm_lufs": -18.0
+    },
+    "sources": {
+      "A": {
+        "file": "suntzu_m.mp3",
+        "sha256": "9267b54c8c8133b280f34bae5ec6081b3eb0f8655f260648a6b237495a4f29aa",
+        "span": [
+          387.68,
+          390.16
+        ]
+      },
+      "B": {
+        "file": "jonathan_timbre.wav",
+        "sha256": "4cbd6e19563b1bf4c9d6e257fdc221c1adb71d87dafddc27f3c6acf30660c154",
+        "span": [
+          null,
+          null
+        ]
+      }
+    },
+    "metrics": {
+      "rms_db": -18.39,
+      "peak_db": -2.5,
+      "mel_cosine_to_A": 0.8131,
+      "mel_cosine_to_B": 0.209,
+      "mel_l2_shift_from_A": 11.5484
+    },
+    "whisper_heard": "appear where you are not expected.",
+    "expected_text": "Appear where you are not expected.",
+    "false_friend_pass": true,
+    "id": "jon-sun-23",
+    "donor": "suntzu_m",
+    "text": "Appear where you are not expected.",
+    "span": [
+      387.72,
+      390.04
+    ]
+  },
+  {
+    "output": "jon-sun-24.opus",
+    "output_sha256": "b2e73afbe663da82b14cef90f3e1971ea2c2c004633431d0d6f0787affd968ca",
+    "bytes": 13325,
+    "seconds": 3.095,
+    "weights": {
+      "carrier_A": 0.12,
+      "timbre_B": 0.88
+    },
+    "normalization": {
+      "f0_semitones": 0.0,
+      "formant_scale": 1.0,
+      "tempo_scale": 0.98,
+      "loudnorm_lufs": -18.0
+    },
+    "sources": {
+      "A": {
+        "file": "suntzu_m.mp3",
+        "sha256": "9267b54c8c8133b280f34bae5ec6081b3eb0f8655f260648a6b237495a4f29aa",
+        "span": [
+          427.0,
+          430.04
+        ]
+      },
+      "B": {
+        "file": "jonathan_timbre.wav",
+        "sha256": "4cbd6e19563b1bf4c9d6e257fdc221c1adb71d87dafddc27f3c6acf30660c154",
+        "span": [
+          null,
+          null
+        ]
+      }
+    },
+    "metrics": {
+      "rms_db": -18.13,
+      "peak_db": -0.67,
+      "mel_cosine_to_A": 0.7763,
+      "mel_cosine_to_B": 0.2148,
+      "mel_l2_shift_from_A": 12.5824
+    },
+    "whisper_heard": "How much more? No calculation at all?",
+    "expected_text": "How much more, no calculation at all.",
+    "false_friend_pass": true,
+    "id": "jon-sun-24",
+    "donor": "suntzu_m",
+    "text": "How much more, no calculation at all.",
+    "span": [
+      427.04,
+      429.92
+    ]
+  },
+  {
+    "output": "jon-twa-25.opus",
+    "output_sha256": "4e4c58425e5bd7469ceeec2b0b47cbf755a6c50e9c6d9ba39403a5b013d2b783",
+    "bytes": 11895,
+    "seconds": 2.785,
+    "weights": {
+      "carrier_A": 0.12,
+      "timbre_B": 0.88
+    },
+    "normalization": {
+      "f0_semitones": 0.0,
+      "formant_scale": 1.0,
+      "tempo_scale": 0.98,
+      "loudnorm_lufs": -18.0
+    },
+    "sources": {
+      "A": {
+        "file": "twain.mp3",
+        "sha256": "3a4965ac368f4008fbee6d6200d0db0207845723754b7b579978933fee2f78af",
+        "span": [
+          36.46,
+          39.199999999999996
+        ]
+      },
+      "B": {
+        "file": "jonathan_timbre.wav",
+        "sha256": "4cbd6e19563b1bf4c9d6e257fdc221c1adb71d87dafddc27f3c6acf30660c154",
+        "span": [
+          null,
+          null
+        ]
+      }
+    },
+    "metrics": {
+      "rms_db": -17.69,
+      "peak_db": -4.0,
+      "mel_cosine_to_A": 0.5843,
+      "mel_cosine_to_B": 0.5589,
+      "mel_l2_shift_from_A": 8.5345
+    },
+    "whisper_heard": "We agree that we are overworked and need rest.",
+    "expected_text": "We agree that we are overworked and need rest.",
+    "false_friend_pass": true,
+    "id": "jon-twa-25",
+    "donor": "twain",
+    "text": "We agree that we are overworked and need rest.",
+    "span": [
+      36.5,
+      39.08
+    ]
+  },
+  {
+    "output": "jon-twa-26.opus",
+    "output_sha256": "b37612215ceb3400d352dffd5c4206d5c7ce68282e7d71fc7ed53c218e108002",
+    "bytes": 16276,
+    "seconds": 3.93,
+    "weights": {
+      "carrier_A": 0.12,
+      "timbre_B": 0.88
+    },
+    "normalization": {
+      "f0_semitones": 0.0,
+      "formant_scale": 1.0,
+      "tempo_scale": 0.98,
+      "loudnorm_lufs": -18.0
+    },
+    "sources": {
+      "A": {
+        "file": "twain.mp3",
+        "sha256": "3a4965ac368f4008fbee6d6200d0db0207845723754b7b579978933fee2f78af",
+        "span": [
+          40.06,
+          43.919999999999995
+        ]
+      },
+      "B": {
+        "file": "jonathan_timbre.wav",
+        "sha256": "4cbd6e19563b1bf4c9d6e257fdc221c1adb71d87dafddc27f3c6acf30660c154",
+        "span": [
+          null,
+          null
+        ]
+      }
+    },
+    "metrics": {
+      "rms_db": -17.24,
+      "peak_db": -3.21,
+      "mel_cosine_to_A": 0.5093,
+      "mel_cosine_to_B": 0.5509,
+      "mel_l2_shift_from_A": 8.2165
+    },
+    "whisper_heard": "A week on the Rolling Deep, George suggests the river.",
+    "expected_text": "A week on the Rolling Deep, George suggests the river.",
+    "false_friend_pass": true,
+    "id": "jon-twa-26",
+    "donor": "twain",
+    "text": "A week on the Rolling Deep, George suggests the river.",
+    "span": [
+      40.1,
+      43.8
+    ]
+  },
+  {
+    "output": "jon-twa-27.opus",
+    "output_sha256": "09c02f227e551a93a014871aa7c0e2e20d930f565e5bae325f43e02ee0ffa816",
+    "bytes": 16668,
+    "seconds": 3.962,
+    "weights": {
+      "carrier_A": 0.12,
+      "timbre_B": 0.88
+    },
+    "normalization": {
+      "f0_semitones": 0.0,
+      "formant_scale": 1.0,
+      "tempo_scale": 0.98,
+      "loudnorm_lufs": -18.0
+    },
+    "sources": {
+      "A": {
+        "file": "twain.mp3",
+        "sha256": "3a4965ac368f4008fbee6d6200d0db0207845723754b7b579978933fee2f78af",
+        "span": [
+          59.52,
+          63.419999999999995
+        ]
+      },
+      "B": {
+        "file": "jonathan_timbre.wav",
+        "sha256": "4cbd6e19563b1bf4c9d6e257fdc221c1adb71d87dafddc27f3c6acf30660c154",
+        "span": [
+          null,
+          null
+        ]
+      }
+    },
+    "metrics": {
+      "rms_db": -17.8,
+      "peak_db": -2.79,
+      "mel_cosine_to_A": 0.4625,
+      "mel_cosine_to_B": 0.5418,
+      "mel_l2_shift_from_A": 9.0046
+    },
+    "whisper_heard": "We were sitting in my room, smoking and talking about how bad we were.",
+    "expected_text": "We were sitting in my room smoking and talking about how bad we were.",
+    "false_friend_pass": true,
+    "id": "jon-twa-27",
+    "donor": "twain",
+    "text": "We were sitting in my room smoking and talking about how bad we were.",
+    "span": [
+      59.56,
+      63.3
+    ]
+  },
+  {
+    "output": "jon-twa-28.opus",
+    "output_sha256": "cff9527960a7086c696dac5578add23cc1d21033b539e751733dc04b754837f7",
+    "bytes": 11297,
+    "seconds": 2.624,
+    "weights": {
+      "carrier_A": 0.12,
+      "timbre_B": 0.88
+    },
+    "normalization": {
+      "f0_semitones": 0.0,
+      "formant_scale": 1.0,
+      "tempo_scale": 0.98,
+      "loudnorm_lufs": -18.0
+    },
+    "sources": {
+      "A": {
+        "file": "twain.mp3",
+        "sha256": "3a4965ac368f4008fbee6d6200d0db0207845723754b7b579978933fee2f78af",
+        "span": [
+          63.660000000000004,
+          66.24000000000001
+        ]
+      },
+      "B": {
+        "file": "jonathan_timbre.wav",
+        "sha256": "4cbd6e19563b1bf4c9d6e257fdc221c1adb71d87dafddc27f3c6acf30660c154",
+        "span": [
+          null,
+          null
+        ]
+      }
+    },
+    "metrics": {
+      "rms_db": -17.64,
+      "peak_db": -2.1,
+      "mel_cosine_to_A": 0.5402,
+      "mel_cosine_to_B": 0.4814,
+      "mel_l2_shift_from_A": 8.6687
+    },
+    "whisper_heard": "Bad from a medical point of view, I mean, of course.",
+    "expected_text": "Bad from a medical point of view, I mean, of course.",
+    "false_friend_pass": true,
+    "id": "jon-twa-28",
+    "donor": "twain",
+    "text": "Bad from a medical point of view, I mean, of course.",
+    "span": [
+      63.7,
+      66.12
+    ]
+  },
+  {
+    "output": "jon-twa-29.opus",
+    "output_sha256": "f17468bc228822a71d7d743ab9279a777ca74004587d918b6c7723a6d3620371",
+    "bytes": 18000,
+    "seconds": 4.194,
+    "weights": {
+      "carrier_A": 0.12,
+      "timbre_B": 0.88
+    },
+    "normalization": {
+      "f0_semitones": 0.0,
+      "formant_scale": 1.0,
+      "tempo_scale": 0.98,
+      "loudnorm_lufs": -18.0
+    },
+    "sources": {
+      "A": {
+        "file": "twain.mp3",
+        "sha256": "3a4965ac368f4008fbee6d6200d0db0207845723754b7b579978933fee2f78af",
+        "span": [
+          66.8,
+          70.92
+        ]
+      },
+      "B": {
+        "file": "jonathan_timbre.wav",
+        "sha256": "4cbd6e19563b1bf4c9d6e257fdc221c1adb71d87dafddc27f3c6acf30660c154",
+        "span": [
+          null,
+          null
+        ]
+      }
+    },
+    "metrics": {
+      "rms_db": -18.14,
+      "peak_db": -5.46,
+      "mel_cosine_to_A": 0.5492,
+      "mel_cosine_to_B": 0.5554,
+      "mel_l2_shift_from_A": 7.0312
+    },
+    "whisper_heard": "We were all feeling seedy and we were getting quite nervous about it.",
+    "expected_text": "We were all feeling seedy, and we were getting quite nervous about it.",
+    "false_friend_pass": true,
+    "id": "jon-twa-29",
+    "donor": "twain",
+    "text": "We were all feeling seedy, and we were getting quite nervous about it.",
+    "span": [
+      66.84,
+      70.8
+    ]
+  },
+  {
+    "output": "jon-twa-30.opus",
+    "output_sha256": "99dfbc9707c1d30c58519da4ef3816475f1469bd83fe4044105110a9ca555755",
+    "bytes": 12957,
+    "seconds": 3.052,
+    "weights": {
+      "carrier_A": 0.12,
+      "timbre_B": 0.88
+    },
+    "normalization": {
+      "f0_semitones": 0.0,
+      "formant_scale": 1.0,
+      "tempo_scale": 0.98,
+      "loudnorm_lufs": -18.0
+    },
+    "sources": {
+      "A": {
+        "file": "twain.mp3",
+        "sha256": "3a4965ac368f4008fbee6d6200d0db0207845723754b7b579978933fee2f78af",
+        "span": [
+          85.27999999999999,
+          88.28
+        ]
+      },
+      "B": {
+        "file": "jonathan_timbre.wav",
+        "sha256": "4cbd6e19563b1bf4c9d6e257fdc221c1adb71d87dafddc27f3c6acf30660c154",
+        "span": [
+          null,
+          null
+        ]
+      }
+    },
+    "metrics": {
+      "rms_db": -17.5,
+      "peak_db": -3.71,
+      "mel_cosine_to_A": 0.5832,
+      "mel_cosine_to_B": 0.4643,
+      "mel_l2_shift_from_A": 7.8765
+    },
+    "whisper_heard": "With me it was my liver that was out of order",
+    "expected_text": "With me it was my liver that was out of order.",
+    "false_friend_pass": true,
+    "id": "jon-twa-30",
+    "donor": "twain",
+    "text": "With me it was my liver that was out of order.",
+    "span": [
+      85.32,
+      88.16
+    ]
+  },
+  {
+    "output": "jon-twa-31.opus",
+    "output_sha256": "6b0401d61cf2fc59413fc1557f0591dec730419c60a7d5d88d10e553d8dce355",
+    "bytes": 5907,
+    "seconds": 1.363,
+    "weights": {
+      "carrier_A": 0.12,
+      "timbre_B": 0.88
+    },
+    "normalization": {
+      "f0_semitones": 0.0,
+      "formant_scale": 1.0,
+      "tempo_scale": 0.98,
+      "loudnorm_lufs": -18.0
+    },
+    "sources": {
+      "A": {
+        "file": "twain.mp3",
+        "sha256": "3a4965ac368f4008fbee6d6200d0db0207845723754b7b579978933fee2f78af",
+        "span": [
+          100.64,
+          101.98
+        ]
+      },
+      "B": {
+        "file": "jonathan_timbre.wav",
+        "sha256": "4cbd6e19563b1bf4c9d6e257fdc221c1adb71d87dafddc27f3c6acf30660c154",
+        "span": [
+          null,
+          null
+        ]
+      }
+    },
+    "metrics": {
+      "rms_db": -18.58,
+      "peak_db": -5.15,
+      "mel_cosine_to_A": 0.7433,
+      "mel_cosine_to_B": 0.3583,
+      "mel_l2_shift_from_A": 6.9052
+    },
+    "whisper_heard": "I had them all.",
+    "expected_text": "I had them all.",
+    "false_friend_pass": true,
+    "id": "jon-twa-31",
+    "donor": "twain",
+    "text": "I had them all.",
+    "span": [
+      100.68,
+      101.86
+    ]
+  },
+  {
+    "output": "jon-twa-32.opus",
+    "output_sha256": "60e5810b575242852c5ba4127f518ddd005b885c55958338baa4a63e5ca082bf",
+    "bytes": 7879,
+    "seconds": 1.808,
+    "weights": {
+      "carrier_A": 0.12,
+      "timbre_B": 0.88
+    },
+    "normalization": {
+      "f0_semitones": 0.0,
+      "formant_scale": 1.0,
+      "tempo_scale": 0.98,
+      "loudnorm_lufs": -18.0
+    },
+    "sources": {
+      "A": {
+        "file": "twain.mp3",
+        "sha256": "3a4965ac368f4008fbee6d6200d0db0207845723754b7b579978933fee2f78af",
+        "span": [
+          133.32000000000002,
+          135.10000000000002
+        ]
+      },
+      "B": {
+        "file": "jonathan_timbre.wav",
+        "sha256": "4cbd6e19563b1bf4c9d6e257fdc221c1adb71d87dafddc27f3c6acf30660c154",
+        "span": [
+          null,
+          null
+        ]
+      }
+    },
+    "metrics": {
+      "rms_db": -17.38,
+      "peak_db": -3.86,
+      "mel_cosine_to_A": 0.5382,
+      "mel_cosine_to_B": 0.556,
+      "mel_l2_shift_from_A": 8.2986
+    },
+    "whisper_heard": "Hey fever, I fancy it was",
+    "expected_text": "Hey, fever, I fancy it was.",
+    "false_friend_pass": true,
+    "id": "jon-twa-32",
+    "donor": "twain",
+    "text": "Hey, fever, I fancy it was.",
+    "span": [
+      133.36,
+      134.98
+    ]
+  },
+  {
+    "output": "jon-twa-33.opus",
+    "output_sha256": "706ce941ef37c891d5b35ac8d3617b237dd59087b6e2677b8b4041a78e783722",
+    "bytes": 18400,
+    "seconds": 4.176,
+    "weights": {
+      "carrier_A": 0.12,
+      "timbre_B": 0.88
+    },
+    "normalization": {
+      "f0_semitones": 0.0,
+      "formant_scale": 1.0,
+      "tempo_scale": 0.98,
+      "loudnorm_lufs": -18.0
+    },
+    "sources": {
+      "A": {
+        "file": "twain.mp3",
+        "sha256": "3a4965ac368f4008fbee6d6200d0db0207845723754b7b579978933fee2f78af",
+        "span": [
+          135.6,
+          139.7
+        ]
+      },
+      "B": {
+        "file": "jonathan_timbre.wav",
+        "sha256": "4cbd6e19563b1bf4c9d6e257fdc221c1adb71d87dafddc27f3c6acf30660c154",
+        "span": [
+          null,
+          null
+        ]
+      }
+    },
+    "metrics": {
+      "rms_db": -17.39,
+      "peak_db": -1.23,
+      "mel_cosine_to_A": 0.4383,
+      "mel_cosine_to_B": 0.3984,
+      "mel_l2_shift_from_A": 9.8159
+    },
+    "whisper_heard": "I got down the book and read all I came to read.",
+    "expected_text": "I got down the book and read all I came to read.",
+    "false_friend_pass": true,
+    "id": "jon-twa-33",
+    "donor": "twain",
+    "text": "I got down the book and read all I came to read.",
+    "span": [
+      135.64,
+      139.58
+    ]
+  },
+  {
+    "output": "jon-twa-34.opus",
+    "output_sha256": "da502fb6d833be26f7cd41b7ab3ada4a499d0ff4fa173a453cdf2526d292cd5b",
+    "bytes": 11724,
+    "seconds": 2.787,
+    "weights": {
+      "carrier_A": 0.12,
+      "timbre_B": 0.88
+    },
+    "normalization": {
+      "f0_semitones": 0.0,
+      "formant_scale": 1.0,
+      "tempo_scale": 0.98,
+      "loudnorm_lufs": -18.0
+    },
+    "sources": {
+      "A": {
+        "file": "twain.mp3",
+        "sha256": "3a4965ac368f4008fbee6d6200d0db0207845723754b7b579978933fee2f78af",
+        "span": [
+          233.8,
+          236.54
+        ]
+      },
+      "B": {
+        "file": "jonathan_timbre.wav",
+        "sha256": "4cbd6e19563b1bf4c9d6e257fdc221c1adb71d87dafddc27f3c6acf30660c154",
+        "span": [
+          null,
+          null
+        ]
+      }
+    },
+    "metrics": {
+      "rms_db": -18.45,
+      "peak_db": -4.2,
+      "mel_cosine_to_A": 0.7195,
+      "mel_cosine_to_B": 0.4273,
+      "mel_l2_shift_from_A": 6.0161
+    },
+    "whisper_heard": "I felt rather hurt about this at first.",
+    "expected_text": "I felt rather hurt about this at first.",
+    "false_friend_pass": true,
+    "id": "jon-twa-34",
+    "donor": "twain",
+    "text": "I felt rather hurt about this at first.",
+    "span": [
+      233.84,
+      236.42
+    ]
+  },
+  {
+    "output": "jon-twa-35.opus",
+    "output_sha256": "677204860374ad232ebb348b5944e4a526d28e5dd9446ccc7f7999c8b7ee7bc8",
+    "bytes": 9553,
+    "seconds": 2.238,
+    "weights": {
+      "carrier_A": 0.12,
+      "timbre_B": 0.88
+    },
+    "normalization": {
+      "f0_semitones": 0.0,
+      "formant_scale": 1.0,
+      "tempo_scale": 0.98,
+      "loudnorm_lufs": -18.0
+    },
+    "sources": {
+      "A": {
+        "file": "twain.mp3",
+        "sha256": "3a4965ac368f4008fbee6d6200d0db0207845723754b7b579978933fee2f78af",
+        "span": [
+          237.04000000000002,
+          239.24
+        ]
+      },
+      "B": {
+        "file": "jonathan_timbre.wav",
+        "sha256": "4cbd6e19563b1bf4c9d6e257fdc221c1adb71d87dafddc27f3c6acf30660c154",
+        "span": [
+          null,
+          null
+        ]
+      }
+    },
+    "metrics": {
+      "rms_db": -17.66,
+      "peak_db": -6.99,
+      "mel_cosine_to_A": 0.662,
+      "mel_cosine_to_B": 0.6497,
+      "mel_l2_shift_from_A": 5.4833
+    },
+    "whisper_heard": "It seemed somehow to be a sort of slight.",
+    "expected_text": "It seemed somehow to be a sort of slight.",
+    "false_friend_pass": true,
+    "id": "jon-twa-35",
+    "donor": "twain",
+    "text": "It seemed somehow to be a sort of slight.",
+    "span": [
+      237.08,
+      239.12
+    ]
+  },
+  {
+    "output": "jon-twa-36.opus",
+    "output_sha256": "b1426f2c431559743405f6a8db4c64189c7be5e0da7946779f18e2446f5fc0b1",
+    "bytes": 6958,
+    "seconds": 1.641,
+    "weights": {
+      "carrier_A": 0.12,
+      "timbre_B": 0.88
+    },
+    "normalization": {
+      "f0_semitones": 0.0,
+      "formant_scale": 1.0,
+      "tempo_scale": 0.98,
+      "loudnorm_lufs": -18.0
+    },
+    "sources": {
+      "A": {
+        "file": "twain.mp3",
+        "sha256": "3a4965ac368f4008fbee6d6200d0db0207845723754b7b579978933fee2f78af",
+        "span": [
+          279.52,
+          281.14
+        ]
+      },
+      "B": {
+        "file": "jonathan_timbre.wav",
+        "sha256": "4cbd6e19563b1bf4c9d6e257fdc221c1adb71d87dafddc27f3c6acf30660c154",
+        "span": [
+          null,
+          null
+        ]
+      }
+    },
+    "metrics": {
+      "rms_db": -18.41,
+      "peak_db": -6.99,
+      "mel_cosine_to_A": 0.7517,
+      "mel_cosine_to_B": 0.7044,
+      "mel_l2_shift_from_A": 5.2917
+    },
+    "whisper_heard": "I sat and pondered.",
+    "expected_text": "I sat and pondered.",
+    "false_friend_pass": true,
+    "id": "jon-twa-36",
+    "donor": "twain",
+    "text": "I sat and pondered.",
+    "span": [
+      279.56,
+      281.02
+    ]
+  },
+  {
+    "output": "jon-twa-37.opus",
+    "output_sha256": "fc4661e89874c35a8c69131e4a90d29ea4380a0dc12d7684b8ec8df355829e3f",
+    "bytes": 18816,
+    "seconds": 4.381,
+    "weights": {
+      "carrier_A": 0.12,
+      "timbre_B": 0.88
+    },
+    "normalization": {
+      "f0_semitones": 0.0,
+      "formant_scale": 1.0,
+      "tempo_scale": 0.98,
+      "loudnorm_lufs": -18.0
+    },
+    "sources": {
+      "A": {
+        "file": "twain.mp3",
+        "sha256": "3a4965ac368f4008fbee6d6200d0db0207845723754b7b579978933fee2f78af",
+        "span": [
+          281.5,
+          285.8
+        ]
+      },
+      "B": {
+        "file": "jonathan_timbre.wav",
+        "sha256": "4cbd6e19563b1bf4c9d6e257fdc221c1adb71d87dafddc27f3c6acf30660c154",
+        "span": [
+          null,
+          null
+        ]
+      }
+    },
+    "metrics": {
+      "rms_db": -18.05,
+      "peak_db": -2.95,
+      "mel_cosine_to_A": 0.5779,
+      "mel_cosine_to_B": 0.5735,
+      "mel_l2_shift_from_A": 6.8261
+    },
+    "whisper_heard": "I thought, what an interesting case I must be from a medical point of view.",
+    "expected_text": "I thought, what an interesting case I must be from a medical point of view.",
+    "false_friend_pass": true,
+    "id": "jon-twa-37",
+    "donor": "twain",
+    "text": "I thought, what an interesting case I must be from a medical point of view.",
+    "span": [
+      281.54,
+      285.68
+    ]
+  },
+  {
+    "output": "jon-twa-38.opus",
+    "output_sha256": "f909e9141d412d0b39b52b5938f48b0b9c6581eaa00d50c4d4f23ffd0e6cf908",
+    "bytes": 12492,
+    "seconds": 2.911,
+    "weights": {
+      "carrier_A": 0.12,
+      "timbre_B": 0.88
+    },
+    "normalization": {
+      "f0_semitones": 0.0,
+      "formant_scale": 1.0,
+      "tempo_scale": 0.98,
+      "loudnorm_lufs": -18.0
+    },
+    "sources": {
+      "A": {
+        "file": "twain.mp3",
+        "sha256": "3a4965ac368f4008fbee6d6200d0db0207845723754b7b579978933fee2f78af",
+        "span": [
+          286.12,
+          288.98
+        ]
+      },
+      "B": {
+        "file": "jonathan_timbre.wav",
+        "sha256": "4cbd6e19563b1bf4c9d6e257fdc221c1adb71d87dafddc27f3c6acf30660c154",
+        "span": [
+          null,
+          null
+        ]
+      }
+    },
+    "metrics": {
+      "rms_db": -17.69,
+      "peak_db": -5.02,
+      "mel_cosine_to_A": 0.6504,
+      "mel_cosine_to_B": 0.4726,
+      "mel_l2_shift_from_A": 5.6796
+    },
+    "whisper_heard": "What an acquisition I should be to a class!",
+    "expected_text": "What an acquisition I should be to a class.",
+    "false_friend_pass": true,
+    "id": "jon-twa-38",
+    "donor": "twain",
+    "text": "What an acquisition I should be to a class.",
+    "span": [
+      286.16,
+      288.86
+    ]
+  },
+  {
+    "output": "jon-twa-39.opus",
+    "output_sha256": "1afc5a33ba84509ff5020c494c189849266042e50846648f1afab56b1e55dc45",
+    "bytes": 16443,
+    "seconds": 3.831,
+    "weights": {
+      "carrier_A": 0.12,
+      "timbre_B": 0.88
+    },
+    "normalization": {
+      "f0_semitones": 0.0,
+      "formant_scale": 1.0,
+      "tempo_scale": 0.98,
+      "loudnorm_lufs": -18.0
+    },
+    "sources": {
+      "A": {
+        "file": "twain.mp3",
+        "sha256": "3a4965ac368f4008fbee6d6200d0db0207845723754b7b579978933fee2f78af",
+        "span": [
+          289.64,
+          293.4
+        ]
+      },
+      "B": {
+        "file": "jonathan_timbre.wav",
+        "sha256": "4cbd6e19563b1bf4c9d6e257fdc221c1adb71d87dafddc27f3c6acf30660c154",
+        "span": [
+          null,
+          null
+        ]
+      }
+    },
+    "metrics": {
+      "rms_db": -17.81,
+      "peak_db": -3.16,
+      "mel_cosine_to_A": 0.5921,
+      "mel_cosine_to_B": 0.5633,
+      "mel_l2_shift_from_A": 7.445
+    },
+    "whisper_heard": "Students would have no need to walk the hospitals if they had me.",
+    "expected_text": "Students would have no need to walk the hospitals if they had me.",
+    "false_friend_pass": true,
+    "id": "jon-twa-39",
+    "donor": "twain",
+    "text": "Students would have no need to walk the hospitals if they had me.",
+    "span": [
+      289.68,
+      293.28
+    ]
+  },
+  {
+    "output": "jon-twa-40.opus",
+    "output_sha256": "9864ea9141f5e83ec3f0e660321551aa928bb0acd937e4a027b84d3aca7f8418",
+    "bytes": 9397,
+    "seconds": 2.196,
+    "weights": {
+      "carrier_A": 0.12,
+      "timbre_B": 0.88
+    },
+    "normalization": {
+      "f0_semitones": 0.0,
+      "formant_scale": 1.0,
+      "tempo_scale": 0.98,
+      "loudnorm_lufs": -18.0
+    },
+    "sources": {
+      "A": {
+        "file": "twain.mp3",
+        "sha256": "3a4965ac368f4008fbee6d6200d0db0207845723754b7b579978933fee2f78af",
+        "span": [
+          294.06,
+          296.22
+        ]
+      },
+      "B": {
+        "file": "jonathan_timbre.wav",
+        "sha256": "4cbd6e19563b1bf4c9d6e257fdc221c1adb71d87dafddc27f3c6acf30660c154",
+        "span": [
+          null,
+          null
+        ]
+      }
+    },
+    "metrics": {
+      "rms_db": -18.13,
+      "peak_db": -4.9,
+      "mel_cosine_to_A": 0.7053,
+      "mel_cosine_to_B": 0.4524,
+      "mel_l2_shift_from_A": 6.0858
+    },
+    "whisper_heard": "I was a hospital in myself.",
+    "expected_text": "I was a hospital in myself.",
+    "false_friend_pass": true,
+    "id": "jon-twa-40",
+    "donor": "twain",
+    "text": "I was a hospital in myself.",
+    "span": [
+      294.1,
+      296.1
+    ]
+  },
+  {
+    "output": "jon-twa-41.opus",
+    "output_sha256": "297672b61e9362613d5246497911e123041f528ce60adda7c6270f3fa19f329e",
+    "bytes": 9189,
+    "seconds": 2.135,
+    "weights": {
+      "carrier_A": 0.12,
+      "timbre_B": 0.88
+    },
+    "normalization": {
+      "f0_semitones": 0.0,
+      "formant_scale": 1.0,
+      "tempo_scale": 0.98,
+      "loudnorm_lufs": -18.0
+    },
+    "sources": {
+      "A": {
+        "file": "twain.mp3",
+        "sha256": "3a4965ac368f4008fbee6d6200d0db0207845723754b7b579978933fee2f78af",
+        "span": [
+          302.65999999999997,
+          304.76
+        ]
+      },
+      "B": {
+        "file": "jonathan_timbre.wav",
+        "sha256": "4cbd6e19563b1bf4c9d6e257fdc221c1adb71d87dafddc27f3c6acf30660c154",
+        "span": [
+          null,
+          null
+        ]
+      }
+    },
+    "metrics": {
+      "rms_db": -17.78,
+      "peak_db": -5.65,
+      "mel_cosine_to_A": 0.7301,
+      "mel_cosine_to_B": 0.4419,
+      "mel_l2_shift_from_A": 5.4753
+    },
+    "whisper_heard": "Then I wondered how long I had to live.",
+    "expected_text": "Then I wondered how long I had to live.",
+    "false_friend_pass": true,
+    "id": "jon-twa-41",
+    "donor": "twain",
+    "text": "Then I wondered how long I had to live.",
+    "span": [
+      302.7,
+      304.64
+    ]
+  },
+  {
+    "output": "jon-twa-42.opus",
+    "output_sha256": "407bed135ac4c1f7997208917ba2935348cacc2abf5fa748b1a82b3f1de9ae91",
+    "bytes": 8715,
+    "seconds": 1.95,
+    "weights": {
+      "carrier_A": 0.12,
+      "timbre_B": 0.88
+    },
+    "normalization": {
+      "f0_semitones": 0.0,
+      "formant_scale": 1.0,
+      "tempo_scale": 0.98,
+      "loudnorm_lufs": -18.0
+    },
+    "sources": {
+      "A": {
+        "file": "twain.mp3",
+        "sha256": "3a4965ac368f4008fbee6d6200d0db0207845723754b7b579978933fee2f78af",
+        "span": [
+          305.47999999999996,
+          307.4
+        ]
+      },
+      "B": {
+        "file": "jonathan_timbre.wav",
+        "sha256": "4cbd6e19563b1bf4c9d6e257fdc221c1adb71d87dafddc27f3c6acf30660c154",
+        "span": [
+          null,
+          null
+        ]
+      }
+    },
+    "metrics": {
+      "rms_db": -18.0,
+      "peak_db": -4.44,
+      "mel_cosine_to_A": 0.6165,
+      "mel_cosine_to_B": 0.4717,
+      "mel_l2_shift_from_A": 7.3621
+    },
+    "whisper_heard": "I tried to examine myself",
+    "expected_text": "I tried to examine myself.",
+    "false_friend_pass": true,
+    "id": "jon-twa-42",
+    "donor": "twain",
+    "text": "I tried to examine myself.",
+    "span": [
+      305.52,
+      307.28
+    ]
+  },
+  {
+    "output": "jon-twa-43.opus",
+    "output_sha256": "4dc9c26c1a01690b7f765ef2cf71be35863ff250ebe376428adabfa422fbdcc9",
+    "bytes": 13337,
+    "seconds": 3.134,
+    "weights": {
+      "carrier_A": 0.12,
+      "timbre_B": 0.88
+    },
+    "normalization": {
+      "f0_semitones": 0.0,
+      "formant_scale": 1.0,
+      "tempo_scale": 0.98,
+      "loudnorm_lufs": -18.0
+    },
+    "sources": {
+      "A": {
+        "file": "twain.mp3",
+        "sha256": "3a4965ac368f4008fbee6d6200d0db0207845723754b7b579978933fee2f78af",
+        "span": [
+          309.5,
+          312.58
+        ]
+      },
+      "B": {
+        "file": "jonathan_timbre.wav",
+        "sha256": "4cbd6e19563b1bf4c9d6e257fdc221c1adb71d87dafddc27f3c6acf30660c154",
+        "span": [
+          null,
+          null
+        ]
+      }
+    },
+    "metrics": {
+      "rms_db": -17.6,
+      "peak_db": -3.8,
+      "mel_cosine_to_A": 0.6174,
+      "mel_cosine_to_B": 0.3502,
+      "mel_l2_shift_from_A": 7.6597
+    },
+    "whisper_heard": "I could not at first feel any pulse at all.",
+    "expected_text": "I could not at first feel any pulse at all.",
+    "false_friend_pass": true,
+    "id": "jon-twa-43",
+    "donor": "twain",
+    "text": "I could not at first feel any pulse at all.",
+    "span": [
+      309.54,
+      312.46
+    ]
+  }
+]

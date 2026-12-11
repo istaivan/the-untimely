@@ -1,0 +1,1603 @@
+{
+  "proper-claudia-01": {
+    "source": "PROPER-CLAUDIA-raw-01.png",
+    "role": "claudia-only-index-1024",
+    "count": 35,
+    "cells": [
+      {
+        "grid": "r1c1",
+        "crop_box_y0_y1_x0_x1": [
+          2,
+          133,
+          70,
+          198
+        ],
+        "full": "proper-claudia-01/full/r1c1.webp",
+        "face": "proper-claudia-01/face/r1c1.webp"
+      },
+      {
+        "grid": "r1c2",
+        "crop_box_y0_y1_x0_x1": [
+          2,
+          133,
+          203,
+          393
+        ],
+        "full": "proper-claudia-01/full/r1c2.webp",
+        "face": "proper-claudia-01/face/r1c2.webp"
+      },
+      {
+        "grid": "r1c3",
+        "crop_box_y0_y1_x0_x1": [
+          2,
+          133,
+          399,
+          614
+        ],
+        "full": "proper-claudia-01/full/r1c3.webp",
+        "face": "proper-claudia-01/face/r1c3.webp",
+        "visual_correction": "GLITCH_SKIP: duplicate twin Claudias side by side"
+      },
+      {
+        "grid": "r1c4",
+        "crop_box_y0_y1_x0_x1": [
+          2,
+          133,
+          619,
+          815
+        ],
+        "full": "proper-claudia-01/full/r1c4.webp",
+        "face": "proper-claudia-01/face/r1c4.webp"
+      },
+      {
+        "grid": "r1c5",
+        "crop_box_y0_y1_x0_x1": [
+          2,
+          133,
+          821,
+          1020
+        ],
+        "full": "proper-claudia-01/full/r1c5.webp",
+        "face": "proper-claudia-01/face/r1c5.webp",
+        "visual_correction": "GLITCH_SKIP: male Roman soldier, not Claudia"
+      },
+      {
+        "grid": "r2c1",
+        "crop_box_y0_y1_x0_x1": [
+          162,
+          289,
+          3,
+          171
+        ],
+        "full": "proper-claudia-01/full/r2c1.webp",
+        "face": "proper-claudia-01/face/r2c1.webp"
+      },
+      {
+        "grid": "r2c2",
+        "crop_box_y0_y1_x0_x1": [
+          162,
+          289,
+          177,
+          347
+        ],
+        "full": "proper-claudia-01/full/r2c2.webp",
+        "face": "proper-claudia-01/face/r2c2.webp"
+      },
+      {
+        "grid": "r2c3",
+        "crop_box_y0_y1_x0_x1": [
+          162,
+          289,
+          353,
+          505
+        ],
+        "full": "proper-claudia-01/full/r2c3.webp",
+        "face": "proper-claudia-01/face/r2c3.webp"
+      },
+      {
+        "grid": "r2c4",
+        "crop_box_y0_y1_x0_x1": [
+          162,
+          289,
+          511,
+          667
+        ],
+        "full": "proper-claudia-01/full/r2c4.webp",
+        "face": "proper-claudia-01/face/r2c4.webp"
+      },
+      {
+        "grid": "r2c5",
+        "crop_box_y0_y1_x0_x1": [
+          162,
+          289,
+          673,
+          840
+        ],
+        "full": "proper-claudia-01/full/r2c5.webp",
+        "face": "proper-claudia-01/face/r2c5.webp"
+      },
+      {
+        "grid": "r2c6",
+        "crop_box_y0_y1_x0_x1": [
+          162,
+          289,
+          845,
+          1020
+        ],
+        "full": "proper-claudia-01/full/r2c6.webp",
+        "face": "proper-claudia-01/face/r2c6.webp"
+      },
+      {
+        "grid": "r3c1",
+        "crop_box_y0_y1_x0_x1": [
+          317,
+          456,
+          3,
+          171
+        ],
+        "full": "proper-claudia-01/full/r3c1.webp",
+        "face": "proper-claudia-01/face/r3c1.webp"
+      },
+      {
+        "grid": "r3c2",
+        "crop_box_y0_y1_x0_x1": [
+          317,
+          456,
+          177,
+          347
+        ],
+        "full": "proper-claudia-01/full/r3c2.webp",
+        "face": "proper-claudia-01/face/r3c2.webp"
+      },
+      {
+        "grid": "r3c3",
+        "crop_box_y0_y1_x0_x1": [
+          317,
+          456,
+          353,
+          503
+        ],
+        "full": "proper-claudia-01/full/r3c3.webp",
+        "face": "proper-claudia-01/face/r3c3.webp"
+      },
+      {
+        "grid": "r3c4",
+        "crop_box_y0_y1_x0_x1": [
+          317,
+          456,
+          508,
+          679
+        ],
+        "full": "proper-claudia-01/full/r3c4.webp",
+        "face": "proper-claudia-01/face/r3c4.webp"
+      },
+      {
+        "grid": "r3c5",
+        "crop_box_y0_y1_x0_x1": [
+          317,
+          456,
+          684,
+          845
+        ],
+        "full": "proper-claudia-01/full/r3c5.webp",
+        "face": "proper-claudia-01/face/r3c5.webp"
+      },
+      {
+        "grid": "r3c6",
+        "crop_box_y0_y1_x0_x1": [
+          317,
+          456,
+          851,
+          1020
+        ],
+        "full": "proper-claudia-01/full/r3c6.webp",
+        "face": "proper-claudia-01/face/r3c6.webp"
+      },
+      {
+        "grid": "r4c1",
+        "crop_box_y0_y1_x0_x1": [
+          486,
+          627,
+          3,
+          170
+        ],
+        "full": "proper-claudia-01/full/r4c1.webp",
+        "face": "proper-claudia-01/face/r4c1.webp",
+        "visual_correction": "Label says '44th century AD' -> visually 14th-15th c. gown"
+      },
+      {
+        "grid": "r4c2",
+        "crop_box_y0_y1_x0_x1": [
+          486,
+          627,
+          176,
+          337
+        ],
+        "full": "proper-claudia-01/full/r4c2.webp",
+        "face": "proper-claudia-01/face/r4c2.webp",
+        "visual_correction": "Label says '85th century AD' -> visually 15th-16th c. gown"
+      },
+      {
+        "grid": "r4c3",
+        "crop_box_y0_y1_x0_x1": [
+          486,
+          627,
+          343,
+          502
+        ],
+        "full": "proper-claudia-01/full/r4c3.webp",
+        "face": "proper-claudia-01/face/r4c3.webp"
+      },
+      {
+        "grid": "r4c4",
+        "crop_box_y0_y1_x0_x1": [
+          486,
+          627,
+          508,
+          677
+        ],
+        "full": "proper-claudia-01/full/r4c4.webp",
+        "face": "proper-claudia-01/face/r4c4.webp"
+      },
+      {
+        "grid": "r4c5",
+        "crop_box_y0_y1_x0_x1": [
+          486,
+          627,
+          683,
+          846
+        ],
+        "full": "proper-claudia-01/full/r4c5.webp",
+        "face": "proper-claudia-01/face/r4c5.webp"
+      },
+      {
+        "grid": "r4c6",
+        "crop_box_y0_y1_x0_x1": [
+          486,
+          627,
+          852,
+          1020
+        ],
+        "full": "proper-claudia-01/full/r4c6.webp",
+        "face": "proper-claudia-01/face/r4c6.webp"
+      },
+      {
+        "grid": "r5c1",
+        "crop_box_y0_y1_x0_x1": [
+          658,
+          800,
+          3,
+          171
+        ],
+        "full": "proper-claudia-01/full/r5c1.webp",
+        "face": "proper-claudia-01/face/r5c1.webp",
+        "visual_correction": "Label says '35th century AD' -> visually silver android chassis in 20th c. hall"
+      },
+      {
+        "grid": "r5c2",
+        "crop_box_y0_y1_x0_x1": [
+          658,
+          800,
+          177,
+          320
+        ],
+        "full": "proper-claudia-01/full/r5c2.webp",
+        "face": "proper-claudia-01/face/r5c2.webp",
+        "visual_correction": "Label says '2026 BC' -> visually silver android chassis + gown in 2026 hall"
+      },
+      {
+        "grid": "r5c3",
+        "crop_box_y0_y1_x0_x1": [
+          658,
+          800,
+          326,
+          512
+        ],
+        "full": "proper-claudia-01/full/r5c3.webp",
+        "face": "proper-claudia-01/face/r5c3.webp"
+      },
+      {
+        "grid": "r5c4",
+        "crop_box_y0_y1_x0_x1": [
+          658,
+          800,
+          518,
+          681
+        ],
+        "full": "proper-claudia-01/full/r5c4.webp",
+        "face": "proper-claudia-01/face/r5c4.webp"
+      },
+      {
+        "grid": "r5c5",
+        "crop_box_y0_y1_x0_x1": [
+          658,
+          800,
+          687,
+          854
+        ],
+        "full": "proper-claudia-01/full/r5c5.webp",
+        "face": "proper-claudia-01/face/r5c5.webp"
+      },
+      {
+        "grid": "r5c6",
+        "crop_box_y0_y1_x0_x1": [
+          658,
+          800,
+          860,
+          1020
+        ],
+        "full": "proper-claudia-01/full/r5c6.webp",
+        "face": "proper-claudia-01/face/r5c6.webp"
+      },
+      {
+        "grid": "r6c1",
+        "crop_box_y0_y1_x0_x1": [
+          831,
+          993,
+          3,
+          167
+        ],
+        "full": "proper-claudia-01/full/r6c1.webp",
+        "face": "proper-claudia-01/face/r6c1.webp"
+      },
+      {
+        "grid": "r6c2",
+        "crop_box_y0_y1_x0_x1": [
+          831,
+          993,
+          173,
+          337
+        ],
+        "full": "proper-claudia-01/full/r6c2.webp",
+        "face": "proper-claudia-01/face/r6c2.webp"
+      },
+      {
+        "grid": "r6c3",
+        "crop_box_y0_y1_x0_x1": [
+          831,
+          993,
+          343,
+          513
+        ],
+        "full": "proper-claudia-01/full/r6c3.webp",
+        "face": "proper-claudia-01/face/r6c3.webp"
+      },
+      {
+        "grid": "r6c4",
+        "crop_box_y0_y1_x0_x1": [
+          831,
+          993,
+          518,
+          687
+        ],
+        "full": "proper-claudia-01/full/r6c4.webp",
+        "face": "proper-claudia-01/face/r6c4.webp"
+      },
+      {
+        "grid": "r6c5",
+        "crop_box_y0_y1_x0_x1": [
+          831,
+          993,
+          693,
+          861
+        ],
+        "full": "proper-claudia-01/full/r6c5.webp",
+        "face": "proper-claudia-01/face/r6c5.webp"
+      },
+      {
+        "grid": "r6c6",
+        "crop_box_y0_y1_x0_x1": [
+          831,
+          993,
+          867,
+          1020
+        ],
+        "full": "proper-claudia-01/full/r6c6.webp",
+        "face": "proper-claudia-01/face/r6c6.webp"
+      }
+    ]
+  },
+  "proper-claudia-02": {
+    "source": "PROPER-CLAUDIA-raw-02.png",
+    "role": "claudia-only",
+    "count": 36,
+    "cells": [
+      {
+        "grid": "r1c1",
+        "crop_box_y0_y1_x0_x1": [
+          4,
+          286,
+          4,
+          379
+        ],
+        "full": "proper-claudia-02/full/r1c1.webp",
+        "face": "proper-claudia-02/face/r1c1.webp"
+      },
+      {
+        "grid": "r1c2",
+        "crop_box_y0_y1_x0_x1": [
+          4,
+          286,
+          386,
+          722
+        ],
+        "full": "proper-claudia-02/full/r1c2.webp",
+        "face": "proper-claudia-02/face/r1c2.webp"
+      },
+      {
+        "grid": "r1c3",
+        "crop_box_y0_y1_x0_x1": [
+          4,
+          286,
+          730,
+          1021
+        ],
+        "full": "proper-claudia-02/full/r1c3.webp",
+        "face": "proper-claudia-02/face/r1c3.webp"
+      },
+      {
+        "grid": "r1c4",
+        "crop_box_y0_y1_x0_x1": [
+          4,
+          286,
+          1028,
+          1361
+        ],
+        "full": "proper-claudia-02/full/r1c4.webp",
+        "face": "proper-claudia-02/face/r1c4.webp"
+      },
+      {
+        "grid": "r1c5",
+        "crop_box_y0_y1_x0_x1": [
+          4,
+          286,
+          1369,
+          1703
+        ],
+        "full": "proper-claudia-02/full/r1c5.webp",
+        "face": "proper-claudia-02/face/r1c5.webp"
+      },
+      {
+        "grid": "r1c6",
+        "crop_box_y0_y1_x0_x1": [
+          4,
+          286,
+          1711,
+          2044
+        ],
+        "full": "proper-claudia-02/full/r1c6.webp",
+        "face": "proper-claudia-02/face/r1c6.webp"
+      },
+      {
+        "grid": "r2c1",
+        "crop_box_y0_y1_x0_x1": [
+          344,
+          609,
+          3,
+          381
+        ],
+        "full": "proper-claudia-02/full/r2c1.webp",
+        "face": "proper-claudia-02/face/r2c1.webp"
+      },
+      {
+        "grid": "r2c2",
+        "crop_box_y0_y1_x0_x1": [
+          344,
+          609,
+          389,
+          722
+        ],
+        "full": "proper-claudia-02/full/r2c2.webp",
+        "face": "proper-claudia-02/face/r2c2.webp"
+      },
+      {
+        "grid": "r2c3",
+        "crop_box_y0_y1_x0_x1": [
+          344,
+          609,
+          730,
+          1021
+        ],
+        "full": "proper-claudia-02/full/r2c3.webp",
+        "face": "proper-claudia-02/face/r2c3.webp"
+      },
+      {
+        "grid": "r2c4",
+        "crop_box_y0_y1_x0_x1": [
+          344,
+          609,
+          1028,
+          1361
+        ],
+        "full": "proper-claudia-02/full/r2c4.webp",
+        "face": "proper-claudia-02/face/r2c4.webp"
+      },
+      {
+        "grid": "r2c5",
+        "crop_box_y0_y1_x0_x1": [
+          344,
+          609,
+          1370,
+          1703
+        ],
+        "full": "proper-claudia-02/full/r2c5.webp",
+        "face": "proper-claudia-02/face/r2c5.webp"
+      },
+      {
+        "grid": "r2c6",
+        "crop_box_y0_y1_x0_x1": [
+          344,
+          609,
+          1711,
+          2044
+        ],
+        "full": "proper-claudia-02/full/r2c6.webp",
+        "face": "proper-claudia-02/face/r2c6.webp"
+      },
+      {
+        "grid": "r3c1",
+        "crop_box_y0_y1_x0_x1": [
+          664,
+          938,
+          4,
+          379
+        ],
+        "full": "proper-claudia-02/full/r3c1.webp",
+        "face": "proper-claudia-02/face/r3c1.webp"
+      },
+      {
+        "grid": "r3c2",
+        "crop_box_y0_y1_x0_x1": [
+          664,
+          938,
+          388,
+          722
+        ],
+        "full": "proper-claudia-02/full/r3c2.webp",
+        "face": "proper-claudia-02/face/r3c2.webp"
+      },
+      {
+        "grid": "r3c3",
+        "crop_box_y0_y1_x0_x1": [
+          664,
+          938,
+          730,
+          1021
+        ],
+        "full": "proper-claudia-02/full/r3c3.webp",
+        "face": "proper-claudia-02/face/r3c3.webp"
+      },
+      {
+        "grid": "r3c4",
+        "crop_box_y0_y1_x0_x1": [
+          664,
+          938,
+          1029,
+          1361
+        ],
+        "full": "proper-claudia-02/full/r3c4.webp",
+        "face": "proper-claudia-02/face/r3c4.webp"
+      },
+      {
+        "grid": "r3c5",
+        "crop_box_y0_y1_x0_x1": [
+          664,
+          938,
+          1369,
+          1703
+        ],
+        "full": "proper-claudia-02/full/r3c5.webp",
+        "face": "proper-claudia-02/face/r3c5.webp"
+      },
+      {
+        "grid": "r3c6",
+        "crop_box_y0_y1_x0_x1": [
+          664,
+          938,
+          1711,
+          2044
+        ],
+        "full": "proper-claudia-02/full/r3c6.webp",
+        "face": "proper-claudia-02/face/r3c6.webp"
+      },
+      {
+        "grid": "r4c1",
+        "crop_box_y0_y1_x0_x1": [
+          995,
+          1267,
+          4,
+          380
+        ],
+        "full": "proper-claudia-02/full/r4c1.webp",
+        "face": "proper-claudia-02/face/r4c1.webp",
+        "visual_correction": "Label says '44th century AD' -> visually 14th-15th c. Renaissance arcaded gallery"
+      },
+      {
+        "grid": "r4c2",
+        "crop_box_y0_y1_x0_x1": [
+          995,
+          1267,
+          387,
+          722
+        ],
+        "full": "proper-claudia-02/full/r4c2.webp",
+        "face": "proper-claudia-02/face/r4c2.webp",
+        "visual_correction": "Label says '85th century AD' -> visually 16th-17th c. Florence/Rome cathedral dome"
+      },
+      {
+        "grid": "r4c3",
+        "crop_box_y0_y1_x0_x1": [
+          995,
+          1267,
+          731,
+          1021
+        ],
+        "full": "proper-claudia-02/full/r4c3.webp",
+        "face": "proper-claudia-02/face/r4c3.webp"
+      },
+      {
+        "grid": "r4c4",
+        "crop_box_y0_y1_x0_x1": [
+          995,
+          1267,
+          1029,
+          1362
+        ],
+        "full": "proper-claudia-02/full/r4c4.webp",
+        "face": "proper-claudia-02/face/r4c4.webp"
+      },
+      {
+        "grid": "r4c5",
+        "crop_box_y0_y1_x0_x1": [
+          995,
+          1267,
+          1371,
+          1703
+        ],
+        "full": "proper-claudia-02/full/r4c5.webp",
+        "face": "proper-claudia-02/face/r4c5.webp"
+      },
+      {
+        "grid": "r4c6",
+        "crop_box_y0_y1_x0_x1": [
+          995,
+          1267,
+          1711,
+          2044
+        ],
+        "full": "proper-claudia-02/full/r4c6.webp",
+        "face": "proper-claudia-02/face/r4c6.webp"
+      },
+      {
+        "grid": "r5c1",
+        "crop_box_y0_y1_x0_x1": [
+          1324,
+          1596,
+          4,
+          381
+        ],
+        "full": "proper-claudia-02/full/r5c1.webp",
+        "face": "proper-claudia-02/face/r5c1.webp",
+        "visual_correction": "Label says '35th century AD' -> visually early-20th c. workshop wheel + folded blueprint"
+      },
+      {
+        "grid": "r5c2",
+        "crop_box_y0_y1_x0_x1": [
+          1324,
+          1596,
+          390,
+          705
+        ],
+        "full": "proper-claudia-02/full/r5c2.webp",
+        "face": "proper-claudia-02/face/r5c2.webp",
+        "visual_correction": "Label says '2026 BC' -> visually early-20th c. soldier firing bolt-action rifle"
+      },
+      {
+        "grid": "r5c3",
+        "crop_box_y0_y1_x0_x1": [
+          1324,
+          1596,
+          714,
+          1021
+        ],
+        "full": "proper-claudia-02/full/r5c3.webp",
+        "face": "proper-claudia-02/face/r5c3.webp"
+      },
+      {
+        "grid": "r5c4",
+        "crop_box_y0_y1_x0_x1": [
+          1324,
+          1596,
+          1030,
+          1362
+        ],
+        "full": "proper-claudia-02/full/r5c4.webp",
+        "face": "proper-claudia-02/face/r5c4.webp"
+      },
+      {
+        "grid": "r5c5",
+        "crop_box_y0_y1_x0_x1": [
+          1324,
+          1596,
+          1371,
+          1703
+        ],
+        "full": "proper-claudia-02/full/r5c5.webp",
+        "face": "proper-claudia-02/face/r5c5.webp"
+      },
+      {
+        "grid": "r5c6",
+        "crop_box_y0_y1_x0_x1": [
+          1324,
+          1596,
+          1712,
+          2044
+        ],
+        "full": "proper-claudia-02/full/r5c6.webp",
+        "face": "proper-claudia-02/face/r5c6.webp"
+      },
+      {
+        "grid": "r6c1",
+        "crop_box_y0_y1_x0_x1": [
+          1652,
+          1985,
+          4,
+          380
+        ],
+        "full": "proper-claudia-02/full/r6c1.webp",
+        "face": "proper-claudia-02/face/r6c1.webp"
+      },
+      {
+        "grid": "r6c2",
+        "crop_box_y0_y1_x0_x1": [
+          1652,
+          1985,
+          389,
+          704
+        ],
+        "full": "proper-claudia-02/full/r6c2.webp",
+        "face": "proper-claudia-02/face/r6c2.webp"
+      },
+      {
+        "grid": "r6c3",
+        "crop_box_y0_y1_x0_x1": [
+          1652,
+          1985,
+          712,
+          1021
+        ],
+        "full": "proper-claudia-02/full/r6c3.webp",
+        "face": "proper-claudia-02/face/r6c3.webp"
+      },
+      {
+        "grid": "r6c4",
+        "crop_box_y0_y1_x0_x1": [
+          1652,
+          1985,
+          1029,
+          1362
+        ],
+        "full": "proper-claudia-02/full/r6c4.webp",
+        "face": "proper-claudia-02/face/r6c4.webp"
+      },
+      {
+        "grid": "r6c5",
+        "crop_box_y0_y1_x0_x1": [
+          1652,
+          1985,
+          1371,
+          1704
+        ],
+        "full": "proper-claudia-02/full/r6c5.webp",
+        "face": "proper-claudia-02/face/r6c5.webp"
+      },
+      {
+        "grid": "r6c6",
+        "crop_box_y0_y1_x0_x1": [
+          1652,
+          1985,
+          1712,
+          2044
+        ],
+        "full": "proper-claudia-02/full/r6c6.webp",
+        "face": "proper-claudia-02/face/r6c6.webp"
+      }
+    ]
+  },
+  "near-claudia-01": {
+    "source": "NEAR-CLAUDIA-raw-01.png",
+    "role": "other-female-only",
+    "count": 35,
+    "cells": [
+      {
+        "grid": "r1c1",
+        "crop_box_y0_y1_x0_x1": [
+          5,
+          287,
+          5,
+          406
+        ],
+        "full": "near-claudia-01/full/r1c1.webp",
+        "face": "near-claudia-01/face/r1c1.webp"
+      },
+      {
+        "grid": "r1c2",
+        "crop_box_y0_y1_x0_x1": [
+          5,
+          287,
+          414,
+          815
+        ],
+        "full": "near-claudia-01/full/r1c2.webp",
+        "face": "near-claudia-01/face/r1c2.webp"
+      },
+      {
+        "grid": "r1c3",
+        "crop_box_y0_y1_x0_x1": [
+          5,
+          287,
+          823,
+          1225
+        ],
+        "full": "near-claudia-01/full/r1c3.webp",
+        "face": "near-claudia-01/face/r1c3.webp"
+      },
+      {
+        "grid": "r1c4",
+        "crop_box_y0_y1_x0_x1": [
+          5,
+          287,
+          1233,
+          1633
+        ],
+        "full": "near-claudia-01/full/r1c4.webp",
+        "face": "near-claudia-01/face/r1c4.webp"
+      },
+      {
+        "grid": "r1c5",
+        "crop_box_y0_y1_x0_x1": [
+          5,
+          287,
+          1641,
+          2045
+        ],
+        "full": "near-claudia-01/full/r1c5.webp",
+        "face": "near-claudia-01/face/r1c5.webp"
+      },
+      {
+        "grid": "r2c1",
+        "crop_box_y0_y1_x0_x1": [
+          345,
+          607,
+          5,
+          352
+        ],
+        "full": "near-claudia-01/full/r2c1.webp",
+        "face": "near-claudia-01/face/r2c1.webp"
+      },
+      {
+        "grid": "r2c2",
+        "crop_box_y0_y1_x0_x1": [
+          345,
+          607,
+          360,
+          704
+        ],
+        "full": "near-claudia-01/full/r2c2.webp",
+        "face": "near-claudia-01/face/r2c2.webp"
+      },
+      {
+        "grid": "r2c3",
+        "crop_box_y0_y1_x0_x1": [
+          345,
+          607,
+          713,
+          1022
+        ],
+        "full": "near-claudia-01/full/r2c3.webp",
+        "face": "near-claudia-01/face/r2c3.webp"
+      },
+      {
+        "grid": "r2c4",
+        "crop_box_y0_y1_x0_x1": [
+          345,
+          607,
+          1030,
+          1338
+        ],
+        "full": "near-claudia-01/full/r2c4.webp",
+        "face": "near-claudia-01/face/r2c4.webp"
+      },
+      {
+        "grid": "r2c5",
+        "crop_box_y0_y1_x0_x1": [
+          345,
+          607,
+          1346,
+          1682
+        ],
+        "full": "near-claudia-01/full/r2c5.webp",
+        "face": "near-claudia-01/face/r2c5.webp"
+      },
+      {
+        "grid": "r2c6",
+        "crop_box_y0_y1_x0_x1": [
+          345,
+          607,
+          1691,
+          2044
+        ],
+        "full": "near-claudia-01/full/r2c6.webp",
+        "face": "near-claudia-01/face/r2c6.webp"
+      },
+      {
+        "grid": "r3c1",
+        "crop_box_y0_y1_x0_x1": [
+          662,
+          922,
+          5,
+          352
+        ],
+        "full": "near-claudia-01/full/r3c1.webp",
+        "face": "near-claudia-01/face/r3c1.webp"
+      },
+      {
+        "grid": "r3c2",
+        "crop_box_y0_y1_x0_x1": [
+          662,
+          922,
+          361,
+          704
+        ],
+        "full": "near-claudia-01/full/r3c2.webp",
+        "face": "near-claudia-01/face/r3c2.webp"
+      },
+      {
+        "grid": "r3c3",
+        "crop_box_y0_y1_x0_x1": [
+          662,
+          922,
+          712,
+          1017
+        ],
+        "full": "near-claudia-01/full/r3c3.webp",
+        "face": "near-claudia-01/face/r3c3.webp"
+      },
+      {
+        "grid": "r3c4",
+        "crop_box_y0_y1_x0_x1": [
+          662,
+          922,
+          1025,
+          1362
+        ],
+        "full": "near-claudia-01/full/r3c4.webp",
+        "face": "near-claudia-01/face/r3c4.webp"
+      },
+      {
+        "grid": "r3c5",
+        "crop_box_y0_y1_x0_x1": [
+          662,
+          922,
+          1370,
+          1694
+        ],
+        "full": "near-claudia-01/full/r3c5.webp",
+        "face": "near-claudia-01/face/r3c5.webp"
+      },
+      {
+        "grid": "r3c6",
+        "crop_box_y0_y1_x0_x1": [
+          662,
+          922,
+          1703,
+          2043
+        ],
+        "full": "near-claudia-01/full/r3c6.webp",
+        "face": "near-claudia-01/face/r3c6.webp"
+      },
+      {
+        "grid": "r4c1",
+        "crop_box_y0_y1_x0_x1": [
+          978,
+          1246,
+          5,
+          350
+        ],
+        "full": "near-claudia-01/full/r4c1.webp",
+        "face": "near-claudia-01/face/r4c1.webp"
+      },
+      {
+        "grid": "r4c2",
+        "crop_box_y0_y1_x0_x1": [
+          978,
+          1246,
+          358,
+          684
+        ],
+        "full": "near-claudia-01/full/r4c2.webp",
+        "face": "near-claudia-01/face/r4c2.webp"
+      },
+      {
+        "grid": "r4c3",
+        "crop_box_y0_y1_x0_x1": [
+          978,
+          1246,
+          693,
+          1016
+        ],
+        "full": "near-claudia-01/full/r4c3.webp",
+        "face": "near-claudia-01/face/r4c3.webp"
+      },
+      {
+        "grid": "r4c4",
+        "crop_box_y0_y1_x0_x1": [
+          978,
+          1246,
+          1025,
+          1360
+        ],
+        "full": "near-claudia-01/full/r4c4.webp",
+        "face": "near-claudia-01/face/r4c4.webp"
+      },
+      {
+        "grid": "r4c5",
+        "crop_box_y0_y1_x0_x1": [
+          978,
+          1246,
+          1368,
+          1695
+        ],
+        "full": "near-claudia-01/full/r4c5.webp",
+        "face": "near-claudia-01/face/r4c5.webp"
+      },
+      {
+        "grid": "r4c6",
+        "crop_box_y0_y1_x0_x1": [
+          978,
+          1246,
+          1703,
+          2043
+        ],
+        "full": "near-claudia-01/full/r4c6.webp",
+        "face": "near-claudia-01/face/r4c6.webp"
+      },
+      {
+        "grid": "r5c1",
+        "crop_box_y0_y1_x0_x1": [
+          1303,
+          1579,
+          5,
+          355
+        ],
+        "full": "near-claudia-01/full/r5c1.webp",
+        "face": "near-claudia-01/face/r5c1.webp"
+      },
+      {
+        "grid": "r5c2",
+        "crop_box_y0_y1_x0_x1": [
+          1303,
+          1579,
+          363,
+          652
+        ],
+        "full": "near-claudia-01/full/r5c2.webp",
+        "face": "near-claudia-01/face/r5c2.webp"
+      },
+      {
+        "grid": "r5c3",
+        "crop_box_y0_y1_x0_x1": [
+          1303,
+          1579,
+          660,
+          1038
+        ],
+        "full": "near-claudia-01/full/r5c3.webp",
+        "face": "near-claudia-01/face/r5c3.webp"
+      },
+      {
+        "grid": "r5c4",
+        "crop_box_y0_y1_x0_x1": [
+          1303,
+          1579,
+          1046,
+          1369
+        ],
+        "full": "near-claudia-01/full/r5c4.webp",
+        "face": "near-claudia-01/face/r5c4.webp"
+      },
+      {
+        "grid": "r5c5",
+        "crop_box_y0_y1_x0_x1": [
+          1303,
+          1579,
+          1377,
+          1712
+        ],
+        "full": "near-claudia-01/full/r5c5.webp",
+        "face": "near-claudia-01/face/r5c5.webp"
+      },
+      {
+        "grid": "r5c6",
+        "crop_box_y0_y1_x0_x1": [
+          1303,
+          1579,
+          1720,
+          2043
+        ],
+        "full": "near-claudia-01/full/r5c6.webp",
+        "face": "near-claudia-01/face/r5c6.webp"
+      },
+      {
+        "grid": "r6c1",
+        "crop_box_y0_y1_x0_x1": [
+          1637,
+          1945,
+          5,
+          345
+        ],
+        "full": "near-claudia-01/full/r6c1.webp",
+        "face": "near-claudia-01/face/r6c1.webp"
+      },
+      {
+        "grid": "r6c2",
+        "crop_box_y0_y1_x0_x1": [
+          1637,
+          1945,
+          354,
+          685
+        ],
+        "full": "near-claudia-01/full/r6c2.webp",
+        "face": "near-claudia-01/face/r6c2.webp"
+      },
+      {
+        "grid": "r6c3",
+        "crop_box_y0_y1_x0_x1": [
+          1637,
+          1945,
+          694,
+          1038
+        ],
+        "full": "near-claudia-01/full/r6c3.webp",
+        "face": "near-claudia-01/face/r6c3.webp"
+      },
+      {
+        "grid": "r6c4",
+        "crop_box_y0_y1_x0_x1": [
+          1637,
+          1945,
+          1048,
+          1379
+        ],
+        "full": "near-claudia-01/full/r6c4.webp",
+        "face": "near-claudia-01/face/r6c4.webp"
+      },
+      {
+        "grid": "r6c5",
+        "crop_box_y0_y1_x0_x1": [
+          1637,
+          1945,
+          1388,
+          1724
+        ],
+        "full": "near-claudia-01/full/r6c5.webp",
+        "face": "near-claudia-01/face/r6c5.webp"
+      },
+      {
+        "grid": "r6c6",
+        "crop_box_y0_y1_x0_x1": [
+          1637,
+          1945,
+          1733,
+          2043
+        ],
+        "full": "near-claudia-01/full/r6c6.webp",
+        "face": "near-claudia-01/face/r6c6.webp"
+      }
+    ]
+  },
+  "proper-males-01": {
+    "source": "PROPER-MALES-raw-01.png",
+    "role": "male-only",
+    "count": 36,
+    "cells": [
+      {
+        "grid": "r1c1",
+        "crop_box_y0_y1_x0_x1": [
+          4,
+          287,
+          3,
+          380
+        ],
+        "full": "proper-males-01/full/r1c1.webp",
+        "face": "proper-males-01/face/r1c1.webp"
+      },
+      {
+        "grid": "r1c2",
+        "crop_box_y0_y1_x0_x1": [
+          4,
+          287,
+          388,
+          721
+        ],
+        "full": "proper-males-01/full/r1c2.webp",
+        "face": "proper-males-01/face/r1c2.webp"
+      },
+      {
+        "grid": "r1c3",
+        "crop_box_y0_y1_x0_x1": [
+          4,
+          287,
+          729,
+          1020
+        ],
+        "full": "proper-males-01/full/r1c3.webp",
+        "face": "proper-males-01/face/r1c3.webp"
+      },
+      {
+        "grid": "r1c4",
+        "crop_box_y0_y1_x0_x1": [
+          4,
+          287,
+          1028,
+          1361
+        ],
+        "full": "proper-males-01/full/r1c4.webp",
+        "face": "proper-males-01/face/r1c4.webp"
+      },
+      {
+        "grid": "r1c5",
+        "crop_box_y0_y1_x0_x1": [
+          4,
+          287,
+          1369,
+          1702
+        ],
+        "full": "proper-males-01/full/r1c5.webp",
+        "face": "proper-males-01/face/r1c5.webp"
+      },
+      {
+        "grid": "r1c6",
+        "crop_box_y0_y1_x0_x1": [
+          4,
+          287,
+          1711,
+          2044
+        ],
+        "full": "proper-males-01/full/r1c6.webp",
+        "face": "proper-males-01/face/r1c6.webp"
+      },
+      {
+        "grid": "r2c1",
+        "crop_box_y0_y1_x0_x1": [
+          344,
+          625,
+          4,
+          380
+        ],
+        "full": "proper-males-01/full/r2c1.webp",
+        "face": "proper-males-01/face/r2c1.webp"
+      },
+      {
+        "grid": "r2c2",
+        "crop_box_y0_y1_x0_x1": [
+          344,
+          625,
+          388,
+          721
+        ],
+        "full": "proper-males-01/full/r2c2.webp",
+        "face": "proper-males-01/face/r2c2.webp"
+      },
+      {
+        "grid": "r2c3",
+        "crop_box_y0_y1_x0_x1": [
+          344,
+          625,
+          729,
+          1020
+        ],
+        "full": "proper-males-01/full/r2c3.webp",
+        "face": "proper-males-01/face/r2c3.webp"
+      },
+      {
+        "grid": "r2c4",
+        "crop_box_y0_y1_x0_x1": [
+          344,
+          625,
+          1028,
+          1361
+        ],
+        "full": "proper-males-01/full/r2c4.webp",
+        "face": "proper-males-01/face/r2c4.webp"
+      },
+      {
+        "grid": "r2c5",
+        "crop_box_y0_y1_x0_x1": [
+          344,
+          625,
+          1369,
+          1703
+        ],
+        "full": "proper-males-01/full/r2c5.webp",
+        "face": "proper-males-01/face/r2c5.webp"
+      },
+      {
+        "grid": "r2c6",
+        "crop_box_y0_y1_x0_x1": [
+          344,
+          625,
+          1711,
+          2045
+        ],
+        "full": "proper-males-01/full/r2c6.webp",
+        "face": "proper-males-01/face/r2c6.webp"
+      },
+      {
+        "grid": "r3c1",
+        "crop_box_y0_y1_x0_x1": [
+          683,
+          967,
+          3,
+          380
+        ],
+        "full": "proper-males-01/full/r3c1.webp",
+        "face": "proper-males-01/face/r3c1.webp"
+      },
+      {
+        "grid": "r3c2",
+        "crop_box_y0_y1_x0_x1": [
+          683,
+          967,
+          388,
+          721
+        ],
+        "full": "proper-males-01/full/r3c2.webp",
+        "face": "proper-males-01/face/r3c2.webp"
+      },
+      {
+        "grid": "r3c3",
+        "crop_box_y0_y1_x0_x1": [
+          683,
+          967,
+          729,
+          1020
+        ],
+        "full": "proper-males-01/full/r3c3.webp",
+        "face": "proper-males-01/face/r3c3.webp"
+      },
+      {
+        "grid": "r3c4",
+        "crop_box_y0_y1_x0_x1": [
+          683,
+          967,
+          1028,
+          1361
+        ],
+        "full": "proper-males-01/full/r3c4.webp",
+        "face": "proper-males-01/face/r3c4.webp"
+      },
+      {
+        "grid": "r3c5",
+        "crop_box_y0_y1_x0_x1": [
+          683,
+          967,
+          1369,
+          1703
+        ],
+        "full": "proper-males-01/full/r3c5.webp",
+        "face": "proper-males-01/face/r3c5.webp"
+      },
+      {
+        "grid": "r3c6",
+        "crop_box_y0_y1_x0_x1": [
+          683,
+          967,
+          1711,
+          2044
+        ],
+        "full": "proper-males-01/full/r3c6.webp",
+        "face": "proper-males-01/face/r3c6.webp"
+      },
+      {
+        "grid": "r4c1",
+        "crop_box_y0_y1_x0_x1": [
+          1026,
+          1309,
+          4,
+          380
+        ],
+        "full": "proper-males-01/full/r4c1.webp",
+        "face": "proper-males-01/face/r4c1.webp"
+      },
+      {
+        "grid": "r4c2",
+        "crop_box_y0_y1_x0_x1": [
+          1026,
+          1309,
+          388,
+          721
+        ],
+        "full": "proper-males-01/full/r4c2.webp",
+        "face": "proper-males-01/face/r4c2.webp"
+      },
+      {
+        "grid": "r4c3",
+        "crop_box_y0_y1_x0_x1": [
+          1026,
+          1309,
+          729,
+          1020
+        ],
+        "full": "proper-males-01/full/r4c3.webp",
+        "face": "proper-males-01/face/r4c3.webp"
+      },
+      {
+        "grid": "r4c4",
+        "crop_box_y0_y1_x0_x1": [
+          1026,
+          1309,
+          1028,
+          1361
+        ],
+        "full": "proper-males-01/full/r4c4.webp",
+        "face": "proper-males-01/face/r4c4.webp"
+      },
+      {
+        "grid": "r4c5",
+        "crop_box_y0_y1_x0_x1": [
+          1026,
+          1309,
+          1369,
+          1703
+        ],
+        "full": "proper-males-01/full/r4c5.webp",
+        "face": "proper-males-01/face/r4c5.webp",
+        "visual_correction": "Label says '12th century AD - watchmaker' -> visually 18th c. watchmaker with wall clock & brass gears"
+      },
+      {
+        "grid": "r4c6",
+        "crop_box_y0_y1_x0_x1": [
+          1026,
+          1309,
+          1711,
+          2045
+        ],
+        "full": "proper-males-01/full/r4c6.webp",
+        "face": "proper-males-01/face/r4c6.webp"
+      },
+      {
+        "grid": "r5c1",
+        "crop_box_y0_y1_x0_x1": [
+          1367,
+          1613,
+          4,
+          380
+        ],
+        "full": "proper-males-01/full/r5c1.webp",
+        "face": "proper-males-01/face/r5c1.webp"
+      },
+      {
+        "grid": "r5c2",
+        "crop_box_y0_y1_x0_x1": [
+          1367,
+          1613,
+          388,
+          721
+        ],
+        "full": "proper-males-01/full/r5c2.webp",
+        "face": "proper-males-01/face/r5c2.webp"
+      },
+      {
+        "grid": "r5c3",
+        "crop_box_y0_y1_x0_x1": [
+          1367,
+          1613,
+          729,
+          1020
+        ],
+        "full": "proper-males-01/full/r5c3.webp",
+        "face": "proper-males-01/face/r5c3.webp"
+      },
+      {
+        "grid": "r5c4",
+        "crop_box_y0_y1_x0_x1": [
+          1367,
+          1613,
+          1028,
+          1361
+        ],
+        "full": "proper-males-01/full/r5c4.webp",
+        "face": "proper-males-01/face/r5c4.webp"
+      },
+      {
+        "grid": "r5c5",
+        "crop_box_y0_y1_x0_x1": [
+          1367,
+          1613,
+          1369,
+          1703
+        ],
+        "full": "proper-males-01/full/r5c5.webp",
+        "face": "proper-males-01/face/r5c5.webp"
+      },
+      {
+        "grid": "r5c6",
+        "crop_box_y0_y1_x0_x1": [
+          1367,
+          1613,
+          1711,
+          2044
+        ],
+        "full": "proper-males-01/full/r5c6.webp",
+        "face": "proper-males-01/face/r5c6.webp"
+      },
+      {
+        "grid": "r6c1",
+        "crop_box_y0_y1_x0_x1": [
+          1664,
+          1987,
+          4,
+          381
+        ],
+        "full": "proper-males-01/full/r6c1.webp",
+        "face": "proper-males-01/face/r6c1.webp"
+      },
+      {
+        "grid": "r6c2",
+        "crop_box_y0_y1_x0_x1": [
+          1664,
+          1987,
+          388,
+          721
+        ],
+        "full": "proper-males-01/full/r6c2.webp",
+        "face": "proper-males-01/face/r6c2.webp"
+      },
+      {
+        "grid": "r6c3",
+        "crop_box_y0_y1_x0_x1": [
+          1664,
+          1987,
+          729,
+          1020
+        ],
+        "full": "proper-males-01/full/r6c3.webp",
+        "face": "proper-males-01/face/r6c3.webp"
+      },
+      {
+        "grid": "r6c4",
+        "crop_box_y0_y1_x0_x1": [
+          1664,
+          1987,
+          1028,
+          1361
+        ],
+        "full": "proper-males-01/full/r6c4.webp",
+        "face": "proper-males-01/face/r6c4.webp"
+      },
+      {
+        "grid": "r6c5",
+        "crop_box_y0_y1_x0_x1": [
+          1664,
+          1987,
+          1369,
+          1703
+        ],
+        "full": "proper-males-01/full/r6c5.webp",
+        "face": "proper-males-01/face/r6c5.webp"
+      },
+      {
+        "grid": "r6c6",
+        "crop_box_y0_y1_x0_x1": [
+          1664,
+          1987,
+          1711,
+          2044
+        ],
+        "full": "proper-males-01/full/r6c6.webp",
+        "face": "proper-males-01/face/r6c6.webp"
+      }
+    ]
+  }
+}

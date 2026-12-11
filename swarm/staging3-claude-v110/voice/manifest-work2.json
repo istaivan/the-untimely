@@ -1,0 +1,59 @@
+[
+ {
+  "output": "jon-tmb-34.opus",
+  "output_sha256": "9c7dc8c6abfa9083da55df65855ce8edd4ea98ab92db20103af2f22726d2daec",
+  "bytes": 18993,
+  "seconds": 4.732,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.98,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "jon-tmb-34-shift.wav",
+    "sha256": "1d2557c8fb78ff8ed6bf27e476d4b23904c940262b54b4b2682e4e204bb4a949",
+    "span": [
+     null,
+     null
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "3f76f7adc713c6c3e5f54779870d9f0a0962e6e3b7db292b979d7f39ae2f870a",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -16.19,
+   "peak_db": -0.41,
+   "mel_cosine_to_A": 0.1653,
+   "mel_cosine_to_B": 0.522,
+   "mel_l2_shift_from_A": 17.7333
+  },
+  "whisper_heard": "I like work. It fascinates me. I can sit and look at it for hours.",
+  "expected_text": "I like work. It fascinates me. I can sit and look at it for hours.",
+  "false_friend_pass": true,
+  "carrier_f0_hz": 142.7,
+  "pitch_ratio": 0.8409,
+  "id": "jon-tmb-34",
+  "text": "I like work. It fascinates me. I can sit and look at it for hours.",
+  "carrier": "bulka",
+  "file": "tmb3_15.mp3",
+  "span": [
+   125.78,
+   130.1
+  ],
+  "f0_median_hz": 129.4,
+  "pitch_pass": true,
+  "pass": true
+ }
+]

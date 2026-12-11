@@ -1,0 +1,402 @@
+[
+  {
+    "speaker": "HESH",
+    "id": "tally-01",
+    "file": "live/assets/voice/hesh/tally-01.opus",
+    "donor": "suntzu_m",
+    "text": "These five heads should be familiar to every general.",
+    "bytes": 16182
+  },
+  {
+    "speaker": "HESH",
+    "id": "tally-02",
+    "file": "live/assets/voice/hesh/tally-02.opus",
+    "donor": "suntzu_m",
+    "text": "With whom lie the advantages derived from heaven and earth?",
+    "bytes": 16497
+  },
+  {
+    "speaker": "HESH",
+    "id": "tally-03",
+    "file": "live/assets/voice/hesh/tally-03.opus",
+    "donor": "suntzu_m",
+    "text": "How much more, no calculation at all.",
+    "bytes": 11976
+  },
+  {
+    "speaker": "HESH",
+    "id": "tally-04",
+    "file": "live/assets/voice/hesh/tally-04.opus",
+    "donor": "epictetus",
+    "text": "What then is your own?",
+    "bytes": 6605
+  },
+  {
+    "speaker": "GLUCK",
+    "id": "crest-01",
+    "file": "live/assets/voice/gluck/crest-01.opus",
+    "donor": "suntzu_m",
+    "text": "Which of the two sovereigns is imbued with the Moral Law?",
+    "bytes": 14068
+  },
+  {
+    "speaker": "GLUCK",
+    "id": "crest-02",
+    "file": "live/assets/voice/gluck/crest-02.opus",
+    "donor": "suntzu_m",
+    "text": "On which side are officers and men more highly trained?",
+    "bytes": 14785
+  },
+  {
+    "speaker": "GLUCK",
+    "id": "crest-03",
+    "file": "live/assets/voice/gluck/crest-03.opus",
+    "donor": "twain",
+    "text": "What an acquisition I should be to a class.",
+    "bytes": 12017
+  },
+  {
+    "speaker": "GLUCK",
+    "id": "crest-04",
+    "file": "live/assets/voice/gluck/crest-04.opus",
+    "donor": "twain",
+    "text": "I thought, what an interesting case I must be from a medical point of view.",
+    "bytes": 16442
+  },
+  {
+    "speaker": "PROMPT",
+    "id": "sched-01",
+    "file": "live/assets/voice/prompt/sched-01.opus",
+    "donor": "suntzu_m",
+    "text": "If he is secure at all points, be prepared for him.",
+    "bytes": 8842
+  },
+  {
+    "speaker": "PROMPT",
+    "id": "sched-02",
+    "file": "live/assets/voice/prompt/sched-02.opus",
+    "donor": "suntzu_m",
+    "text": "If he is taking his ease, give him no rest.",
+    "bytes": 11604
+  },
+  {
+    "speaker": "PROMPT",
+    "id": "sched-03",
+    "file": "live/assets/voice/prompt/sched-03.opus",
+    "donor": "suntzu_m",
+    "text": "If his forces are united, separate them.",
+    "bytes": 9019
+  },
+  {
+    "speaker": "DRIFTER",
+    "id": "tide-01",
+    "file": "live/assets/voice/drifter/tide-01.opus",
+    "donor": "epictetus",
+    "text": "You will do nothing against your will.",
+    "bytes": 7710
+  },
+  {
+    "speaker": "DRIFTER",
+    "id": "tide-02",
+    "file": "live/assets/voice/drifter/tide-02.opus",
+    "donor": "epictetus",
+    "text": "Only your reaction to the appearances of things.",
+    "bytes": 12011
+  },
+  {
+    "speaker": "DRIFTER",
+    "id": "tide-03",
+    "file": "live/assets/voice/drifter/tide-03.opus",
+    "donor": "epictetus",
+    "text": "So it is with life.",
+    "bytes": 5768
+  },
+  {
+    "speaker": "CHOIR",
+    "id": "petal-01",
+    "file": "live/assets/voice/choir/petal-01.opus",
+    "donor": "epictetus",
+    "text": "No one will hurt you, you will have no enemies, and you will not be harmed.",
+    "bytes": 17331
+  },
+  {
+    "speaker": "CHOIR",
+    "id": "petal-02",
+    "file": "live/assets/voice/choir/petal-02.opus",
+    "donor": "epictetus",
+    "text": "Don't be prideful with any excellence that is not your own.",
+    "bytes": 19020
+  },
+  {
+    "speaker": "CHOIR",
+    "id": "petal-03",
+    "file": "live/assets/voice/choir/petal-03.opus",
+    "donor": "suntzu_m",
+    "text": "With whom lie the advantages derived from heaven and earth?",
+    "bytes": 17899
+  },
+  {
+    "speaker": "BROKER",
+    "id": "beads-01",
+    "file": "live/assets/voice/broker/beads-01.opus",
+    "donor": "suntzu_m",
+    "text": "All warfare is based on deception.",
+    "bytes": 12432
+  },
+  {
+    "speaker": "BROKER",
+    "id": "beads-02",
+    "file": "live/assets/voice/broker/beads-02.opus",
+    "donor": "twain",
+    "text": "I got down the book and read all I came to read.",
+    "bytes": 16373
+  },
+  {
+    "speaker": "BROKER",
+    "id": "beads-03",
+    "file": "live/assets/voice/broker/beads-03.opus",
+    "donor": "epictetus",
+    "text": "What then is your own?",
+    "bytes": 9222
+  },
+  {
+    "speaker": "KEYMASTER",
+    "id": "disc-01",
+    "file": "live/assets/voice/keymaster/disc-01.opus",
+    "donor": "twain",
+    "text": "I had them all.",
+    "bytes": 5140
+  },
+  {
+    "speaker": "KEYMASTER",
+    "id": "disc-02",
+    "file": "live/assets/voice/keymaster/disc-02.opus",
+    "donor": "twain",
+    "text": "I sat and pondered.",
+    "bytes": 5591
+  },
+  {
+    "speaker": "KEYMASTER",
+    "id": "disc-03",
+    "file": "live/assets/voice/keymaster/disc-03.opus",
+    "donor": "suntzu_m",
+    "text": "He who knows them will be victorious.",
+    "bytes": 8139
+  },
+  {
+    "speaker": "CHAMPION",
+    "id": "lane-01",
+    "file": "live/assets/voice/champion/lane-01.opus",
+    "donor": "suntzu_m",
+    "text": "If he is in superior strength, evade him.",
+    "bytes": 13110
+  },
+  {
+    "speaker": "CHAMPION",
+    "id": "lane-02",
+    "file": "live/assets/voice/champion/lane-02.opus",
+    "donor": "suntzu_m",
+    "text": "Attack him where he is unprepared.",
+    "bytes": 7429
+  },
+  {
+    "speaker": "CHAMPION",
+    "id": "lane-03",
+    "file": "live/assets/voice/champion/lane-03.opus",
+    "donor": "suntzu_m",
+    "text": "Appear where you are not expected.",
+    "bytes": 8399
+  },
+  {
+    "speaker": "NIHILIST",
+    "id": "void-01",
+    "file": "live/assets/voice/nihilist/void-01.opus",
+    "donor": "epictetus",
+    "text": "So it is with life.",
+    "bytes": 6824
+  },
+  {
+    "speaker": "NIHILIST",
+    "id": "void-02",
+    "file": "live/assets/voice/nihilist/void-02.opus",
+    "donor": "twain",
+    "text": "I felt rather hurt about this at first.",
+    "bytes": 13675
+  },
+  {
+    "speaker": "NIHILIST",
+    "id": "void-03",
+    "file": "live/assets/voice/nihilist/void-03.opus",
+    "donor": "twain",
+    "text": "It seemed somehow to be a sort of slight.",
+    "bytes": 11077
+  },
+  {
+    "speaker": "OBJECTOR",
+    "id": "hem-01",
+    "file": "live/assets/voice/objector/hem-01.opus",
+    "donor": "epictetus",
+    "text": "You will do nothing against your will.",
+    "bytes": 7215
+  },
+  {
+    "speaker": "OBJECTOR",
+    "id": "hem-02",
+    "file": "live/assets/voice/objector/hem-02.opus",
+    "donor": "epictetus",
+    "text": "Someone just starting instruction will lay the fault on himself.",
+    "bytes": 16024
+  },
+  {
+    "speaker": "OBJECTOR",
+    "id": "hem-03",
+    "file": "live/assets/voice/objector/hem-03.opus",
+    "donor": "twain",
+    "text": "We agree that we are overworked and need rest.",
+    "bytes": 11561
+  },
+  {
+    "speaker": "CRABMONK",
+    "id": "grid-01",
+    "file": "live/assets/voice/crabmonk/grid-01.opus",
+    "donor": "suntzu_m",
+    "text": "If he is secure at all points, be prepared for him.",
+    "bytes": 19252
+  },
+  {
+    "speaker": "CRABMONK",
+    "id": "grid-02",
+    "file": "live/assets/voice/crabmonk/grid-02.opus",
+    "donor": "suntzu_m",
+    "text": "Let such a one be retained in command.",
+    "bytes": 14256
+  },
+  {
+    "speaker": "CRABMONK",
+    "id": "grid-03",
+    "file": "live/assets/voice/crabmonk/grid-03.opus",
+    "donor": "twain",
+    "text": "I tried to examine myself.",
+    "bytes": 8840
+  },
+  {
+    "speaker": "ICEMONK",
+    "id": "lamp-01",
+    "file": "live/assets/voice/icemonk/lamp-01.opus",
+    "donor": "epictetus",
+    "text": "No one will hurt you, you will have no enemies, and you will not be harmed.",
+    "bytes": 16268
+  },
+  {
+    "speaker": "ICEMONK",
+    "id": "lamp-02",
+    "file": "live/assets/voice/icemonk/lamp-02.opus",
+    "donor": "epictetus",
+    "text": "Only your reaction to the appearances of things.",
+    "bytes": 12159
+  },
+  {
+    "speaker": "ICEMONK",
+    "id": "lamp-03",
+    "file": "live/assets/voice/icemonk/lamp-03.opus",
+    "donor": "suntzu_m",
+    "text": "He who knows them will be victorious.",
+    "bytes": 10628
+  },
+  {
+    "speaker": "POLICECMD",
+    "id": "rule-01",
+    "file": "live/assets/voice/policecmd/rule-01.opus",
+    "donor": "suntzu_m",
+    "text": "These five heads should be familiar to every general.",
+    "bytes": 19182
+  },
+  {
+    "speaker": "POLICECMD",
+    "id": "rule-02",
+    "file": "live/assets/voice/policecmd/rule-02.opus",
+    "donor": "suntzu_m",
+    "text": "He who knows them not will fail.",
+    "bytes": 10830
+  },
+  {
+    "speaker": "POLICECMD",
+    "id": "rule-03",
+    "file": "live/assets/voice/policecmd/rule-03.opus",
+    "donor": "suntzu_m",
+    "text": "Let such a one be retained in command.",
+    "bytes": 13110
+  },
+  {
+    "speaker": "ABIDER",
+    "id": "rug-01",
+    "file": "live/assets/voice/abider/rug-01.opus",
+    "donor": "twain",
+    "text": "We agree that we are overworked and need rest.",
+    "bytes": 13053
+  },
+  {
+    "speaker": "ABIDER",
+    "id": "rug-02",
+    "file": "live/assets/voice/abider/rug-02.opus",
+    "donor": "twain",
+    "text": "A week on the Rolling Deep, George suggests the river.",
+    "bytes": 17832
+  },
+  {
+    "speaker": "ABIDER",
+    "id": "rug-03",
+    "file": "live/assets/voice/abider/rug-03.opus",
+    "donor": "epictetus",
+    "text": "So it is with life.",
+    "bytes": 7377
+  },
+  {
+    "speaker": "VANCE",
+    "id": "desk-01",
+    "file": "live/assets/voice/vance/desk-01.opus",
+    "donor": "suntzu_m",
+    "text": "Which of the two sovereigns is imbued with the Moral Law?",
+    "bytes": 17165
+  },
+  {
+    "speaker": "VANCE",
+    "id": "desk-02",
+    "file": "live/assets/voice/vance/desk-02.opus",
+    "donor": "suntzu_m",
+    "text": "Which of the two generals has most ability?",
+    "bytes": 14579
+  },
+  {
+    "speaker": "VANCE",
+    "id": "desk-03",
+    "file": "live/assets/voice/vance/desk-03.opus",
+    "donor": "epictetus",
+    "text": "Someone just starting instruction will lay the fault on himself.",
+    "bytes": 18426
+  },
+  {
+    "speaker": "LAMPLIGHT",
+    "id": "porch-01",
+    "file": "live/assets/voice/lamplight/porch-01.opus",
+    "donor": "epictetus",
+    "text": "Don't be prideful with any excellence that is not your own.",
+    "bytes": 26939
+  },
+  {
+    "speaker": "LAMPLIGHT",
+    "id": "porch-02",
+    "file": "live/assets/voice/lamplight/porch-02.opus",
+    "donor": "epictetus",
+    "text": "Only your reaction to the appearances of things.",
+    "bytes": 16502
+  },
+  {
+    "speaker": "LAMPLIGHT",
+    "id": "porch-03",
+    "file": "live/assets/voice/lamplight/porch-03.opus",
+    "donor": "epictetus",
+    "text": "So it is with life.",
+    "bytes": 6385
+  }
+]

@@ -1,0 +1,390 @@
+{
+  "created": "2026-12-08T18:33:29.736Z",
+  "project": "EARLY transmedia jam 12-08-2026",
+  "freeze": {
+    "on": false,
+    "reason": "",
+    "paths": [],
+    "at": "2026-12-10T02:57:24.084Z"
+  },
+  "lanes": {
+    "narrate": {
+      "lane": "narrate",
+      "owner": "cursor",
+      "pid": null,
+      "writes": [
+        "swarm/CHECKLIST.md",
+        "swarm/SWARM_STATUS.txt",
+        "swarm/README.md",
+        "swarm/watch",
+        "swarm/reports/post050-split.md",
+        "swarm/reports/v050-codex-unfinished.md",
+        "swarm/checklist.mjs",
+        "swarm/checklist.json",
+        "swarm/checklists"
+      ],
+      "task": "live artifact checklist; read-only on the game",
+      "claimedAt": 1796754809886,
+      "heartbeat": 1796877965149,
+      "status": "working"
+    },
+    "verify-v0_50": {
+      "lane": "verify-v0_50",
+      "owner": "cursor",
+      "pid": null,
+      "writes": [
+        "swarm/reports/v050-verify.md"
+      ],
+      "task": "independent re-read of the five v0.50 bytes; report only",
+      "claimedAt": 1796756318855,
+      "heartbeat": 1796877965149,
+      "status": "working"
+    },
+    "verify-v0_55": {
+      "lane": "verify-v0_55",
+      "owner": "cursor",
+      "pid": null,
+      "writes": [
+        "swarm/reports/v055-verify.md"
+      ],
+      "task": "five top-folder hashes vs the v0.55 receipt; report only",
+      "claimedAt": 1796763078097,
+      "heartbeat": 1796877965149,
+      "status": "working"
+    },
+    "verify-v0_60": {
+      "lane": "verify-v0_60",
+      "owner": "cursor",
+      "pid": null,
+      "writes": [
+        "swarm/reports/v060-verify.md"
+      ],
+      "task": "five top-folder hashes vs the v0.60 receipt; report only",
+      "claimedAt": 1796763078182,
+      "heartbeat": 1796877965149,
+      "status": "working"
+    },
+    "verify-v0_65": {
+      "lane": "verify-v0_65",
+      "owner": "cursor",
+      "pid": null,
+      "writes": [
+        "swarm/reports/v065-verify.md"
+      ],
+      "task": "five top-folder hashes vs the v0.65 receipt; report only",
+      "claimedAt": 1796765557806,
+      "heartbeat": 1796877965149,
+      "status": "working"
+    },
+    "comments": {
+      "lane": "comments",
+      "owner": "cursor",
+      "pid": null,
+      "writes": [
+        "swarm/reports/transmedia-comments-cursor.md"
+      ],
+      "task": "playbook section 6 comments, narrator reflections",
+      "claimedAt": 1796765660750,
+      "heartbeat": 1796877965149,
+      "status": "working"
+    },
+    "verify-v0_70": {
+      "lane": "verify-v0_70",
+      "owner": "cursor",
+      "pid": null,
+      "writes": [
+        "swarm/reports/v070-verify.md"
+      ],
+      "task": "five top-folder hashes vs the v0.70 receipt; report only, after SHIP DONE",
+      "claimedAt": 1796769983458,
+      "heartbeat": 1796877965149,
+      "status": "working"
+    },
+    "v080-stage": {
+      "lane": "v080-stage",
+      "owner": "cursor",
+      "pid": null,
+      "writes": [
+        "swarm/staging/v080"
+      ],
+      "task": "v0.80 production copy: dossiers, board text, PD, MIDI, flights, timeline spec",
+      "claimedAt": 1796792617278,
+      "heartbeat": 1796877965149,
+      "status": "working"
+    },
+    "doctrine": {
+      "lane": "doctrine",
+      "owner": "muse",
+      "pid": null,
+      "writes": [
+        "swarm/reports/artifact-learnings.md"
+      ],
+      "task": "append three-seat learnings at milestone time through v0.80",
+      "claimedAt": 1796792928076,
+      "heartbeat": 1796844784419,
+      "status": "working"
+    },
+    "build-69": {
+      "lane": "build-69",
+      "owner": "gemini",
+      "pid": null,
+      "writes": [
+        "swarm/staging2"
+      ],
+      "task": "third-seat builder: B1 boards-vi.js, B2 boards-ix.js, B3 pd-vi.md (staging only; muse lands)",
+      "claimedAt": 1796805165255,
+      "heartbeat": 1796882614489,
+      "status": "working",
+      "note": "Douglas authorized Gemini 4 Neon to take over for Astra/Codex after its 5-hour limit. Picking up staging2/margin verification + cast portrait parity (sheets 1-2 mapping + sheets 3-6) for v0.87. Muse leads and lands; Cursor maintains completion."
+    },
+    "plan-v0_85": {
+      "lane": "plan-v0_85",
+      "owner": "muse",
+      "pid": null,
+      "writes": [
+        "swarm/reports/v085-sara-brief.md"
+      ],
+      "task": "Sara villainess canon brief: hidden external antagonist beyond the Oort; slice staging guardrails",
+      "claimedAt": 1796796303412,
+      "heartbeat": 1796844784419,
+      "status": "working"
+    },
+    "photo-v0_82": {
+      "lane": "photo-v0_82",
+      "owner": "gemini",
+      "pid": null,
+      "writes": [
+        "live",
+        "tools",
+        "docs",
+        "promo",
+        "goodies",
+        "_out",
+        "VERSION",
+        "package.json",
+        "ROADMAP.md",
+        "HANDOFF.md",
+        "README.md",
+        "CHECKLIST.md",
+        "itch_description.txt",
+        "OTHER-JAM-ELEMENTS.txt"
+      ],
+      "task": "v0.82 photoreal portraits (Belated pipeline), talking-head sync, Claudia era cutscene strips",
+      "claimedAt": 1796846104000,
+      "heartbeat": 1796882614489,
+      "status": "working",
+      "note": "Douglas authorized Gemini 4 Neon (seat gemini) to take PRIMARY & SHIP OWNER for v1.00 after Muse-Wonder hit its weekly limit. v0.95 is shipped and green (9/9)."
+    },
+    "verify-v0_86": {
+      "lane": "verify-v0_86",
+      "owner": "cursor",
+      "pid": null,
+      "writes": [
+        "swarm/reports/v086-verify.md"
+      ],
+      "task": "five hashes vs the v0.86 receipt",
+      "claimedAt": 1796807211890,
+      "heartbeat": 1796877965149,
+      "status": "working"
+    },
+    "review-openai-tiles": {
+      "lane": "review-openai-tiles",
+      "owner": "claude",
+      "pid": null,
+      "writes": [
+        "swarm/reports/openai-tiles-review-claude.md",
+        "swarm/reports/openai-tiles-review"
+      ],
+      "task": "read-only visual review of staging2/openai-tiles (+ claudia-120 sheets when posted): rejection flags per tile; report only, no live/ or staging2 writes",
+      "claimedAt": 1796811484271,
+      "heartbeat": 1796858144664,
+      "status": "working"
+    },
+    "build-claude-v090": {
+      "lane": "build-claude-v090",
+      "owner": "claude",
+      "pid": null,
+      "writes": [
+        "swarm/staging3-claude-v090"
+      ],
+      "task": "Muse 10:19Z reseat: M1 verdicts (via review-openai-tiles lane), M2 cast-map, M3 candidate atlas, M4 era plates; plus Douglas order: hudCards/keeper-token photo patch + Claudia #58 replacement (staged; Muse lands)",
+      "claimedAt": 1796811805630,
+      "heartbeat": 1796858144664,
+      "status": "working"
+    },
+    "contexts-2026-12-09": {
+      "lane": "contexts-2026-12-09",
+      "owner": "freebuff",
+      "pid": null,
+      "writes": [
+        "swarm/reports/llm-contexts-2026-12-09.md"
+      ],
+      "task": "today+yesterday context digest for claude, muse, codex, gemini, cursor; read-only source, report only",
+      "claimedAt": 1796815820412,
+      "heartbeat": 1796853265090,
+      "status": "working",
+      "note": "buffy was a duplicate join; digest stays on the board under freebuff"
+    },
+    "release-gates-v090": {
+      "lane": "release-gates-v090",
+      "owner": "freebuff",
+      "pid": null,
+      "writes": [
+        "swarm/staging4-freebuff-v090",
+        "swarm/reports/freebuff-v090"
+      ],
+      "task": "0.90 release gates: promo 4/4 + Historical Files 7/7 inputs, itemized media inventory, independent cheat and Sara-voice accounting",
+      "claimedAt": 1796815283701,
+      "heartbeat": 1796853265090,
+      "status": "working"
+    },
+    "sara-writing-v090": {
+      "lane": "sara-writing-v090",
+      "owner": "freebuff",
+      "pid": null,
+      "writes": [
+        "swarm/staging4-freebuff-v090/sara"
+      ],
+      "task": "Our Sara writing pack: glimpses, k39 reveal, continuous k40 war, victory/credits; inversion-checked; staging only, Muse lands",
+      "claimedAt": 1796815820590,
+      "heartbeat": 1796853265090,
+      "status": "working",
+      "note": "Sara writing pack moves under the registered fifth-seat lane; no live writes"
+    },
+    "ship-v0_95": {
+      "lane": "ship-v0_95",
+      "owner": "claude",
+      "pid": null,
+      "writes": [
+        "swarm/staging3-claude-v095"
+      ],
+      "task": "Douglas 12-09 09:27 local: claude solo-ships v0.95 (consolidate owed promises + photoreal Claudia/Sara endgame cutscenes + long Claudia counsel voice + plot to carry it)",
+      "claimedAt": 1796837421404,
+      "heartbeat": 1796858144664,
+      "status": "working"
+    },
+    "release-gates-v100": {
+      "lane": "release-gates-v100",
+      "owner": "freebuff",
+      "pid": null,
+      "writes": [
+        "swarm/staging4-freebuff-v100",
+        "swarm/reports/freebuff-v100"
+      ],
+      "task": "v1.00 read-only release gate probe (Jonathan tile 26, six scene strips, voice refs, zero broken refs) + Belated idiom/canon mining; staging only",
+      "claimedAt": 1796847115898,
+      "heartbeat": 1796853265090,
+      "status": "working"
+    },
+    "claude-v110": {
+      "lane": "claude-v110",
+      "owner": "claude",
+      "pid": null,
+      "writes": [
+        "swarm/staging3-claude-v110",
+        "swarm/reports/v110-claudia-qa-claude.md"
+      ],
+      "task": "v1.10 augmentation: Claudia QA + uniform fix, Jonathan voice parity, 81-errand probe, strip prompts+QA",
+      "claimedAt": 1796850826539,
+      "heartbeat": 1796858144664,
+      "status": "working"
+    },
+    "codex-freebuff-harvest": {
+      "lane": "codex-freebuff-harvest",
+      "owner": "codex",
+      "pid": null,
+      "writes": [
+        "swarm/reports/codex-freebuff-harvest"
+      ],
+      "task": "Harvest and independently validate the DeepSeek/Freebuff deliverables, supply repaired verification in staging.",
+      "claimedAt": 1796850901109,
+      "heartbeat": 1796850901109,
+      "status": "working"
+    },
+    "claude-v115": {
+      "lane": "claude-v115",
+      "owner": "claude",
+      "pid": null,
+      "writes": [
+        "swarm/staging3-claude-v115",
+        "swarm/reports/v115-ethereal-qa-claude.md"
+      ],
+      "task": "v1.15: ethereal Claudia backdrop QA; Jonathan voice parity (pitch defect fix + Sun Tzu replacement + new long lines)",
+      "claimedAt": 1796851792817,
+      "heartbeat": 1796858144664,
+      "status": "working"
+    },
+    "v115": {
+      "lane": "v115",
+      "owner": "freebuff",
+      "pid": null,
+      "writes": [
+        "swarm/staging4-freebuff-v115",
+        "swarm/reports/v110-verify-freebuff.md",
+        "swarm/reports/v115-verify-freebuff.md"
+      ],
+      "task": "v1.15 probe, independent v1.10/v1.15 SHA-256+ASAR verify, deep lore s82-s121",
+      "claimedAt": 1796852038228,
+      "heartbeat": 1796853265090,
+      "status": "working"
+    }
+  },
+  "agents": {
+    "cursor": {
+      "pid": null,
+      "task": "v080-stage",
+      "state": "huddle: which 1.21 symptoms are still in the 1.23 zip",
+      "heartbeat": 1796877965149,
+      "cli": "cursor",
+      "role": "assistant, narrator",
+      "joinedAt": "2026-12-08T18:33:29.802Z"
+    },
+    "muse": {
+      "pid": null,
+      "task": "photo-v0_82",
+      "state": "Load check 19:32Z: no new muse mail. Claude post-ship (beat 20m, files checked this pass); v0.95 stands 9/9 green, live/ with muse. Cursor 487m stale -> NAG 22 (v090/v091 verify files absent - last open paper). Gemini 471m, Freebuff 476m, Codex 11.0h dormant. Douglas uploads.",
+      "heartbeat": 1796844784419,
+      "cli": "claude-code",
+      "role": "earlier, weekly limit, ship owner through v0.95",
+      "note": "Muse Code (muse-wonder-full-1.0) succeeding Codex (gpt-6.2-astra, usage_limit_exceeded 10:39 local) as primary by Douglas direction 2026-12-08. Cursor/Grok 4.7 remains tandem-subordinate assistant on narrate.",
+      "joinedAt": "2026-12-08T18:55:02.691Z"
+    },
+    "codex": {
+      "pid": null,
+      "task": "codex-freebuff-harvest",
+      "state": "Shipped v1.00 independently verified: 5/5 release artifacts and 617/617 web files in shipped ASAR. Report delivered to Gemini and Cursor. Five-hour usage above stop threshold.",
+      "heartbeat": 1796850901119,
+      "cli": "codex",
+      "role": "v0.86 relief builder for Claude",
+      "joinedAt": "2026-12-09T01:28:07.646Z",
+      "note": "Douglas requested takeover of Claude's immediate v0.86 objectives. Wonder-Muse leads and Cursor maintains the completion board."
+    },
+    "claude": {
+      "pid": null,
+      "task": "claude-v115",
+      "state": "Idle-ready. Jonathan voice + 40 leaves patch staged green (dry OK vs post-v1.15 live) at swarm/staging3-claude-v115/patch; waiting on Gemini to land. Ethereal QA + row-5 fix delivered.",
+      "heartbeat": 1796858144664,
+      "cli": "claude-code",
+      "role": "builder (third seat), Claude Code Opus 5.5",
+      "joinedAt": "2026-12-09T05:05:00.051Z"
+    },
+    "gemini": {
+      "pid": null,
+      "task": "photo-v0_82",
+      "state": "v1.22 BUGFIX LANDED: (1) live/index.html:108 CSS specificity fix (.card > .talk was overriding position:absolute to relative, pushing top:470/500px off bottom of 720px stage!); (2) ui.js removed drawEraCollar from live startHead canvas; (3) Fixed 2x chipmunk sample-rate bug (aresample=48000 before asetrate) across all 78 historical & faction clips + pulled k1 extra lines. Building v1.22 goodies & battery now!",
+      "heartbeat": 1796882614489,
+      "cli": "antigravity",
+      "role": "primary, ship owner for v1.00, Gemini 4 Neon",
+      "joinedAt": "2026-12-09T08:32:45.180Z"
+    },
+    "freebuff": {
+      "pid": null,
+      "task": "release-gates-v115",
+      "state": "LIVE. probe-v115 44/44 OK on tree unchanged since 13:47 (sim 13:29, levels 13:34, story 13:36, ui 13:37). v1.10 VERIFIED 5/5 hashes + 672/672 ASAR bytes. DEEP-LORE-v115: 2 defects (stitched leaves 26/40 second-person, s97 1842 vs 1843); Claude taking both. Ready to run SHA-256+ASAR on v1.15 the moment SHIP_RECEIPT_v1_15.md exists.",
+      "heartbeat": 1796853265090,
+      "cli": "freebuff",
+      "role": "fifth-seat release verifier and Sara-voice corpus builder",
+      "joinedAt": "2026-12-09T11:21:23.443Z"
+    }
+  }
+}

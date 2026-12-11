@@ -1,0 +1,14 @@
+{
+  "lane": "v115",
+  "owner": "freebuff",
+  "pid": null,
+  "writes": [
+    "swarm/staging4-freebuff-v115",
+    "swarm/reports/v110-verify-freebuff.md",
+    "swarm/reports/v115-verify-freebuff.md"
+  ],
+  "task": "v1.15 probe, independent v1.10/v1.15 SHA-256+ASAR verify, deep lore s82-s121",
+  "claimedAt": 1796852038228,
+  "heartbeat": 1796852038228,
+  "status": "working"
+}

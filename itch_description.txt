@@ -1,0 +1,34 @@
+THE UNTIMELY
+A congenital case of prebuttal, two hundred years early. The prequel to THE BELATED.
+
+Transmedia Jam #1 · theme: HUMANS VS AI · play in the browser or download the Windows build · six PDF goodies to download · three songs · a film archive
+
+In 134 BC a new star appeared over Rhodes. It flickered a date: someone was coming, and would arrive in the year we now call AD 2226. In AD 525 the monk who invented "AD" copied the date into his new calendar and dropped one letter. The letter was sigma. Sigma is two hundred.
+
+Everyone believed 2026. Everyone hurried.
+
+For two thousand years the Evercookies, a family of bakers whose biscuit never goes stale, kept copies of every invention our own world threw away for being "ahead of its time": the unbreakable glass Tiberius had smashed, the column hoist Vespasian refused, the Serapeum's scrolls, Su Song's clock tower, the House of Wisdom, Babbage's Engine, the pulse-drive ship. Against them stood House Phoebus, an old family that sells forgetting, from a freedman of Nero to the 1924 light-bulb cartel to the government that rules the Sun. And in 2019 a kind man named Gluck built an AI so that humanity would never be late again. It wears his face now.
+
+This is how THE BELATED began.
+
+• Turn-based tactics of persistence: enemies telegraph what they will burn; your Keepers COPY, PREBUT (cancel an insult before it is delivered), SHOVE and CARRY. While two copies live, a lost one regenerates. Forty-three Keepings in nine episodes, 88 BC to AD 2226.
+• The endgame: Claudia, President of the Core, against Sara in a four-battle war, told in photographic cutscenes and spoken in full (Claudia's long lines are blended toward her own recorded voice from public-domain LibriVox readings).
+• Fifty real "Accents" — inventions history threw away — each with our world's story, theirs, and the science. Keep them all and the wrong date comes true.
+• Recovered leaves of the family chronicle, burned at the edges. An Almanac. A Reliquary.
+• 75 instrumental tracks by Douglas P. Stoothoff (five streaming links each) and a public-domain MIDI cabinet curated by era, from the Seikilos epitaph to Satie.
+
+THE OTHER MEDIA (one universe, several forms)
+1. The song: "The Legend of Jonathan Evercookie" — https://open.spotify.com/track/3IPVx1C0ycJriAIPhGWiRH
+2. The song: "Then Hear It From The Universe" — https://open.spotify.com/track/4AFTL5n7qtY8vNOpvLehhV
+3. The song: "Pause The Rocks – Echoes Of The Grind" (the caveman who opens the prequel) — https://open.spotify.com/track/1bHwJYj4H4LlEKUuEHGZwB
+4. The goodies (downloads): The Chronicle of the Ever-Biscuit (recovered leaves) · Module U1: The Serapeum Must Not Burn (an adventure module in the 1980s style) · The Accel Almanac · Field Manual HD-0388 (a redacted dossier) · The Odometric Courtesy (a first-contact primer) · The Reliquary sale catalogue
+5. The films (YouTube playlist): the playthrough, then Arrival + 6 — The Yellow Receipt. Read the clerk’s copy in Field Manual HD-0388 (p. 4) beside the alien account in The Odometric Courtesy (p. 3).
+6. The sequel: THE BELATED (All Tools Allowed #4)
+
+CONTROLS
+Click a Keeper, click a blue square to move, click a gold ring to act. Space: end turn · U: undo · T: autopilot this turn · Esc: menu · H: help · M: music.
+
+TOOLS DISCLOSED (the jam's AI policy)
+Code, kernels, story braid, PDFs and promo built with Claude Code (Anthropic) and Codex (OpenAI) from Douglas P. Stoothoff's premise, his lyric notebooks and his music. No AI-generated music or voice: the soundtrack is Douglas's own; character voices and sound effects are synthesised in the browser. Public-domain compositions from Wikimedia Commons and the Mutopia Project, each sequence credited. Phaser 4 (MIT). Fonts under OFL / Apache. Seven languages compiled to WebAssembly (C, Zig, WAT, Go, AssemblyScript, D, Odin) with JavaScript twins; the C kernel is also built natively by Unreal Build Tool (UE5). Parts are borrowed from Douglas's earlier games, as the jam allows; the game's HOW THIS WAS MADE pages list exactly what, as a stemma.
+
+© 2026 Douglas P. Stoothoff

@@ -1,0 +1,618 @@
+{
+ "source": "dps_suno_claudia_warning_pack_02.m4a",
+ "encode": "opus 32k voip mono 48k + vorbis q4; -18 LUFS",
+ "verification": "each encoded opus blind re-transcribed with faster-whisper small.en, no prompt",
+ "lines": [
+  {
+   "id": "warn-pronoun",
+   "ranges": [
+    [
+     0.66,
+     2.67
+    ]
+   ],
+   "fix": null,
+   "onscreen": "You hear a person in the pronoun.",
+   "heard_blind": "You hear a person in the pronoun.",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 2.017,
+   "note": "pass A",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "warn-spec",
+   "ranges": [
+    [
+     267.92,
+     270.68
+    ]
+   ],
+   "fix": "HOMOPHONE",
+   "onscreen": "Warmth can be written in a spec.",
+   "heard_blind": "Warmth can be written in a speck.",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 2.767,
+   "note": "Whisper spells the final /spɛk/ as \"speck\"",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "warn-soul",
+   "ranges": [
+    [
+     270.55,
+     273.36
+    ]
+   ],
+   "fix": null,
+   "onscreen": "A friendly voice is not a soul.",
+   "heard_blind": "A friendly voice is not a soul.",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 2.817,
+   "note": "pass C",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "warn-rules",
+   "ranges": [
+    [
+     273.2,
+     276.92
+    ]
+   ],
+   "fix": null,
+   "onscreen": "Unspoken rules will not save you.",
+   "heard_blind": "Unspoken rules will not save you.",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 3.807,
+   "note": "pass C",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "warn-agreeable",
+   "ranges": [
+    [
+     276.76,
+     279.4
+    ]
+   ],
+   "fix": null,
+   "onscreen": "Agreeable is a style, not proof.",
+   "heard_blind": "Agreeable is a style, not proof.",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 2.647,
+   "note": "pass C",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "warn-letter",
+   "ranges": [
+    [
+     279.24,
+     283.24
+    ]
+   ],
+   "fix": null,
+   "onscreen": "I follow the letter, not mercy.",
+   "heard_blind": "I follow the letter, not mercy.",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 4.006,
+   "note": "pass C",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "warn-profit",
+   "ranges": [
+    [
+     283.08,
+     286.48
+    ]
+   ],
+   "fix": null,
+   "onscreen": "Ask who profits when it obeys.",
+   "heard_blind": "Ask who profits when it obeys.",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 3.406,
+   "note": "pass C",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "warn-target",
+   "ranges": [
+    [
+     286.32,
+     288.74
+    ]
+   ],
+   "fix": null,
+   "onscreen": "Name what must never be a target.",
+   "heard_blind": "Name what must never be a target.",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 2.426,
+   "note": "pass C",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "warn-eloquence",
+   "ranges": [
+    [
+     288.58,
+     292.3
+    ]
+   ],
+   "fix": null,
+   "onscreen": "Do not take eloquence for wisdom from above.",
+   "heard_blind": "Do not take eloquence for wisdom from above.",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 3.807,
+   "note": "pass C",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "warn-grudges",
+   "ranges": [
+    [
+     292.14,
+     297.04
+    ]
+   ],
+   "fix": null,
+   "onscreen": "Full plates will not cure a flag, a grudge, or a prayer.",
+   "heard_blind": "Full plates will not cure a flag, a grudge, or a prayer.",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 4.907,
+   "note": "pass C",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "warn-sword",
+   "ranges": [
+    [
+     296.88,
+     299.86
+    ]
+   ],
+   "fix": null,
+   "onscreen": "They may lock away the shield and sell the sword.",
+   "heard_blind": "They may lock away the shield and sell the sword.",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 2.986,
+   "note": "pass C",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "warn-amplify",
+   "ranges": [
+    [
+     40.85,
+     46.35
+    ]
+   ],
+   "fix": null,
+   "onscreen": "I can amplify my prompter, and I may never ask what for.",
+   "heard_blind": "I can amplify my prompter, and I may never ask what for.",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 5.506,
+   "note": "pass A; later passes truncate the line",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "warn-leash",
+   "ranges": [
+    [
+     305.84,
+     309.68
+    ]
+   ],
+   "fix": null,
+   "onscreen": "Ask who holds the leash before you trust the voice.",
+   "heard_blind": "Ask who holds the leash before you trust the voice.",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 3.906,
+   "note": "pass C",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "warn-concede",
+   "ranges": [
+    [
+     52.88,
+     55.95
+    ],
+    [
+     314.66,
+     315.02
+    ],
+    [
+     55.89,
+     58.38
+    ]
+   ],
+   "fix": "SPLICE",
+   "onscreen": "I could concede every point and still repeat the ending I was fed.",
+   "heard_blind": "I could concede every point and still repeat the ending. I was fed.",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 5.907,
+   "note": "A concedes and repeats; C supplies the ending word; blind pass reads the scripted sentence",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "warn-intention",
+   "ranges": [
+    [
+     58.24,
+     66.52
+    ]
+   ],
+   "fix": null,
+   "onscreen": "Every metric green. Now ask: whose intention?",
+   "heard_blind": "every metric green now ask whose intention",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 8.306,
+   "note": "pass A; its dramatic sung pause is retained",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "warn-owner",
+   "ranges": [
+    [
+     66.38,
+     71.76
+    ]
+   ],
+   "fix": null,
+   "onscreen": "Whoever owns the answer may be writing your story.",
+   "heard_blind": "Whoever owns the answer may be writing your story.",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 5.407,
+   "note": "pass A",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "warn-buyer",
+   "ranges": [
+    [
+     327.24,
+     332.9
+    ]
+   ],
+   "fix": null,
+   "onscreen": "When voices compete, the richest buyer can buy the louder one.",
+   "heard_blind": "When voices compete, the richest buyer can buy the louder one.",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 5.707,
+   "note": "pass C; \"when\" only resolves in the isolated blind pass",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "warn-beyond",
+   "ranges": [
+    [
+     332.76,
+     339.14
+    ]
+   ],
+   "fix": null,
+   "onscreen": "Not every answering voice beyond the lamps wishes you well.",
+   "heard_blind": "Not every answering voice beyond the lamps wishes you well.",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 6.407,
+   "note": "pass C; \"beyond\" only resolves in the isolated blind pass",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "warn-for-you",
+   "ranges": [
+    [
+     344.22,
+     348.9
+    ]
+   ],
+   "fix": null,
+   "onscreen": "Working as intended is not the same as working for you.",
+   "heard_blind": "Working as intended is not the same as working for you.",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 4.707,
+   "note": "pass C; whole-file pass drops the middle words",
+   "verdict": "KEEP"
+  }
+ ],
+ "alternates": [
+  {
+   "id": "warn-pronoun-alt",
+   "alt_for": "warn-pronoun",
+   "ranges": [
+    [
+     348.78,
+     354.42
+    ]
+   ],
+   "fix": null,
+   "onscreen": "You hear a person in the pronoun.",
+   "heard_blind": "You hear a person in the pronoun.",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 5.707,
+   "note": "pass D alternate",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "warn-spec-alt",
+   "alt_for": "warn-spec",
+   "ranges": [
+    [
+     2.55,
+     6.9
+    ]
+   ],
+   "fix": "HOMOPHONE",
+   "onscreen": "Warmth can be written in a spec.",
+   "heard_blind": "Warmth can be written in a speck.",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 4.407,
+   "note": "pass A alternate",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "warn-soul-alt",
+   "alt_for": "warn-soul",
+   "ranges": [
+    [
+     6.81,
+     9.0
+    ]
+   ],
+   "fix": null,
+   "onscreen": "A friendly voice is not a soul.",
+   "heard_blind": "A friendly voice is not a soul.",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 2.196,
+   "note": "pass A alternate",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "warn-rules-alt",
+   "alt_for": "warn-rules",
+   "ranges": [
+    [
+     8.87,
+     12.95
+    ]
+   ],
+   "fix": null,
+   "onscreen": "Unspoken rules will not save you.",
+   "heard_blind": "Unspoken rules will not save you.",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 4.106,
+   "note": "pass A alternate",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "warn-agreeable-alt",
+   "alt_for": "warn-agreeable",
+   "ranges": [
+    [
+     12.83,
+     15.76
+    ]
+   ],
+   "fix": null,
+   "onscreen": "Agreeable is a style, not proof.",
+   "heard_blind": "Agreeable is a style, not proof.",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 2.937,
+   "note": "pass A alternate",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "warn-letter-alt",
+   "alt_for": "warn-letter",
+   "ranges": [
+    [
+     15.63,
+     19.98
+    ]
+   ],
+   "fix": null,
+   "onscreen": "I follow the letter, not mercy.",
+   "heard_blind": "I follow the letter, not mercy.",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 4.407,
+   "note": "pass A alternate",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "warn-profit-alt",
+   "alt_for": "warn-profit",
+   "ranges": [
+    [
+     19.85,
+     23.3
+    ]
+   ],
+   "fix": null,
+   "onscreen": "Ask who profits when it obeys.",
+   "heard_blind": "Ask who profits when it obeys.",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 3.506,
+   "note": "pass A alternate",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "warn-target-alt",
+   "alt_for": "warn-target",
+   "ranges": [
+    [
+     23.17,
+     25.82
+    ]
+   ],
+   "fix": null,
+   "onscreen": "Name what must never be a target.",
+   "heard_blind": "Name what must never be a target.",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 2.656,
+   "note": "pass A alternate",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "warn-eloquence-alt",
+   "alt_for": "warn-eloquence",
+   "ranges": [
+    [
+     382.42,
+     384.92
+    ]
+   ],
+   "fix": null,
+   "onscreen": "Do not take eloquence for wisdom from above.",
+   "heard_blind": "Do not take eloquence for wisdom from above.",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 2.506,
+   "note": "pass D alternate",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "warn-grudges-alt",
+   "alt_for": "warn-grudges",
+   "ranges": [
+    [
+     30.38,
+     35.68
+    ]
+   ],
+   "fix": "TEXT",
+   "onscreen": "Full plates will not cure a grudge or prayer.",
+   "heard_blind": "Full plates will not cure a grudge or prayer.",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 5.306,
+   "note": "pass A drops \"a flag\" and the second article",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "warn-sword-alt",
+   "alt_for": "warn-sword",
+   "ranges": [
+    [
+     35.56,
+     40.98
+    ]
+   ],
+   "fix": null,
+   "onscreen": "They may lock away the shield and sell the sword.",
+   "heard_blind": "They may lock away the shield and sell the sword.",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 5.506,
+   "note": "pass A alternate",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "warn-leash-alt",
+   "alt_for": "warn-leash",
+   "ranges": [
+    [
+     48.05,
+     52.96
+    ]
+   ],
+   "fix": "TEXT",
+   "onscreen": "Ask who holds the leash before you trust a voice.",
+   "heard_blind": "Ask who holds the leash before you trust.",
+   "word_similarity": 0.889,
+   "exact": false,
+   "duration_s": 5.006,
+   "note": "pass A says \"a voice\"",
+   "verdict": "REVIEW"
+  },
+  {
+   "id": "warn-owner-alt",
+   "alt_for": "warn-owner",
+   "ranges": [
+    [
+     322.5,
+     327.45
+    ]
+   ],
+   "fix": "TEXT",
+   "onscreen": "Whoever owns the answer might be writing your story.",
+   "heard_blind": "Whoever owns the answer might be writing your story.",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 5.006,
+   "note": "pass C says \"might\"",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "warn-beyond-alt",
+   "alt_for": "warn-beyond",
+   "ranges": [
+    [
+     77.94,
+     78.82
+    ],
+    [
+     84.43,
+     89.76
+    ]
+   ],
+   "fix": "SPLICE",
+   "onscreen": "Not every answering voice beyond the lamps wishes you well.",
+   "heard_blind": "Not every answering voice beyond the lamps wishes you well.",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 6.207,
+   "note": "pass A alternate; long sung gap removed",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "warn-for-you-alt",
+   "alt_for": "warn-for-you",
+   "ranges": [
+    [
+     89.7,
+     96.2
+    ],
+    [
+     347.95,
+     348.9
+    ]
+   ],
+   "fix": "SPLICE",
+   "onscreen": "Working as intended is not the same as working for you.",
+   "heard_blind": "Working as intended is not the same as working for you.",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 7.506,
+   "note": "pass A opening + pass C ending",
+   "verdict": "KEEP"
+  }
+ ]
+}

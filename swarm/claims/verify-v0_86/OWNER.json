@@ -1,0 +1,12 @@
+{
+  "lane": "verify-v0_86",
+  "owner": "cursor",
+  "pid": null,
+  "writes": [
+    "swarm/reports/v086-verify.md"
+  ],
+  "task": "five hashes vs the v0.86 receipt",
+  "claimedAt": 1796807211890,
+  "heartbeat": 1796807211890,
+  "status": "working"
+}

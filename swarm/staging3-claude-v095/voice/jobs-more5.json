@@ -1,0 +1,30 @@
+[
+ {
+  "carrier": "availle",
+  "file": "availle_03.mp3",
+  "id": "counsel-twin-brother",
+  "find": "Rectitude is a twin brother to valor, another martial virtue.",
+  "lead": 0.22
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_06.mp3",
+  "id": "counsel-modesty",
+  "find": "Modesty and complacence, actuated by respect for others' feelings, are at the root of politeness",
+  "lead": 0.22
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_07.mp3",
+  "id": "counsel-empty-form",
+  "find": "To sacrifice truth merely for the sake of politeness was regarded as an empty form",
+  "lead": 0.22
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_11.mp3",
+  "id": "counsel-positive-ideal",
+  "find": "We must recognize in each virtue its own positive excellence and follow its positive ideal",
+  "lead": 0.22
+ }
+]

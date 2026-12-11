@@ -1,0 +1,58 @@
+{
+ "tracks": [
+  {
+   "seconds": 155.8,
+   "tempo_bpm": 161.5,
+   "onsets_per_s": 2.28,
+   "pounce": 0.576,
+   "prowl": 0.419,
+   "sway": 0.728,
+   "glint_hz": 849.0,
+   "dynamics_db": 30.2,
+   "tonal_centre": "D",
+   "catalogue": "0772",
+   "title": "Into The Mousy Girls",
+   "album": "DoDeka",
+   "role": "intro theme (k31)"
+  },
+  {
+   "seconds": 276.1,
+   "tempo_bpm": 198.8,
+   "onsets_per_s": 3.97,
+   "pounce": 0.365,
+   "prowl": 0.155,
+   "sway": 0.793,
+   "glint_hz": 1088.0,
+   "dynamics_db": 15.6,
+   "tonal_centre": "D",
+   "catalogue": "0790",
+   "title": "Your Surface Reasons Are Hilarious",
+   "album": "TreDeka",
+   "role": "sleuth theme (mid-game)"
+  },
+  {
+   "seconds": 248.4,
+   "tempo_bpm": 136.0,
+   "onsets_per_s": 4.25,
+   "pounce": 0.341,
+   "prowl": 0.178,
+   "sway": 0.722,
+   "glint_hz": 1098.0,
+   "dynamics_db": 17.5,
+   "tonal_centre": "D",
+   "catalogue": "0785",
+   "title": "Raw-Dogging The Transactionalism",
+   "album": "TreDeka",
+   "role": "the chair (k39)"
+  }
+ ],
+ "voice": {
+  "tone": "claudia",
+  "instrument": "purr",
+  "pitch_hz": 294.0,
+  "mouth_hz": 1400,
+  "syllable_s": 0.091,
+  "basis": "tonal centre D, mean centroid 1012 Hz, mean tempo 165 bpm, mean sway 0.75",
+  "stanza": "claudia: ['purr', 294, 1400, .091],"
+ }
+}

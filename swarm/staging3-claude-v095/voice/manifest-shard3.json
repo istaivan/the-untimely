@@ -1,0 +1,418 @@
+[
+ {
+  "output": "pres-seeks-battle-after.opus",
+  "output_sha256": "0b3059d14af31e4611699ffeb0feac6d586504e456186bf344df634a976b736e",
+  "bytes": 45722,
+  "seconds": 10.801,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.03,
+   "tempo_scale": 0.97,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "fogarty_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     390.25,
+     400.72999999999996
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -21.4,
+   "peak_db": -2.15,
+   "mel_cosine_to_A": -0.0487,
+   "mel_cosine_to_B": 0.9157,
+   "mel_l2_shift_from_A": 7.4259
+  },
+  "whisper_heard": "Thus it is that in war the victorious strategist only seeks battle after the victory has been won. Whereas he who is destined to defeat first fights and afterwards looks for victory.",
+  "expected_text": "Thus it is that in war the victorious strategist only seeks battle after the victory has been won, whereas he who is destined to defeat first fights and afterwards looks for victory.",
+  "false_friend_pass": true,
+  "id": "pres-seeks-battle-after",
+  "text": "Thus it is that in war the victorious strategist only seeks battle after the victory has been won, whereas he who is destined to defeat first fights and afterwards looks for victory.",
+  "carrier": "fogarty",
+  "seg": [
+   "fogarty_03-04.mp3",
+   91,
+   93
+  ]
+ },
+ {
+  "output": "pres-bulwark-of-state.opus",
+  "output_sha256": "d566814e91aa13d38a28e3077f94c0618ecbb6361a4b5db6c8aa9b7bc3795309",
+  "bytes": 27199,
+  "seconds": 6.449,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.03,
+   "tempo_scale": 0.97,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "fogarty_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     154.91,
+     161.17000000000002
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.17,
+   "peak_db": -2.2,
+   "mel_cosine_to_A": -0.3685,
+   "mel_cosine_to_B": 0.9173,
+   "mel_l2_shift_from_A": 9.2611
+  },
+  "whisper_heard": "Now the general is the bulwark of the state. If a bulwark is complete at all points, the state will be strong.",
+  "expected_text": "Now the general is the bulwark of the state. If the bulwark is complete at all points, the state will be strong.",
+  "false_friend_pass": false,
+  "id": "pres-bulwark-of-state",
+  "text": "Now the general is the bulwark of the state. If the bulwark is complete at all points, the state will be strong.",
+  "carrier": "fogarty",
+  "seg": [
+   "fogarty_03-04.mp3",
+   31,
+   32
+  ]
+ },
+ {
+  "output": "pres-security-against-defeat.opus",
+  "output_sha256": "bf73af81ef5924124c6f98afd318a618076c10e5042b02bc8a50daa29dfdb6f0",
+  "bytes": 26980,
+  "seconds": 6.354,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.03,
+   "tempo_scale": 0.97,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "fogarty_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     302.17999999999995,
+     308.34999999999997
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.96,
+   "peak_db": -2.46,
+   "mel_cosine_to_A": 0.3805,
+   "mel_cosine_to_B": 0.9187,
+   "mel_l2_shift_from_A": 6.7323
+  },
+  "whisper_heard": "Security against defeat implies defensive tactics. Ability to defeat the enemy means taking the offensive.",
+  "expected_text": "Security against defeat implies defensive tactics. Ability to defeat the enemy means taking the offensive.",
+  "false_friend_pass": true,
+  "id": "pres-security-against-defeat",
+  "text": "Security against defeat implies defensive tactics. Ability to defeat the enemy means taking the offensive.",
+  "carrier": "fogarty",
+  "seg": [
+   "fogarty_03-04.mp3",
+   755,
+   769
+  ]
+ },
+ {
+  "output": "counsel-best-way.opus",
+  "output_sha256": "26a8ecd9a929df79cffa6b264608424bbac73a5452cff785bae04e6f6496b6a0",
+  "bytes": 38500,
+  "seconds": 9.155,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_06.mp3",
+    "sha256": "a6f7a342fe4608a7dee0dc41eefa9e9a0f46ed009ac1292e88c050779b0f472e",
+    "span": [
+     241.29,
+     249.91
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -21.64,
+   "peak_db": -1.92,
+   "mel_cosine_to_A": 0.7004,
+   "mel_cosine_to_B": 0.9184,
+   "mel_l2_shift_from_A": 4.0976
+  },
+  "whisper_heard": "If there is anything to do, there is certainly a best way to do it. And the best way is both the most economical and the most graceful.",
+  "expected_text": "If there is anything to do, there is certainly a best way to do it, and the best way is both the most economical and the most graceful.",
+  "false_friend_pass": true,
+  "id": "counsel-best-way",
+  "text": "If there is anything to do, there is certainly a best way to do it, and the best way is both the most economical and the most graceful.",
+  "carrier": "availle",
+  "seg": [
+   "availle_06.mp3",
+   578,
+   605
+  ]
+ },
+ {
+  "output": "counsel-equivocation.opus",
+  "output_sha256": "76415f5ec6f5cfbf6f43d865100636e5d34172ce1449bc27cccff6225aeccac6",
+  "bytes": 16620,
+  "seconds": 3.658,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_07.mp3",
+    "sha256": "f57f7ae75c7df73f617025fd48840f52f86d1ddc55d56e0c29901660d661cdbd",
+    "span": [
+     96.48,
+     99.93
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.24,
+   "peak_db": -1.3,
+   "mel_cosine_to_A": 0.7148,
+   "mel_cosine_to_B": 0.9246,
+   "mel_l2_shift_from_A": 6.5672
+  },
+  "whisper_heard": "Lying or equivocation were deemed equally cowardly.",
+  "expected_text": "Lying or equivocation were deemed equally cowardly.",
+  "false_friend_pass": true,
+  "id": "counsel-equivocation",
+  "text": "Lying or equivocation were deemed equally cowardly.",
+  "carrier": "availle",
+  "seg": [
+   "availle_07.mp3",
+   195,
+   201
+  ]
+ },
+ {
+  "output": "counsel-calmly-study.opus",
+  "output_sha256": "98cb3b527a4e248004c8e52c9ed57a537e13b5a90538a0a611579cd005c10cb6",
+  "bytes": 22195,
+  "seconds": 5.224,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_07.mp3",
+    "sha256": "f57f7ae75c7df73f617025fd48840f52f86d1ddc55d56e0c29901660d661cdbd",
+    "span": [
+     281.28999999999996,
+     286.21
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -21.16,
+   "peak_db": -0.1,
+   "mel_cosine_to_A": 0.7307,
+   "mel_cosine_to_B": 0.9555,
+   "mel_l2_shift_from_A": 4.39
+  },
+  "whisper_heard": "Let us calmly study it and we shall be rewarded with consolation for the future.",
+  "expected_text": "let us calmly study it, and we shall be rewarded with consolation for the future.",
+  "false_friend_pass": true,
+  "id": "counsel-calmly-study",
+  "text": "let us calmly study it, and we shall be rewarded with consolation for the future.",
+  "carrier": "availle",
+  "seg": [
+   "availle_07.mp3",
+   645,
+   659
+  ]
+ },
+ {
+  "output": "counsel-ever-serene.opus",
+  "output_sha256": "0f1452be931426ebad7c7734069a71395273a9417264496de0915f2b13552d03",
+  "bytes": 32751,
+  "seconds": 7.699,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_04.mp3",
+    "sha256": "b83a8d429274382a0a6294b72d79ed80e3fcbf8d9db7f89c4c17bc46637cc0f5",
+    "span": [
+     300.64,
+     307.89
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -21.1,
+   "peak_db": -1.5,
+   "mel_cosine_to_A": 0.7139,
+   "mel_cosine_to_B": 0.9363,
+   "mel_l2_shift_from_A": 4.2675
+  },
+  "whisper_heard": "A truly brave man is ever serene. He is never taken by surprise. Nothing ruffles the equanimity of his spirit.",
+  "expected_text": "A truly brave man is ever serene. He is never taken by surprise. Nothing ruffles the equanimity of his spirit.",
+  "false_friend_pass": true,
+  "id": "counsel-ever-serene",
+  "text": "A truly brave man is ever serene. He is never taken by surprise. Nothing ruffles the equanimity of his spirit.",
+  "carrier": "availle",
+  "seg": [
+   "availle_04.mp3",
+   747,
+   766
+  ]
+ },
+ {
+  "output": "counsel-counterfeit.opus",
+  "output_sha256": "37326de0b8187dd25bea07c1e5cb9cf88e361ef1791a78f7eccf1221f43fa101",
+  "bytes": 19491,
+  "seconds": 4.634,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_11.mp3",
+    "sha256": "f63f0597542c182f0c92c2941d2dcc5306c243d7215cc573a48fc3fe04da1803",
+    "span": [
+     538.1,
+     542.47
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -22.28,
+   "peak_db": -1.97,
+   "mel_cosine_to_A": 0.7965,
+   "mel_cosine_to_B": 0.8505,
+   "mel_l2_shift_from_A": 3.628
+  },
+  "whisper_heard": "Be a virtue never so noble, it has its counterpart and counterfeit.",
+  "expected_text": "Be a virtue never so noble, it has its counterpart and counterfeit.",
+  "false_friend_pass": true,
+  "id": "counsel-counterfeit",
+  "text": "Be a virtue never so noble, it has its counterpart and counterfeit.",
+  "carrier": "availle",
+  "seg": [
+   "availle_11.mp3",
+   1268,
+   1279
+  ]
+ }
+]

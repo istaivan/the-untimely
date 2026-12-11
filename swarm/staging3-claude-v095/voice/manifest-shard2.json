@@ -1,0 +1,418 @@
+[
+ {
+  "output": "pres-provided-by-enemy.opus",
+  "output_sha256": "ada0d734c86b665922a1b868012813707bd18210fdeb56e28c81abdfe9b1d7b5",
+  "bytes": 35345,
+  "seconds": 8.203,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.03,
+   "tempo_scale": 0.97,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "fogarty_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     281.19,
+     289.15
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.79,
+   "peak_db": -1.96,
+   "mel_cosine_to_A": -0.1278,
+   "mel_cosine_to_B": 0.9179,
+   "mel_l2_shift_from_A": 8.3032
+  },
+  "whisper_heard": "To secure ourselves against defeat lies in our own hands, but the opportunity of defeating the enemy is provided by the enemy himself.",
+  "expected_text": "To secure ourselves against defeat lies in our own hands, but the opportunity of defeating the enemy is provided by the enemy himself.",
+  "false_friend_pass": true,
+  "id": "pres-provided-by-enemy",
+  "text": "To secure ourselves against defeat lies in our own hands, but the opportunity of defeating the enemy is provided by the enemy himself.",
+  "carrier": "fogarty",
+  "seg": [
+   "fogarty_03-04.mp3",
+   61,
+   62
+  ]
+ },
+ {
+  "output": "pres-no-mistakes-certainty.opus",
+  "output_sha256": "fbfe77e91998a57a9ad6230268430c6328476791f039694025a02c3393b9663f",
+  "bytes": 28825,
+  "seconds": 6.759,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.03,
+   "tempo_scale": 0.97,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "fogarty_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     374.21,
+     380.77
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -21.6,
+   "peak_db": -2.43,
+   "mel_cosine_to_A": 0.0002,
+   "mel_cosine_to_B": 0.9157,
+   "mel_l2_shift_from_A": 7.5118
+  },
+  "whisper_heard": "Making no mistakes is what establishes the certainty of victory, for it means conquering an enemy that is already defeated.",
+  "expected_text": "Making no mistakes is what establishes the certainty of victory, for it means conquering an enemy that is already defeated.",
+  "false_friend_pass": true,
+  "id": "pres-no-mistakes-certainty",
+  "text": "Making no mistakes is what establishes the certainty of victory, for it means conquering an enemy that is already defeated.",
+  "carrier": "fogarty",
+  "seg": [
+   "fogarty_03-04.mp3",
+   86,
+   87
+  ]
+ },
+ {
+  "output": "pres-consummate-leader.opus",
+  "output_sha256": "cb9510795c02e2c651b44a8d7d5a645f46a42930efe89e3d2259e9826ce179ab",
+  "bytes": 38453,
+  "seconds": 8.942,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.03,
+   "tempo_scale": 0.97,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "fogarty_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     402.07,
+     410.75
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.39,
+   "peak_db": -1.58,
+   "mel_cosine_to_A": -0.4386,
+   "mel_cosine_to_B": 0.9141,
+   "mel_l2_shift_from_A": 9.621
+  },
+  "whisper_heard": "The consummate leader cultivates the moral law and strictly adheres to method and discipline. Thus it is in his power to control success.",
+  "expected_text": "The consummate leader cultivates the moral law and strictly adheres to method and discipline. Thus it is in his power to control success.",
+  "false_friend_pass": true,
+  "id": "pres-consummate-leader",
+  "text": "The consummate leader cultivates the moral law and strictly adheres to method and discipline. Thus it is in his power to control success.",
+  "carrier": "fogarty",
+  "seg": [
+   "fogarty_03-04.mp3",
+   94,
+   96
+  ]
+ },
+ {
+  "output": "counsel-poor-virtue.opus",
+  "output_sha256": "098d4e3630868be46c4413bd625cd6c33fa32517c9dab9fc8c5ea31c7c7df662",
+  "bytes": 49369,
+  "seconds": 11.747,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_06.mp3",
+    "sha256": "a6f7a342fe4608a7dee0dc41eefa9e9a0f46ed009ac1292e88c050779b0f472e",
+    "span": [
+     51.870000000000005,
+     62.93
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -21.06,
+   "peak_db": -0.8,
+   "mel_cosine_to_A": 0.7499,
+   "mel_cosine_to_B": 0.9538,
+   "mel_l2_shift_from_A": 4.384
+  },
+  "whisper_heard": "Politeness is a poor virtue, if it is actuated only by a fear of offending good taste, whereas it should be the outward manifestation of a sympathetic regard for the feelings of others.",
+  "expected_text": "Politeness is a poor virtue, if it is actuated only by a fear of offending good taste, whereas it should be the outward manifestation of a sympathetic regard for the feelings of others.",
+  "false_friend_pass": true,
+  "id": "counsel-poor-virtue",
+  "text": "Politeness is a poor virtue, if it is actuated only by a fear of offending good taste, whereas it should be the outward manifestation of a sympathetic regard for the feelings of others.",
+  "carrier": "availle",
+  "seg": [
+   "availle_06.mp3",
+   104,
+   136
+  ]
+ },
+ {
+  "output": "counsel-sincerity.opus",
+  "output_sha256": "bf1f5387be59a49dbad933e40f6f3747ac5f0a69f589670a6a61915ce76d068d",
+  "bytes": 28144,
+  "seconds": 6.692,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_07.mp3",
+    "sha256": "f57f7ae75c7df73f617025fd48840f52f86d1ddc55d56e0c29901660d661cdbd",
+    "span": [
+     57.07,
+     63.37
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.58,
+   "peak_db": -1.31,
+   "mel_cosine_to_A": 0.7105,
+   "mel_cosine_to_B": 0.9546,
+   "mel_l2_shift_from_A": 4.338
+  },
+  "whisper_heard": "Sincerity is the end and the beginning of all things. Without sincerity, there would be nothing.",
+  "expected_text": "Sincerity is the end and the beginning of all things. Without sincerity there would be nothing.",
+  "false_friend_pass": true,
+  "id": "counsel-sincerity",
+  "text": "Sincerity is the end and the beginning of all things. Without sincerity there would be nothing.",
+  "carrier": "availle",
+  "seg": [
+   "availle_07.mp3",
+   106,
+   121
+  ]
+ },
+ {
+  "output": "counsel-weakness.opus",
+  "output_sha256": "888d31543ee5ef4de9674592441174486c6cdc6b42422d491de5bde0d400d787",
+  "bytes": 29650,
+  "seconds": 7.014,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_07.mp3",
+    "sha256": "f57f7ae75c7df73f617025fd48840f52f86d1ddc55d56e0c29901660d661cdbd",
+    "span": [
+     730.5500000000001,
+     737.15
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -21.33,
+   "peak_db": -2.31,
+   "mel_cosine_to_A": 0.8021,
+   "mel_cosine_to_B": 0.9497,
+   "mel_l2_shift_from_A": 3.3275
+  },
+  "whisper_heard": "Being was not condemned as sin, but simply denounced as weakness, and, as such, highly dishonorable.",
+  "expected_text": "lying was not condemned as sin, but simply denounced as weakness, and, as such, highly dishonorable.",
+  "false_friend_pass": false,
+  "id": "counsel-weakness",
+  "text": "lying was not condemned as sin, but simply denounced as weakness, and, as such, highly dishonorable.",
+  "carrier": "availle",
+  "seg": [
+   "availle_07.mp3",
+   1733,
+   1748
+  ]
+ },
+ {
+  "output": "counsel-tranquility.opus",
+  "output_sha256": "63e3ae72ff6d79f2b75a11f963f710c705b2191b0747d99a7bb728fccb53371b",
+  "bytes": 10132,
+  "seconds": 2.38,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_04.mp3",
+    "sha256": "b83a8d429274382a0a6294b72d79ed80e3fcbf8d9db7f89c4c17bc46637cc0f5",
+    "span": [
+     293.26,
+     295.51
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -22.7,
+   "peak_db": -1.91,
+   "mel_cosine_to_A": 0.5306,
+   "mel_cosine_to_B": 0.8704,
+   "mel_l2_shift_from_A": 3.7526
+  },
+  "whisper_heard": "Tranquility is courage in repose.",
+  "expected_text": "Tranquility is courage in repose.",
+  "false_friend_pass": true,
+  "id": "counsel-tranquility",
+  "text": "Tranquility is courage in repose.",
+  "carrier": "availle",
+  "seg": [
+   "availle_04.mp3",
+   730,
+   734
+  ]
+ },
+ {
+  "output": "counsel-concealing-thought.opus",
+  "output_sha256": "91372be18c47ccc4c5da56d04c4470c337b64511e0fc713f7a0e20ca81474946",
+  "bytes": 25116,
+  "seconds": 5.998,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_11.mp3",
+    "sha256": "f63f0597542c182f0c92c2941d2dcc5306c243d7215cc573a48fc3fe04da1803",
+    "span": [
+     326.9,
+     332.54999999999995
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.68,
+   "peak_db": -0.85,
+   "mel_cosine_to_A": 0.7749,
+   "mel_cosine_to_B": 0.9327,
+   "mel_l2_shift_from_A": 3.6117
+  },
+  "whisper_heard": "Speech is very often with us, as the Frenchman defined it, the art of concealing thought.",
+  "expected_text": "Speech is very often with us, as the Frenchman defined it, the art of concealing thought.",
+  "false_friend_pass": true,
+  "id": "counsel-concealing-thought",
+  "text": "Speech is very often with us, as the Frenchman defined it, the art of concealing thought.",
+  "carrier": "availle",
+  "seg": [
+   "availle_11.mp3",
+   771,
+   786
+  ]
+ }
+]

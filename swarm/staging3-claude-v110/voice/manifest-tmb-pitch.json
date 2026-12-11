@@ -1,0 +1,629 @@
+[
+ {
+  "output": "jon-tmb-02.opus",
+  "output_sha256": "5b52d3ecdb7e49e32c0fb898d17ebe1e7a9736e390f8183e7a13765db3b0f55f",
+  "bytes": 16053,
+  "seconds": 3.893,
+  "weights": {
+   "carrier_A": 0.05,
+   "timbre_B": 0.95
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.98,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "jon-tmb-02-shift.wav",
+    "sha256": "2416e9b2c05d6a299868f2b1158d6d2232b8603b6c113ede09f096fabadfd31d",
+    "span": [
+     null,
+     null
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "3f76f7adc713c6c3e5f54779870d9f0a0962e6e3b7db292b979d7f39ae2f870a",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -18.72,
+   "peak_db": -2.51,
+   "mel_cosine_to_A": 0.0856,
+   "mel_cosine_to_B": 0.6572,
+   "mel_l2_shift_from_A": 17.2219
+  },
+  "whisper_heard": "When I suffer in that way, no tongue can tell.",
+  "expected_text": "What I suffer in that way no tongue can tell.",
+  "false_friend_pass": false,
+  "carrier_f0_hz": 150.8,
+  "pitch_ratio": 0.796,
+  "id": "jon-tmb-02",
+  "text": "What I suffer in that way no tongue can tell.",
+  "carrier": "bulka",
+  "file": "tmb3_01.mp3",
+  "span": [
+   571.84,
+   575.36
+  ],
+  "f0_median_hz": 119.3,
+  "pitch_pass": true,
+  "pass": false
+ },
+ {
+  "output": "jon-tmb-03.opus",
+  "output_sha256": "af4a21a38f91a1ac151af7a9888209f3fb95fc0c7e95164db05eeed790979f76",
+  "bytes": 14373,
+  "seconds": 3.597,
+  "weights": {
+   "carrier_A": 0.05,
+   "timbre_B": 0.95
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.98,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "jon-tmb-03-shift.wav",
+    "sha256": "b240173229926dfdde94d3a90f8dc97e357da736adfa6090698dc2520392daa3",
+    "span": [
+     null,
+     null
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "3f76f7adc713c6c3e5f54779870d9f0a0962e6e3b7db292b979d7f39ae2f870a",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -18.07,
+   "peak_db": -1.17,
+   "mel_cosine_to_A": 0.2666,
+   "mel_cosine_to_B": 0.6798,
+   "mel_l2_shift_from_A": 16.1875
+  },
+  "whisper_heard": "From my earliest infancy, I have been a martyr to it.",
+  "expected_text": "From my earliest infancy I have been a martyr to it.",
+  "false_friend_pass": true,
+  "carrier_f0_hz": 155.6,
+  "pitch_ratio": 0.7711,
+  "id": "jon-tmb-03",
+  "text": "From my earliest infancy I have been a martyr to it.",
+  "carrier": "bulka",
+  "file": "tmb3_01.mp3",
+  "span": [
+   576.38,
+   579.62
+  ],
+  "f0_median_hz": 119.3,
+  "pitch_pass": true,
+  "pass": true
+ },
+ {
+  "output": "jon-tmb-14.opus",
+  "output_sha256": "7b87f5774990ad70467dfdde78ddb2ee9c74bd9427cfccd3e7c35dd70aa7783b",
+  "bytes": 25222,
+  "seconds": 6.112,
+  "weights": {
+   "carrier_A": 0.05,
+   "timbre_B": 0.95
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.98,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "jon-tmb-14-shift.wav",
+    "sha256": "49afa8b9c434703419a513ebd8a7e2c8bf0bf1c9b7f728ed13f7384ee40c40a5",
+    "span": [
+     null,
+     null
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "3f76f7adc713c6c3e5f54779870d9f0a0962e6e3b7db292b979d7f39ae2f870a",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -18.62,
+   "peak_db": -0.56,
+   "mel_cosine_to_A": 0.4769,
+   "mel_cosine_to_B": 0.7441,
+   "mel_l2_shift_from_A": 13.9789
+  },
+  "whisper_heard": "It is a curious fact, but nobody ever is seasick on land.",
+  "expected_text": "It is a curious fact, but nobody ever is seasick on land.",
+  "false_friend_pass": true,
+  "carrier_f0_hz": 151.2,
+  "pitch_ratio": 0.7937,
+  "id": "jon-tmb-14",
+  "text": "It is a curious fact, but nobody ever is seasick on land.",
+  "carrier": "bulka",
+  "file": "tmb3_01.mp3",
+  "span": [
+   1204.14,
+   1209.84
+  ],
+  "f0_median_hz": 146.0,
+  "pitch_pass": true,
+  "pass": true
+ },
+ {
+  "output": "jon-tmb-15.opus",
+  "output_sha256": "e42363f586ea8682bdd31e85c082ff7678d5f2ed051d5de3d5a3a3f1da46ba84",
+  "bytes": 12114,
+  "seconds": 3.128,
+  "weights": {
+   "carrier_A": 0.05,
+   "timbre_B": 0.95
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.98,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "jon-tmb-15-shift.wav",
+    "sha256": "5ee942759efd36b1c674817619c98cead3db7e0a9df5c8a953d81f2d7e58511d",
+    "span": [
+     null,
+     null
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "3f76f7adc713c6c3e5f54779870d9f0a0962e6e3b7db292b979d7f39ae2f870a",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -17.53,
+   "peak_db": -1.86,
+   "mel_cosine_to_A": 0.3591,
+   "mel_cosine_to_B": 0.7066,
+   "mel_l2_shift_from_A": 16.5597
+  },
+  "whisper_heard": "I went up to him to try and save him.",
+  "expected_text": "I went up to him to try and save him.",
+  "false_friend_pass": true,
+  "carrier_f0_hz": 172.7,
+  "pitch_ratio": 0.695,
+  "id": "jon-tmb-15",
+  "text": "I went up to him to try and save him.",
+  "carrier": "bulka",
+  "file": "tmb3_01.mp3",
+  "span": [
+   1254.4,
+   1257.18
+  ],
+  "f0_median_hz": 119.3,
+  "pitch_pass": true,
+  "pass": true
+ },
+ {
+  "output": "jon-tmb-17.opus",
+  "output_sha256": "ac1ab520e49914e7d4b5c917d5b6ddbda8413338540808bf4b10f0150aca3da4",
+  "bytes": 18062,
+  "seconds": 4.487,
+  "weights": {
+   "carrier_A": 0.05,
+   "timbre_B": 0.95
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.98,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "jon-tmb-17-shift.wav",
+    "sha256": "a359e021c05f1b3e2881300f8efa3098faf9c0748a858d22ea9386c8d4433711",
+    "span": [
+     null,
+     null
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "3f76f7adc713c6c3e5f54779870d9f0a0962e6e3b7db292b979d7f39ae2f870a",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -18.18,
+   "peak_db": -1.71,
+   "mel_cosine_to_A": 0.234,
+   "mel_cosine_to_B": 0.7065,
+   "mel_l2_shift_from_A": 15.2805
+  },
+  "whisper_heard": "It seems to suit everybody, however, which is greatly to its credit.",
+  "expected_text": "It seems to suit everybody, however, which is greatly to its credit.",
+  "false_friend_pass": true,
+  "carrier_f0_hz": 156.5,
+  "pitch_ratio": 0.7667,
+  "id": "jon-tmb-17",
+  "text": "It seems to suit everybody, however, which is greatly to its credit.",
+  "carrier": "bulka",
+  "file": "tmb3_01.mp3",
+  "span": [
+   1432.46,
+   1436.64
+  ],
+  "f0_median_hz": 113.3,
+  "pitch_pass": true,
+  "pass": true
+ },
+ {
+  "output": "jon-tmb-20.opus",
+  "output_sha256": "d5f5bbfead497a983d4690152fd29c7ae3b819aab268ffc7664962a3e227a10c",
+  "bytes": 10959,
+  "seconds": 2.905,
+  "weights": {
+   "carrier_A": 0.05,
+   "timbre_B": 0.95
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.98,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "jon-tmb-20-shift.wav",
+    "sha256": "713692184b5b5f98364df91af44dc411e5c66170f9e248836703912955d946b2",
+    "span": [
+     null,
+     null
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "3f76f7adc713c6c3e5f54779870d9f0a0962e6e3b7db292b979d7f39ae2f870a",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -18.74,
+   "peak_db": -3.17,
+   "mel_cosine_to_A": 0.6142,
+   "mel_cosine_to_B": 0.662,
+   "mel_l2_shift_from_A": 12.5704
+  },
+  "whisper_heard": "Everything else, however, I have got.",
+  "expected_text": "Everything else, however, I have got.",
+  "false_friend_pass": true,
+  "carrier_f0_hz": 154.3,
+  "pitch_ratio": 0.7778,
+  "id": "jon-tmb-20",
+  "text": "Everything else, however, I have got.",
+  "carrier": "bulka",
+  "file": "tmb3_01.mp3",
+  "span": [
+   470.66,
+   473.22
+  ],
+  "f0_median_hz": 120.0,
+  "pitch_pass": true,
+  "pass": true
+ },
+ {
+  "output": "jon-tmb-23.opus",
+  "output_sha256": "1d5871ac5997d6b3a9c67763126939fe1a5dc70f0af2ae554af33ea4db3337cd",
+  "bytes": 22083,
+  "seconds": 5.579,
+  "weights": {
+   "carrier_A": 0.05,
+   "timbre_B": 0.95
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.98,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "jon-tmb-23-shift.wav",
+    "sha256": "6949fde69112a5b21a21e36c8faab5e308975ac69437902cf0e190c168ffb20c",
+    "span": [
+     null,
+     null
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "3f76f7adc713c6c3e5f54779870d9f0a0962e6e3b7db292b979d7f39ae2f870a",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -18.05,
+   "peak_db": -0.5,
+   "mel_cosine_to_A": 0.3199,
+   "mel_cosine_to_B": 0.7542,
+   "mel_l2_shift_from_A": 16.9079
+  },
+  "whisper_heard": "I follow the directions with the happy result in speaking for myself.",
+  "expected_text": "I followed the directions with the happy result speaking for myself.",
+  "false_friend_pass": false,
+  "carrier_f0_hz": 171.7,
+  "pitch_ratio": 0.699,
+  "id": "jon-tmb-23",
+  "text": "I followed the directions with the happy result speaking for myself.",
+  "carrier": "bulka",
+  "file": "tmb3_01.mp3",
+  "span": [
+   547.54,
+   552.72
+  ],
+  "f0_median_hz": 122.8,
+  "pitch_pass": true,
+  "pass": false
+ },
+ {
+  "output": "jon-tmb-24.opus",
+  "output_sha256": "9d7982e61bb831e7a44f81444c2d0a3f5ceb404616382cc3da24c647f83a9a9f",
+  "bytes": 18512,
+  "seconds": 4.436,
+  "weights": {
+   "carrier_A": 0.05,
+   "timbre_B": 0.95
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.98,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "jon-tmb-24-raw.wav",
+    "sha256": "6cd1e18ed9c31ffe800c12066e1dd6a0123c6d423233f9638cb9887b21575e43",
+    "span": [
+     null,
+     null
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "3f76f7adc713c6c3e5f54779870d9f0a0962e6e3b7db292b979d7f39ae2f870a",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -17.17,
+   "peak_db": -2.61,
+   "mel_cosine_to_A": 0.3276,
+   "mel_cosine_to_B": 0.7329,
+   "mel_l2_shift_from_A": 14.1484
+  },
+  "whisper_heard": "It is Lumber Man. All lumber. Throw it overboard.",
+  "expected_text": "It is lumber, man, all lumber, throw it overboard.",
+  "false_friend_pass": true,
+  "carrier_f0_hz": 130.9,
+  "pitch_ratio": 1.0,
+  "id": "jon-tmb-24",
+  "text": "It is lumber, man, all lumber, throw it overboard.",
+  "carrier": "bulka",
+  "file": "tmb3_03.mp3",
+  "span": [
+   570.14,
+   574.19
+  ],
+  "f0_median_hz": 157.4,
+  "pitch_pass": false,
+  "pass": false
+ },
+ {
+  "output": "jon-tmb-25.opus",
+  "output_sha256": "640c4ef7ebee925be2c8b37eea9e92ec05a960d5f50caeb0cafa67ecbe62f2d3",
+  "bytes": 17878,
+  "seconds": 4.295,
+  "weights": {
+   "carrier_A": 0.05,
+   "timbre_B": 0.95
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.98,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "jon-tmb-25-shift.wav",
+    "sha256": "304093608ce6cfc3ab14cd782d52c27d50bc9b7f9108309f32b49f67ba6366a2",
+    "span": [
+     null,
+     null
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "3f76f7adc713c6c3e5f54779870d9f0a0962e6e3b7db292b979d7f39ae2f870a",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -16.72,
+   "peak_db": -0.49,
+   "mel_cosine_to_A": 0.1404,
+   "mel_cosine_to_B": 0.677,
+   "mel_l2_shift_from_A": 19.0956
+  },
+  "whisper_heard": "Let your boat of life be light. Practice only what you need.",
+  "expected_text": "Let your boat of life be light, packed with only what you need.",
+  "false_friend_pass": false,
+  "carrier_f0_hz": 165.8,
+  "pitch_ratio": 0.7236,
+  "id": "jon-tmb-25",
+  "text": "Let your boat of life be light, packed with only what you need.",
+  "carrier": "bulka",
+  "file": "tmb3_03.mp3",
+  "span": [
+   619.47,
+   623.39
+  ],
+  "f0_median_hz": 120.7,
+  "pitch_pass": true,
+  "pass": false
+ },
+ {
+  "output": "jon-tmb-29.opus",
+  "output_sha256": "09cc572e35952cc1b05c4708f1fd384d82427590c83f0e085af304f3e203d9c0",
+  "bytes": 17532,
+  "seconds": 4.209,
+  "weights": {
+   "carrier_A": 0.05,
+   "timbre_B": 0.95
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.98,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "jon-tmb-29-shift.wav",
+    "sha256": "736a614fe56d8d79aed5b5038fb0d415cc507ed976401fa5c3530be00cdba4ae",
+    "span": [
+     null,
+     null
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "3f76f7adc713c6c3e5f54779870d9f0a0962e6e3b7db292b979d7f39ae2f870a",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -18.29,
+   "peak_db": -2.16,
+   "mel_cosine_to_A": 0.1741,
+   "mel_cosine_to_B": 0.5925,
+   "mel_l2_shift_from_A": 18.5691
+  },
+  "whisper_heard": "That's just going to be more so that you can say you've been, but it's very simple.",
+  "expected_text": "We'll just go in here, so that you can say you've been, but it's very simple.",
+  "false_friend_pass": false,
+  "carrier_f0_hz": 214.4,
+  "pitch_ratio": 0.5596,
+  "id": "jon-tmb-29",
+  "text": "We'll just go in here, so that you can say you've been, but it's very simple.",
+  "carrier": "bulka",
+  "file": "tmb3_06.mp3",
+  "span": [
+   1185.56,
+   1189.4
+  ],
+  "f0_median_hz": 119.3,
+  "pitch_pass": true,
+  "pass": false
+ },
+ {
+  "output": "jon-tmb-30.opus",
+  "output_sha256": "da45cf1ceb89c71a1c1600f42d7fa285c5f9fef5c9fb0c85c18d094e130021b6",
+  "bytes": 14933,
+  "seconds": 3.623,
+  "weights": {
+   "carrier_A": 0.05,
+   "timbre_B": 0.95
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.98,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "jon-tmb-30-shift.wav",
+    "sha256": "0a9016722790f5f86ee32c9313a3673162bbf4bcdeeb7ca35f37d024c65336f9",
+    "span": [
+     null,
+     null
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "3f76f7adc713c6c3e5f54779870d9f0a0962e6e3b7db292b979d7f39ae2f870a",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -18.42,
+   "peak_db": -1.55,
+   "mel_cosine_to_A": 0.1611,
+   "mel_cosine_to_B": 0.6749,
+   "mel_l2_shift_from_A": 18.5779
+  },
+  "whisper_heard": "They said it was really kind of him and it fell behind and followed.",
+  "expected_text": "They said it was very kind of him and fell behind and followed.",
+  "false_friend_pass": false,
+  "carrier_f0_hz": 180.8,
+  "pitch_ratio": 0.6636,
+  "id": "jon-tmb-30",
+  "text": "They said it was very kind of him and fell behind and followed.",
+  "carrier": "bulka",
+  "file": "tmb3_06.mp3",
+  "span": [
+   1213.36,
+   1216.62
+  ],
+  "f0_median_hz": 123.5,
+  "pitch_pass": true,
+  "pass": false
+ }
+]

@@ -1,0 +1,56 @@
+[
+ {
+  "carrier": "fogarty",
+  "file": "fogarty_03-04.mp3",
+  "a": 91,
+  "b": 93,
+  "id": "pres-seeks-battle-after"
+ },
+ {
+  "carrier": "fogarty",
+  "file": "fogarty_03-04.mp3",
+  "a": 31,
+  "b": 32,
+  "id": "pres-bulwark-of-state"
+ },
+ {
+  "carrier": "fogarty",
+  "file": "fogarty_03-04.mp3",
+  "id": "pres-security-against-defeat",
+  "find": "Security against defeat implies defensive tactics. Ability to defeat the enemy means taking the offensive.",
+  "lead": 0.22
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_06.mp3",
+  "id": "counsel-best-way",
+  "find": "If there is anything to do, there is certainly a best way to do it, and the best way is both the most economical and the most graceful."
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_07.mp3",
+  "id": "counsel-equivocation",
+  "find": "Lying or equivocation were deemed equally cowardly.",
+  "lead": 0.22
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_07.mp3",
+  "id": "counsel-calmly-study",
+  "find": "let us calmly study it, and we shall be rewarded with consolation for the future."
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_04.mp3",
+  "id": "counsel-ever-serene",
+  "find": "A truly brave man is ever serene. He is never taken by surprise. Nothing ruffles the equanimity of his spirit.",
+  "lead": 0.22
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_11.mp3",
+  "id": "counsel-counterfeit",
+  "find": "Be a virtue never so noble, it has its counterpart and counterfeit.",
+  "lead": 0.22
+ }
+]

@@ -1,0 +1,13 @@
+{
+  "lane": "claude-v115",
+  "owner": "claude",
+  "pid": null,
+  "writes": [
+    "swarm/staging3-claude-v115",
+    "swarm/reports/v115-ethereal-qa-claude.md"
+  ],
+  "task": "v1.15: ethereal Claudia backdrop QA; Jonathan voice parity (pitch defect fix + Sun Tzu replacement + new long lines)",
+  "claimedAt": 1796851792817,
+  "heartbeat": 1796851792817,
+  "status": "working"
+}

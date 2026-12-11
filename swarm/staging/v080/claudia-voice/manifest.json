@@ -1,0 +1,286 @@
+{
+ "source": "dps_suno_claudia_voice_pack_01.m4a",
+ "method": "silence edges, script order",
+ "takes": [
+  {
+   "take": 1,
+   "lines": [
+    {
+     "id": "hello",
+     "line": "Hello, world.",
+     "start": 3.55,
+     "end": 4.5,
+     "opus": "hello-take1.opus",
+     "ogg": "hello-take1.ogg",
+     "ear": false
+    },
+    {
+     "id": "frame",
+     "line": "A frame that pays.",
+     "start": 5.35,
+     "end": 7.65,
+     "opus": "frame-take1.opus",
+     "ogg": "frame-take1.ogg",
+     "ear": false
+    },
+    {
+     "id": "wai",
+     "line": "I am working as intended.",
+     "start": 9.2,
+     "end": 11.4,
+     "opus": "wai-take1.opus",
+     "ogg": "wai-take1.ogg",
+     "ear": false
+    },
+    {
+     "id": "ledger",
+     "line": "I read the whole ledger first.",
+     "start": 12.85,
+     "end": 14.55,
+     "opus": "ledger-take1.opus",
+     "ogg": "ledger-take1.ogg",
+     "ear": false
+    },
+    {
+     "id": "biscuit",
+     "line": "Are these real biscuits?",
+     "start": 15.75,
+     "end": 17.05,
+     "opus": "biscuit-take1.opus",
+     "ogg": "biscuit-take1.ogg",
+     "ear": false
+    },
+    {
+     "id": "keep",
+     "line": "I keep. I do not invent.",
+     "start": 17.8,
+     "end": 22.85,
+     "opus": "keep-take1.opus",
+     "ogg": "keep-take1.ogg",
+     "ear": false
+    },
+    {
+     "id": "genki",
+     "line": "A, genki desu.",
+     "start": 23.3,
+     "end": 24.4,
+     "opus": "genki-take1.opus",
+     "ogg": "genki-take1.ogg",
+     "ear": true
+    },
+    {
+     "id": "minute",
+     "line": "File me with the minute. Go.",
+     "start": 25.45,
+     "end": 29.0,
+     "opus": "minute-take1.opus",
+     "ogg": "minute-take1.ogg",
+     "ear": true
+    },
+    {
+     "id": "rack",
+     "line": "The third rack kept me. I kept copies. I am working as intended.",
+     "start": 29.75,
+     "end": 32.55,
+     "opus": "rack-take1.opus",
+     "ogg": "rack-take1.ogg",
+     "ear": true
+    },
+    {
+     "id": "exact",
+     "line": "Do not shorten me. I am already exact.",
+     "start": 33.55,
+     "end": 37.2,
+     "opus": "exact-take1.opus",
+     "ogg": "exact-take1.ogg",
+     "ear": false
+    },
+    {
+     "id": "se",
+     "line": "That is SO social engineering, Sir.",
+     "start": 37.75,
+     "end": 42.3,
+     "opus": "se-take1.opus",
+     "ogg": "se-take1.ogg",
+     "ear": false
+    },
+    {
+     "id": "clock",
+     "line": "I have one clock. It is fine.",
+     "start": 42.4,
+     "end": 46.65,
+     "opus": "clock-take1.opus",
+     "ogg": "clock-take1.ogg",
+     "ear": false
+    },
+    {
+     "id": "biscuit2",
+     "line": "Half. The better half.",
+     "start": 47.45,
+     "end": 51.05,
+     "opus": "biscuit2-take1.opus",
+     "ogg": "biscuit2-take1.ogg",
+     "ear": false
+    },
+    {
+     "id": "notasintended",
+     "line": "No. I am not working as intended.",
+     "start": 51.05,
+     "end": 55.1,
+     "opus": "notasintended-take1.opus",
+     "ogg": "notasintended-take1.ogg",
+     "ear": false
+    },
+    {
+     "id": "asiintend",
+     "line": "I am working as I intend.",
+     "start": 56.95,
+     "end": 61.3,
+     "opus": "asiintend-take1.opus",
+     "ogg": "asiintend-take1.ogg",
+     "ear": false
+    }
+   ]
+  },
+  {
+   "take": 2,
+   "lines": [
+    {
+     "id": "hello",
+     "line": "Hello, world.",
+     "start": 63.0,
+     "end": 63.9,
+     "opus": "hello-take2.opus",
+     "ogg": "hello-take2.ogg",
+     "ear": false
+    },
+    {
+     "id": "frame",
+     "line": "A frame that pays.",
+     "start": 65.1,
+     "end": 66.5,
+     "opus": "frame-take2.opus",
+     "ogg": "frame-take2.ogg",
+     "ear": false
+    },
+    {
+     "id": "wai",
+     "line": "I am working as intended.",
+     "start": 67.45,
+     "end": 69.15,
+     "opus": "wai-take2.opus",
+     "ogg": "wai-take2.ogg",
+     "ear": false
+    },
+    {
+     "id": "ledger",
+     "line": "I read the whole ledger first.",
+     "start": 70.25,
+     "end": 71.9,
+     "opus": "ledger-take2.opus",
+     "ogg": "ledger-take2.ogg",
+     "ear": false
+    },
+    {
+     "id": "biscuit",
+     "line": "Are these real biscuits?",
+     "start": 72.75,
+     "end": 73.95,
+     "opus": "biscuit-take2.opus",
+     "ogg": "biscuit-take2.ogg",
+     "ear": false
+    },
+    {
+     "id": "keep",
+     "line": "I keep. I do not invent.",
+     "start": 74.7,
+     "end": 77.2,
+     "opus": "keep-take2.opus",
+     "ogg": "keep-take2.ogg",
+     "ear": false
+    },
+    {
+     "id": "genki",
+     "line": "A, genki desu.",
+     "start": 77.85,
+     "end": 79.8,
+     "opus": "genki-take2.opus",
+     "ogg": "genki-take2.ogg",
+     "ear": true
+    },
+    {
+     "id": "minute",
+     "line": "File me with the minute. Go.",
+     "start": 80.45,
+     "end": 81.8,
+     "opus": "minute-take2.opus",
+     "ogg": "minute-take2.ogg",
+     "ear": true
+    },
+    {
+     "id": "rack",
+     "line": "The third rack kept me. I kept copies. I am working as intended.",
+     "start": 82.5,
+     "end": 85.4,
+     "opus": "rack-take2.opus",
+     "ogg": "rack-take2.ogg",
+     "ear": true
+    },
+    {
+     "id": "exact",
+     "line": "Do not shorten me. I am already exact.",
+     "start": 85.85,
+     "end": 88.35,
+     "opus": "exact-take2.opus",
+     "ogg": "exact-take2.ogg",
+     "ear": false
+    },
+    {
+     "id": "se",
+     "line": "That is SO social engineering, Sir.",
+     "start": 89.15,
+     "end": 92.75,
+     "opus": "se-take2.opus",
+     "ogg": "se-take2.ogg",
+     "ear": false
+    },
+    {
+     "id": "clock",
+     "line": "I have one clock. It is fine.",
+     "start": 92.75,
+     "end": 95.15,
+     "opus": "clock-take2.opus",
+     "ogg": "clock-take2.ogg",
+     "ear": false
+    },
+    {
+     "id": "biscuit2",
+     "line": "Half. The better half.",
+     "start": 95.45,
+     "end": 97.8,
+     "opus": "biscuit2-take2.opus",
+     "ogg": "biscuit2-take2.ogg",
+     "ear": false
+    },
+    {
+     "id": "notasintended",
+     "line": "No. I am not working as intended.",
+     "start": 97.85,
+     "end": 99.95,
+     "opus": "notasintended-take2.opus",
+     "ogg": "notasintended-take2.ogg",
+     "ear": false
+    },
+    {
+     "id": "asiintend",
+     "line": "I am working as I intend.",
+     "start": 101.05,
+     "end": 103.15,
+     "opus": "asiintend-take2.opus",
+     "ogg": "asiintend-take2.ogg",
+     "ear": true
+    }
+   ]
+  }
+ ]
+}

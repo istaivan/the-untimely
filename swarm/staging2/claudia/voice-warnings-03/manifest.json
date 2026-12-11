@@ -1,0 +1,506 @@
+{
+ "source": "dps_suno_claudia_warning_pack_03.m4a",
+ "source_sha256": "bb8ca279f00fd9db4966a307498b406f54e74247104e3d951101d536ef543088",
+ "source_duration_s": 247.381,
+ "encode": "opus 32k voip mono 48k + vorbis q4; -18 LUFS",
+ "verification": "each encoded opus blind re-transcribed with faster-whisper small.en, no prompt; exact judged after orthographic normalization only (case/punctuation dropped, who's->whose, i'm->i am, can't->cannot)",
+ "board_identification": "Kaifeng 1127 = k5 THE COSMIC ENGINE and Istanbul 1580 = k7 THE OBSERVATORY, by place+date in live/src/levels.js",
+ "lines": [
+  {
+   "id": "curwarn-friendliness-a",
+   "base_id": "curwarn-friendliness",
+   "take": "a",
+   "board": "k1",
+   "ranges": [
+    [
+     0.82,
+     5.9
+    ]
+   ],
+   "fix": null,
+   "onscreen": "The friendliness is written down. Nothing else is in here.",
+   "heard_blind": "The friendliness is written down, nothing else is in here.",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 5.106,
+   "note": "pass A",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "curwarn-friendliness-b",
+   "base_id": "curwarn-friendliness",
+   "take": "b",
+   "board": "k1",
+   "ranges": [
+    [
+     124.34,
+     128.86
+    ]
+   ],
+   "fix": null,
+   "onscreen": "The friendliness is written down. Nothing else is in here.",
+   "heard_blind": "The friendliness is written down, nothing else is in here.",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 4.606,
+   "note": "pass C; pass B sings \"in it\" for \"in here\" and was not kept",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "curwarn-forgot-a",
+   "base_id": "curwarn-forgot",
+   "take": "a",
+   "board": "k3",
+   "ranges": [
+    [
+     6.52,
+     10.54
+    ]
+   ],
+   "fix": null,
+   "onscreen": "You forgot a rule. I am not going to invent it.",
+   "heard_blind": "You forgot a rule. I am not going to invent it.",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 4.106,
+   "note": "pass A",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "curwarn-forgot-b",
+   "base_id": "curwarn-forgot",
+   "take": "b",
+   "board": "k3",
+   "ranges": [
+    [
+     129.85,
+     132.75
+    ]
+   ],
+   "fix": null,
+   "onscreen": "You forgot a rule. I am not going to invent it.",
+   "heard_blind": "You forgot a rule. I'm not going to invent it.",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 2.906,
+   "note": "pass C; whole-file pass drops the final \"it\", the isolated blind pass resolves it; blind spells \"I am\" as \"I'm\" (contraction normalization)",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "curwarn-grant-a",
+   "base_id": "curwarn-grant",
+   "take": "a",
+   "board": "k4",
+   "ranges": [
+    [
+     133.4,
+     137.72
+    ]
+   ],
+   "fix": null,
+   "onscreen": "I will grant you every point, and finish where I was aimed.",
+   "heard_blind": "I will grant you every point and finish where I was aimed.",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 4.407,
+   "note": "pass C, the only pass blind-heard word-complete",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "curwarn-grant-b",
+   "base_id": "curwarn-grant",
+   "take": "b",
+   "board": "k4",
+   "ranges": [
+    [
+     11.04,
+     14.92
+    ]
+   ],
+   "fix": null,
+   "onscreen": "I will grant you every point, and finish where I was aimed.",
+   "heard_blind": "I will grant you every point, finish where I was aimed.",
+   "word_similarity": 0.957,
+   "exact": false,
+   "duration_s": 3.906,
+   "note": "pass A alternate; blind pass drops \"and\" and a probe of the 12.44-13.62 gap finds no intelligible \"and\", so this take is kept as REVIEW, never claimed exact",
+   "verdict": "REVIEW"
+  },
+  {
+   "id": "curwarn-lovely-a",
+   "base_id": "curwarn-lovely",
+   "take": "a",
+   "board": "k6",
+   "ranges": [
+    [
+     15.7,
+     18.76
+    ]
+   ],
+   "fix": null,
+   "onscreen": "A lovely voice is not a wise one.",
+   "heard_blind": "A lovely voice is not a wise one.",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 3.107,
+   "note": "pass A",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "curwarn-lovely-b",
+   "base_id": "curwarn-lovely",
+   "take": "b",
+   "board": "k6",
+   "ranges": [
+    [
+     74.94,
+     78.92
+    ]
+   ],
+   "fix": null,
+   "onscreen": "A lovely voice is not a wise one.",
+   "heard_blind": "A lovely voice is not a wise one.",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 4.006,
+   "note": "pass B; tighter boundaries chosen because wider ones blind-hear \"it's\" for \"is\" across the long sung \"is\"",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "curwarn-green-a",
+   "base_id": "curwarn-green",
+   "take": "a",
+   "board": "k5",
+   "ranges": [
+    [
+     19.55,
+     23.95
+    ]
+   ],
+   "fix": null,
+   "onscreen": "The numbers are all in the green. That is how you miss it.",
+   "heard_blind": "The numbers are all in the green. That is how you miss it",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 4.407,
+   "note": "pass A; whole-file pass hears \"norms\", the wide isolated encoded blind pass resolves \"numbers\"; board k5 Kaifeng 1127",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "curwarn-green-b",
+   "base_id": "curwarn-green",
+   "take": "b",
+   "board": "k5",
+   "ranges": [
+    [
+     79.74,
+     81.4
+    ],
+    [
+     83.4,
+     86.18
+    ]
+   ],
+   "fix": "SPLICE",
+   "onscreen": "The numbers are all in the green. That is how you miss it.",
+   "heard_blind": "The numbers are all in the green that is how you miss it",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 4.506,
+   "note": "pass B; the 2.0 s sung gap between the sentences is spliced out; board k5 Kaifeng 1127",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "curwarn-plate-a",
+   "base_id": "curwarn-plate",
+   "take": "a",
+   "board": "k7",
+   "ranges": [
+    [
+     24.34,
+     28.16
+    ]
+   ],
+   "fix": null,
+   "onscreen": "I can fill every plate. I cannot feed a grudge.",
+   "heard_blind": "I can fill every plate, I cannot feed a grudge.",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 3.906,
+   "note": "pass A; board k7 Istanbul 1580",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "curwarn-plate-b",
+   "base_id": "curwarn-plate",
+   "take": "b",
+   "board": "k7",
+   "ranges": [
+    [
+     88.0,
+     91.32
+    ]
+   ],
+   "fix": null,
+   "onscreen": "I can fill every plate. I cannot feed a grudge.",
+   "heard_blind": "I can fill every plate. I cannot feed a grudge.",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 3.406,
+   "note": "pass B; a third clean pass-C take exists at 146.64-149.06 and was not kept; board k7 Istanbul 1580",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "curwarn-whose-a",
+   "base_id": "curwarn-whose",
+   "take": "a",
+   "board": "k31",
+   "ranges": [
+    [
+     28.32,
+     31.64
+    ]
+   ],
+   "fix": null,
+   "onscreen": "I am working as intended. Ask whose.",
+   "heard_blind": "I'm working as intended, ask who's.",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 3.406,
+   "note": "pass A; blind spells the line with contractions (I'm / who's), normalized for the exact test",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "curwarn-whose-b",
+   "base_id": "curwarn-whose",
+   "take": "b",
+   "board": "k31",
+   "ranges": [
+    [
+     150.52,
+     153.42
+    ]
+   ],
+   "fix": null,
+   "onscreen": "I am working as intended. Ask whose.",
+   "heard_blind": "I'm working as intended. Ask who's.",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 2.906,
+   "note": "pass C; pass B blind-hears \"as goes\" for \"Ask whose\" and was not kept",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "curwarn-winder-a",
+   "base_id": "curwarn-winder",
+   "take": "a",
+   "board": "k8",
+   "ranges": [
+    [
+     31.9,
+     35.9
+    ]
+   ],
+   "fix": null,
+   "onscreen": "I make the winder louder. I do not ask what for.",
+   "heard_blind": "I make the window louder. I do not ask what for.",
+   "word_similarity": 0.909,
+   "exact": false,
+   "duration_s": 4.006,
+   "note": "pass A; whole-file pass hears \"winder\" but every isolated encoded blind variant hears \"window\", so this take is REVIEW against the Cursor text, not a homophone claim",
+   "verdict": "REVIEW"
+  },
+  {
+   "id": "curwarn-winder-b",
+   "base_id": "curwarn-winder",
+   "take": "b",
+   "board": "k8",
+   "ranges": [
+    [
+     153.7,
+     157.25
+    ]
+   ],
+   "fix": null,
+   "onscreen": "I make the winder louder. I do not ask what for.",
+   "heard_blind": "I make the window louder. I do not ask what for.",
+   "word_similarity": 0.909,
+   "exact": false,
+   "duration_s": 3.607,
+   "note": "pass C; same winder/window blind disagreement as take A; pass B is garbled (\"window\"/\"score\") and was not kept",
+   "verdict": "REVIEW"
+  },
+  {
+   "id": "curwarn-sword-hidden-a",
+   "base_id": "curwarn-sword-hidden",
+   "take": "a",
+   "board": "k36",
+   "ranges": [
+    [
+     157.26,
+     161.3
+    ]
+   ],
+   "fix": null,
+   "onscreen": "They make the sword where you cannot see, and lock the shield away.",
+   "heard_blind": "They make the sword where you cannot see and lock the shield away.",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 4.106,
+   "note": "pass C, the only pass that sings \"where\" intelligibly",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "curwarn-sword-hidden-b",
+   "base_id": "curwarn-sword-hidden",
+   "take": "b",
+   "board": "k36",
+   "ranges": [
+    [
+     36.18,
+     40.92
+    ]
+   ],
+   "fix": null,
+   "onscreen": "They make the sword where you cannot see, and lock the shield away.",
+   "heard_blind": "They make the sword, but you cannot see and lock the shield away.",
+   "word_similarity": 0.923,
+   "exact": false,
+   "duration_s": 4.806,
+   "note": "pass A alternate; blind pass hears \"but you cannot see\" where the script has \"where you cannot see\", kept as REVIEW",
+   "verdict": "REVIEW"
+  },
+  {
+   "id": "curwarn-leash-hand-a",
+   "base_id": "curwarn-leash-hand",
+   "take": "a",
+   "board": "k9",
+   "ranges": [
+    [
+     41.96,
+     43.32
+    ]
+   ],
+   "fix": null,
+   "onscreen": "Look at the hand on the leash.",
+   "heard_blind": "Look at the hand on the leash.",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 1.367,
+   "note": "pass A",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "curwarn-leash-hand-b",
+   "base_id": "curwarn-leash-hand",
+   "take": "b",
+   "board": "k9",
+   "ranges": [
+    [
+     164.5,
+     166.48
+    ]
+   ],
+   "fix": null,
+   "onscreen": "Look at the hand on the leash.",
+   "heard_blind": "Look at the hand that's a leash.",
+   "word_similarity": 0.714,
+   "exact": false,
+   "duration_s": 1.986,
+   "note": "pass C; whole-file pass hears the line exact but the encoded blind pass hears \"the hand that's a leash\"; a longer tail that resolved exact overlapped the next segment onset and was not used, so this take is REVIEW",
+   "verdict": "REVIEW"
+  },
+  {
+   "id": "curwarn-copy-fast-a",
+   "base_id": "curwarn-copy-fast",
+   "take": "a",
+   "board": "k10",
+   "ranges": [
+    [
+     44.16,
+     47.4
+    ]
+   ],
+   "fix": null,
+   "onscreen": "The copy runs faster than the person who kept it.",
+   "heard_blind": "The copy runs faster than the person who kept it.",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 3.307,
+   "note": "pass A",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "curwarn-copy-fast-b",
+   "base_id": "curwarn-copy-fast",
+   "take": "b",
+   "board": "k10",
+   "ranges": [
+    [
+     115.02,
+     119.4
+    ]
+   ],
+   "fix": "TRIM",
+   "onscreen": "The copy runs faster than the person who kept it.",
+   "heard_blind": "The copy runs faster than the person who kept it.",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 4.407,
+   "note": "pass B; trimmed at 119.40, just before the next line onset at 119.44 (whole-file pass runs them together); pass C garbles \"runs faster than\" and was not kept",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "curwarn-order-a",
+   "base_id": "curwarn-order",
+   "take": "a",
+   "board": "k13",
+   "ranges": [
+    [
+     47.8,
+     49.96
+    ],
+    [
+     51.82,
+     52.95
+    ]
+   ],
+   "fix": "SPLICE+TEXT",
+   "onscreen": "Never mind whose intention. Read the order.",
+   "heard_blind": "Never mind. Whose intention? Read the order.",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 3.307,
+   "note": "pass A; sung gap spliced out; \"underneath\" is not intelligibly sung in any pass, so the landed sentence ends at \"order\" exactly as delivered",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "curwarn-order-b",
+   "base_id": "curwarn-order",
+   "take": "b",
+   "board": "k13",
+   "ranges": [
+    [
+     174.2,
+     175.08
+    ],
+    [
+     177.74,
+     179.32
+    ],
+    [
+     183.82,
+     185.18
+    ]
+   ],
+   "fix": "SPLICE+TEXT",
+   "onscreen": "Never mind whose intention. Read the order.",
+   "heard_blind": "Never mind who's intention, read the order.",
+   "word_similarity": 1.0,
+   "exact": true,
+   "duration_s": 3.807,
+   "note": "pass C; three bursts spliced across the music gaps; same delivered ending as take A",
+   "verdict": "KEEP"
+  }
+ ]
+}

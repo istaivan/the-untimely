@@ -1,0 +1,54 @@
+[
+ {
+  "output": "pres-know-enemy-know-yourself.opus",
+  "output_sha256": "0de2f960752d70afe0be7c24c8bd85e023fc26510ee2d6d5a66248a17041396b",
+  "bytes": 22400,
+  "seconds": 5.267,
+  "weights": {
+   "carrier_A": 0.45,
+   "timbre_B": 0.55
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.03,
+   "tempo_scale": 0.97,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "fogarty_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     247.48999999999998,
+     252.61
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.33,
+   "peak_db": -3.05,
+   "mel_cosine_to_A": 0.4927,
+   "mel_cosine_to_B": 0.7988,
+   "mel_l2_shift_from_A": 5.7925
+  },
+  "whisper_heard": "If you know the enemy and know yourself, you need not fear the result of a hundred battles.",
+  "expected_text": "if you know the enemy and know yourself, you need not fear the result of a hundred battles.",
+  "false_friend_pass": true,
+  "id": "pres-know-enemy-know-yourself",
+  "text": "if you know the enemy and know yourself, you need not fear the result of a hundred battles.",
+  "carrier": "fogarty",
+  "seg": [
+   "fogarty_03-04.mp3",
+   618,
+   635
+  ]
+ }
+]

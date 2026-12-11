@@ -1,0 +1,30 @@
+[
+ {
+  "carrier": "availle",
+  "file": "availle_03.mp3",
+  "id": "counsel-narrow-path",
+  "find": "Righteousness, according to Mencius, is a straight and narrow path, which a man ought to take to regain the lost paradise.",
+  "lead": 0.22
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_04.mp3",
+  "id": "counsel-self-possession",
+  "find": "We admire him as truly great who, in the menacing presence of danger or death, retains his self-possession",
+  "lead": 0.22
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_07.mp3",
+  "id": "counsel-becomes-a-lie",
+  "find": "Propriety carried beyond right bounds, says Masamune, becomes a lie.",
+  "lead": 0.22
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_11.mp3",
+  "id": "counsel-counterpoise",
+  "find": "It is a counter-poise of sorrow or rage.",
+  "lead": 0.22
+ }
+]

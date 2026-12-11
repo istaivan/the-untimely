@@ -1,0 +1,12 @@
+{
+  "lane": "build-claude-v090",
+  "owner": "claude",
+  "pid": null,
+  "writes": [
+    "swarm/staging3-claude-v090"
+  ],
+  "task": "Muse 10:19Z reseat: M1 verdicts (via review-openai-tiles lane), M2 cast-map, M3 candidate atlas, M4 era plates; plus Douglas order: hudCards/keeper-token photo patch + Claudia #58 replacement (staged; Muse lands)",
+  "claimedAt": 1796811805630,
+  "heartbeat": 1796811805630,
+  "status": "working"
+}

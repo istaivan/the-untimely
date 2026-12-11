@@ -1,0 +1,57 @@
+[
+ {
+  "carrier": "fogarty",
+  "file": "fogarty_03-04.mp3",
+  "a": 15,
+  "b": 16,
+  "id": "pres-irritation-swarming-ants"
+ },
+ {
+  "carrier": "fogarty",
+  "file": "fogarty_03-04.mp3",
+  "a": 83,
+  "b": 84,
+  "id": "pres-neither-reputation"
+ },
+ {
+  "carrier": "fogarty",
+  "file": "fogarty_03-04.mp3",
+  "a": 74,
+  "b": 75,
+  "id": "pres-ken-of-common-herd"
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_06.mp3",
+  "id": "counsel-power-repose",
+  "find": "Fine manners, therefore, mean power and repose.",
+  "lead": 0.22
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_07.mp3",
+  "id": "counsel-own-reward",
+  "find": "Is not this virtue, then, its own reward?"
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_04.mp3",
+  "id": "counsel-courage-right",
+  "find": "Courage is doing what is right.",
+  "lead": 0.22
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_04.mp3",
+  "id": "counsel-laughs-at-storms",
+  "find": "Earthquakes do not shake him. He laughs at storms.",
+  "lead": 0.22
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_11.mp3",
+  "id": "counsel-too-far",
+  "find": "Discipline and self-control can easily go too far.",
+  "lead": 0.22
+ }
+]

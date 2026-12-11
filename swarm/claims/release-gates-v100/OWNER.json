@@ -1,0 +1,13 @@
+{
+  "lane": "release-gates-v100",
+  "owner": "freebuff",
+  "pid": null,
+  "writes": [
+    "swarm/staging4-freebuff-v100",
+    "swarm/reports/freebuff-v100"
+  ],
+  "task": "v1.00 read-only release gate probe (Jonathan tile 26, six scene strips, voice refs, zero broken refs) + Belated idiom/canon mining; staging only",
+  "claimedAt": 1796847115898,
+  "heartbeat": 1796847115898,
+  "status": "working"
+}

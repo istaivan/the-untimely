@@ -1,0 +1,132 @@
+{
+ "scenes": [
+  {
+   "name": "rimRescue: pinned",
+   "old": "    [\"JONATHAN\", \"If he is in superior strength, evade him.\", \"jon-sun-18\"],",
+   "new": "    [\"JONATHAN\", \"I sat for a while, frozen with horror.\", \"jon-tmb-18\"],"
+  },
+  {
+   "name": "rimRescue: after the rescue",
+   "old": "    [\"JONATHAN\", \"Appear where you are not expected.\", \"jon-sun-23\"],",
+   "new": "    [\"JONATHAN\", \"I followed the directions with the happy result, speaking for myself, that my life was preserved and is still going on.\", \"jon-tmb-23+jon-tmb-22\"],"
+  },
+  {
+   "name": "anointing: Sun Tzu x3 out",
+   "old": "    [\"JONATHAN\", \"Which of the two sovereigns is imbued with the Moral Law?\", \"jon-sun-11\"],\n    [\"JONATHAN\", \"Which of the two generals has most ability?\", \"jon-sun-12\"],\n    [\"JONATHAN\", \"Let such a one be retained in command.\", \"jon-sun-15\"],",
+   "new": "    [\"JONATHAN\", \"I like work. It fascinates me. I can sit and look at it for hours. I love to keep it by me. The idea of getting rid of it nearly breaks my heart.\", \"jon-tmb-34+jon-tmb-35\"],\n    [\"JONATHAN\", \"It seems to suit everybody, however, which is greatly to its credit.\", \"jon-tmb-17\"],"
+  },
+  {
+   "name": "hqVisit: Sun Tzu x2 out",
+   "old": "    [\"JONATHAN\", \"All warfare is based on deception.\", \"jon-sun-16\"],\n    [\"JONATHAN\", \"Pretend to be weak, that he may grow arrogant.\", \"jon-sun-19\"],",
+   "new": "    [\"JONATHAN\", \"This is all very well for an hour or two, but you can't balance yourself for a week.\", \"jon-tmb-16\"],"
+  },
+  {
+   "name": "bazaarMilk: woman-pitched pair out",
+   "old": "    [\"JONATHAN\", \"I felt rather hurt about this at first.\", \"jon-twa-34\"],\n    [\"JONATHAN\", \"It seemed somehow to be a sort of slight.\", \"jon-twa-35\"],",
+   "new": "    [\"JONATHAN\", \"What I suffer in that way no tongue can tell.\", \"jon-tmb-02\"],"
+  },
+  {
+   "name": "bazaarMilk: Sun Tzu out",
+   "old": "    [\"JONATHAN\", \"Attack him where he is unprepared.\", \"jon-sun-22\"],\n",
+   "new": ""
+  },
+  {
+   "name": "belatedHandoff: Sun Tzu out",
+   "old": "    [\"JONATHAN\", \"He who knows them will be victorious.\", \"jon-sun-09\"],",
+   "new": "    [\"JONATHAN\", \"Let your boat of life be light, packed with only what you need.\", \"jon-tmb-25\"],"
+  }
+ ],
+ "rows": [
+  {
+   "sid": "s62",
+   "old_id": "jon-twa-25",
+   "id": "jon-tmb-30",
+   "text": "They said it was very kind of him and fell behind and followed."
+  },
+  {
+   "sid": "s64",
+   "old_id": "jon-epi-07",
+   "id": "jon-tmb-08",
+   "text": "And don't stuff up your head with things you don't understand."
+  },
+  {
+   "sid": "s66",
+   "old_id": "jon-twa-36",
+   "id": "jon-tmb-32",
+   "text": "Considered as a work of art, I may say it irritates me."
+  },
+  {
+   "sid": "s68",
+   "old_id": "jon-twa-34",
+   "id": "jon-tmb-03",
+   "text": "From my earliest infancy I have been a martyr to it."
+  },
+  {
+   "sid": "s79",
+   "old_id": "jon-twa-33",
+   "id": "jon-tmb-11+jon-tmb-12",
+   "text": "For the next four days he lived a simple and blameless life on thin captain's biscuits. I mean that the biscuits were thin, not the captain."
+  },
+  {
+   "sid": "s80",
+   "old_id": "jon-epi-01",
+   "id": "jon-tmb-10",
+   "text": "What it was that was actually the matter with us we none of us could be sure of, but the unanimous opinion was that it, whatever it was, had been brought on by overwork."
+  },
+  {
+   "sid": "s81",
+   "old_id": "jon-epi-02",
+   "id": "jon-tmb-20",
+   "text": "Everything else, however, I have got."
+  },
+  {
+   "sid": "s102",
+   "old_id": "jon-twa-25",
+   "id": "jon-tmb-31",
+   "text": "But the crowd looked dangerous and he decided to treat it as an accident."
+  },
+  {
+   "sid": "s106",
+   "old_id": "jon-twa-36",
+   "id": "jon-tmb-01",
+   "text": "The chief among them being a general disinclination to work of any kind."
+  },
+  {
+   "sid": "s121",
+   "old_id": "jon-epi-07",
+   "id": "jon-tmb-27",
+   "text": "So on the following evening we again assembled to discuss and arrange our plans."
+  }
+ ],
+ "wins": [
+  {
+   "sid": "s62",
+   "id": "jon-tmb-13",
+   "text": "There she goes, with two pounds worth of food on board that belongs to me and that I haven't had."
+  },
+  {
+   "sid": "s64",
+   "id": "jon-tmb-21",
+   "text": "Those simple old-fashioned remedies are sometimes more efficacious than all the dispensary stuff."
+  },
+  {
+   "sid": "s80",
+   "id": "jon-tmb-26",
+   "text": "It is ever so much simpler and more comfortable."
+  },
+  {
+   "sid": "s103",
+   "id": "jon-tmb-05+jon-tmb-06",
+   "text": "I said, I will not take up your time, dear boy, with telling you what is the matter with me. Life is brief, and you might pass away before I had finished."
+  },
+  {
+   "sid": "s106",
+   "id": "jon-tmb-33",
+   "text": "I was thinking of other things and forgot, as anyone might easily understand, that I was steering, and the consequence was that we had got mixed up a good deal with the tow-path."
+  }
+ ],
+ "stemma": {
+  "old": "variant: 'v1.00: 43 new PolyAsset two-voice blended clips (46 total) using Douglas P. Stoothoff’s Jonathan Suno master as timbre donor and three CC0 LibriVox male human speech carriers (Epictetus read by D.E. Wittkower, The Art of War read by Paul Sze, and Jerome K. Jerome’s Three Men in a Boat); law alpha 0.88, clamp ±1.4 neper; 100% offline Whisper-verified word-for-word against on-screen text; manifest in swarm/staging2/v100/jonathan-voice/' }",
+  "new": "variant: 'v1.00: 43 PolyAsset two-voice blended clips (46 total) from Douglas P. Stoothoff’s Jonathan Suno master and three CC0 LibriVox carriers (Epictetus read by D.E. Wittkower; The Art of War read by Paul Sze; Jerome K. Jerome’s Three Men in a Boat, chapter 1 of the first LibriVox version, read by a woman); law alpha 0.88, clamp ±1.4 neper. v1.15 (Claude Opus 5.5): a pyin pitch audit found the 19 Three Men clips at a woman’s register (median 210 Hz against Jonathan’s own 112 Hz; a spectral-envelope blend moves timbre, never pitch) and the Sun Tzu clips at 0.09-0.18 toward Jonathan; the game now plays 14 same-id rebuilds and 28 new long lines carried by Nick Bulka’s solo male reading of Three Men in a Boat (LibriVox version 3, CC0, F0 ~119 Hz), law alpha 0.95, clamp ±2.5 neper, rubberband pitch-lowering on emphatic spans, each clip Whisper-verified word-for-word and gated to 95-150 Hz; Sun Tzu retired from his mouth (it is Sara’s doctrine and Claudia’s presidential register); manifests in swarm/staging3-claude-v115/voice/' }"
+ }
+}

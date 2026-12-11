@@ -1,0 +1,7 @@
+investiture exit=0
+assault exit=0
+heads exit=0
+counsel exit=0
+parley exit=0
+sarafile exit=0
+signed exit=0

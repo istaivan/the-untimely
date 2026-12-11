@@ -1,0 +1,12 @@
+{
+  "lane": "plan-v0_85",
+  "owner": "muse",
+  "pid": null,
+  "writes": [
+    "swarm/reports/v085-sara-brief.md"
+  ],
+  "task": "Sara villainess canon brief: hidden external antagonist beyond the Oort; slice staging guardrails",
+  "claimedAt": 1796796303412,
+  "heartbeat": 1796796303412,
+  "status": "working"
+}

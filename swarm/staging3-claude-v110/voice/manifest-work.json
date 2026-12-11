@@ -1,0 +1,116 @@
+[
+ {
+  "output": "jon-tmb-34.opus",
+  "output_sha256": "8c80aeeeed48a00f8ea0cdff7f03e68fa3a54cf9954750144f2dff2dcd393d94",
+  "bytes": 18966,
+  "seconds": 4.702,
+  "weights": {
+   "carrier_A": 0.05,
+   "timbre_B": 0.95
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.98,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "jon-tmb-34-shift.wav",
+    "sha256": "9eae13e3e8e29df7c0de39c05e612e6cf5df39bd7d7135cd67484fd6f0ea9c28",
+    "span": [
+     null,
+     null
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "3f76f7adc713c6c3e5f54779870d9f0a0962e6e3b7db292b979d7f39ae2f870a",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -16.51,
+   "peak_db": -0.2,
+   "mel_cosine_to_A": 0.0083,
+   "mel_cosine_to_B": 0.5705,
+   "mel_l2_shift_from_A": 20.8493
+  },
+  "whisper_heard": "I like work. It fascinates me. I could see them look at it forever.",
+  "expected_text": "I like work. It fascinates me. I can sit and look at it for hours.",
+  "false_friend_pass": false,
+  "carrier_f0_hz": 179.8,
+  "pitch_ratio": 0.6674,
+  "id": "jon-tmb-34",
+  "text": "I like work. It fascinates me. I can sit and look at it for hours.",
+  "carrier": "bulka",
+  "file": "tmb3_15.mp3",
+  "span": [
+   125.78,
+   130.1
+  ],
+  "f0_median_hz": 122.5,
+  "pitch_pass": true,
+  "pass": false
+ },
+ {
+  "output": "jon-tmb-35.opus",
+  "output_sha256": "14f9cbaedfd1b90420c075fc202fc6e041a2e55ad801ce89316b58c9acf08f1a",
+  "bytes": 20910,
+  "seconds": 5.297,
+  "weights": {
+   "carrier_A": 0.05,
+   "timbre_B": 0.95
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.98,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "jon-tmb-35-shift.wav",
+    "sha256": "eaa96c88090535ce89eaffc448447d5c8fd9aae404416693cb84fe4049b19132",
+    "span": [
+     null,
+     null
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "3f76f7adc713c6c3e5f54779870d9f0a0962e6e3b7db292b979d7f39ae2f870a",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -17.26,
+   "peak_db": -1.05,
+   "mel_cosine_to_A": 0.2762,
+   "mel_cosine_to_B": 0.6721,
+   "mel_l2_shift_from_A": 17.9841
+  },
+  "whisper_heard": "I love to keep it by me. The idea of getting rid of it nearly breaks my heart.",
+  "expected_text": "I love to keep it by me. The idea of getting rid of it nearly breaks my heart.",
+  "false_friend_pass": true,
+  "carrier_f0_hz": 178.8,
+  "pitch_ratio": 0.6712,
+  "id": "jon-tmb-35",
+  "text": "I love to keep it by me. The idea of getting rid of it nearly breaks my heart.",
+  "carrier": "bulka",
+  "file": "tmb3_15.mp3",
+  "span": [
+   130.92,
+   135.82
+  ],
+  "f0_median_hz": 99.2,
+  "pitch_pass": true,
+  "pass": true
+ }
+]

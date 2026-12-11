@@ -1,0 +1,173 @@
+[
+ {
+  "output": "jon-tmb-23.opus",
+  "output_sha256": "13c6ffea3e58b2b56421a682bed1df9d748138e8c7ce2858cd0ef5919da998b2",
+  "bytes": 22077,
+  "seconds": 5.575,
+  "weights": {
+   "carrier_A": 0.05,
+   "timbre_B": 0.95
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.98,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "jon-tmb-23-shift.wav",
+    "sha256": "7251cc18327b038a273962ef2792541b6e619d1f6b699098ba92e5330fe24767",
+    "span": [
+     null,
+     null
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "3f76f7adc713c6c3e5f54779870d9f0a0962e6e3b7db292b979d7f39ae2f870a",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -18.03,
+   "peak_db": -1.33,
+   "mel_cosine_to_A": 0.3244,
+   "mel_cosine_to_B": 0.7549,
+   "mel_l2_shift_from_A": 16.1521
+  },
+  "whisper_heard": "I followed the directions with the happy result speaking for myself.",
+  "expected_text": "I followed the directions with the happy result speaking for myself.",
+  "false_friend_pass": true,
+  "carrier_f0_hz": 171.7,
+  "pitch_ratio": 0.7572,
+  "id": "jon-tmb-23",
+  "text": "I followed the directions with the happy result speaking for myself.",
+  "carrier": "bulka",
+  "file": "tmb3_01.mp3",
+  "span": [
+   547.54,
+   552.72
+  ],
+  "f0_median_hz": 134.7,
+  "pitch_pass": true,
+  "pass": true
+ },
+ {
+  "output": "jon-tmb-24.opus",
+  "output_sha256": "60ae9ddfb671a9c3e55e2275d5a944fbedeb01334ec5ae7c7e49dd70635fda1f",
+  "bytes": 18058,
+  "seconds": 4.368,
+  "weights": {
+   "carrier_A": 0.05,
+   "timbre_B": 0.95
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.98,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "jon-tmb-24-shift.wav",
+    "sha256": "585c6e0bfb57ff9a375b4a5b53756d82a944a80fdb48b5e13894d180f546e057",
+    "span": [
+     null,
+     null
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "3f76f7adc713c6c3e5f54779870d9f0a0962e6e3b7db292b979d7f39ae2f870a",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -17.19,
+   "peak_db": -1.88,
+   "mel_cosine_to_A": 0.2013,
+   "mel_cosine_to_B": 0.7177,
+   "mel_l2_shift_from_A": 17.0817
+  },
+  "whisper_heard": "It is Lumberman, or Lumber, throw it over boy!",
+  "expected_text": "It is lumber, man, all lumber, throw it overboard.",
+  "false_friend_pass": false,
+  "carrier_f0_hz": 147.7,
+  "pitch_ratio": 0.8123,
+  "id": "jon-tmb-24",
+  "text": "It is lumber, man, all lumber, throw it overboard.",
+  "carrier": "bulka",
+  "file": "tmb3_03.mp3",
+  "span": [
+   570.14,
+   574.19
+  ],
+  "f0_median_hz": 127.1,
+  "pitch_pass": true,
+  "pass": false
+ },
+ {
+  "output": "jon-tmb-29.opus",
+  "output_sha256": "36fbea923d87ae434344691f91eb3c29ac5eb2bdc33100cb1a30ebe80be965a8",
+  "bytes": 17991,
+  "seconds": 4.347,
+  "weights": {
+   "carrier_A": 0.05,
+   "timbre_B": 0.95
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.98,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "jon-tmb-29-shift.wav",
+    "sha256": "c5c410132b54954968647c852cd2436303e7909872c3d17bbae5394d29fd1fb5",
+    "span": [
+     null,
+     null
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "3f76f7adc713c6c3e5f54779870d9f0a0962e6e3b7db292b979d7f39ae2f870a",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -18.41,
+   "peak_db": -1.94,
+   "mel_cosine_to_A": 0.2668,
+   "mel_cosine_to_B": 0.6585,
+   "mel_l2_shift_from_A": 16.1017
+  },
+  "whisper_heard": "We'll just go in here so that you can see you've been, but it's very simple.",
+  "expected_text": "We'll just go in here, so that you can say you've been, but it's very simple.",
+  "false_friend_pass": false,
+  "carrier_f0_hz": 213.8,
+  "pitch_ratio": 0.6782,
+  "id": "jon-tmb-29",
+  "text": "We'll just go in here, so that you can say you've been, but it's very simple.",
+  "carrier": "bulka",
+  "file": "tmb3_06.mp3",
+  "span": [
+   1185.56,
+   1189.4
+  ],
+  "f0_median_hz": 145.2,
+  "pitch_pass": true,
+  "pass": false
+ }
+]

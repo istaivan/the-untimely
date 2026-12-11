@@ -1,0 +1,8 @@
+war:k13-no-victory NOT :: k13 win flow: ENDGAME VICTORY cards=1 credits=true · trace talk>board:k13>result>card>photo>ending>credits>initials>card>timeline (1/7)
+war:reachable ok :: Shift+U -> k40 clickable=true -> board=true · trace talk>board:k40 (2/7)
+war:esc-resume ok :: paused=true after ESC: board (3/7)
+war:winnable-victory ok :: ENDGAME VICTORY cards in the k40 flow=1 · trace board:k40>result>card>ending>credits>initials>card>timeline (4/7)
+war:credits-roll-exit ok :: credits shown=true rolled=true exited=true (5/7)
+war:returns-clean ok :: back on timeline=true trueFinished 0->1 initials=true · last=timeline (6/7)
+war:losable-retry ok :: idle -> result lost=true won=false · TRY AGAIN -> board round 1 (7/7)
+WAR-QA DONE 6 ok / 1 not / 0 skip · page errors 0

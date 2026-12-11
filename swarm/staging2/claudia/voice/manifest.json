@@ -1,0 +1,267 @@
+{
+ "source": "dps_suno_claudia_voice_pack_01.m4a",
+ "takes": "pass 1 = 3-61 s, pass 2 = 62-103 s",
+ "encode": "opus 32k voip mono 48k + vorbis q4; -18 LUFS",
+ "lines": [
+  {
+   "id": "hello",
+   "take": 2,
+   "ranges": [
+    [
+     63.05,
+     63.8
+    ]
+   ],
+   "fix": null,
+   "spoken": "Hello, world.",
+   "onscreen": "Hello, world.",
+   "duration_s": 0.756,
+   "note": "t1 3.60-4.45 also clean",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "frame",
+   "take": 2,
+   "ranges": [
+    [
+     65.15,
+     66.45
+    ]
+   ],
+   "fix": null,
+   "spoken": "A frame that pays.",
+   "onscreen": "A frame that pays.",
+   "duration_s": 1.306,
+   "note": "",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "wai",
+   "take": 1,
+   "ranges": [
+    [
+     9.85,
+     10.97
+    ]
+   ],
+   "fix": "TRIM",
+   "spoken": "I am working as intended.",
+   "onscreen": "I am working as intended.",
+   "duration_s": 1.127,
+   "note": "from take 1, cut before its trailing \"sir\" (10.98); the take-2 trim clipped \"-ded\"",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "wai_sir",
+   "take": 1,
+   "ranges": [
+    [
+     9.85,
+     11.33
+    ]
+   ],
+   "fix": null,
+   "spoken": "I am working as intended, sir.",
+   "onscreen": "Working as intended, sir.",
+   "duration_s": 1.486,
+   "note": "matches the on-screen line muse already wired (\"Working as intended, sir.\"); the voice says \"I am\"",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "ledger",
+   "take": 2,
+   "ranges": [
+    [
+     70.35,
+     71.82
+    ]
+   ],
+   "fix": null,
+   "spoken": "I read the whole ledger first.",
+   "onscreen": "I read the whole ledger first.",
+   "duration_s": 1.476,
+   "note": "",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "biscuit",
+   "take": 2,
+   "ranges": [
+    [
+     72.8,
+     73.88
+    ]
+   ],
+   "fix": null,
+   "spoken": "Are these real biscuits?",
+   "onscreen": "Are these real biscuits?",
+   "duration_s": 1.087,
+   "note": "",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "keep",
+   "take": 2,
+   "ranges": [
+    [
+     74.72,
+     75.86
+    ],
+    [
+     76.3,
+     77.58
+    ]
+   ],
+   "fix": "SPLICE",
+   "spoken": "I keep. I do not invent.",
+   "onscreen": "I keep. I do not invent.",
+   "duration_s": 2.401,
+   "note": "middle \"sirra(h)\" 75.90-76.30 spliced out",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "genki",
+   "take": 2,
+   "ranges": [
+    [
+     77.9,
+     79.72
+    ]
+   ],
+   "fix": null,
+   "spoken": "Ā, genki desu.",
+   "onscreen": "Ā, genki desu.",
+   "duration_s": 1.827,
+   "note": "English model hears \"ah janky desu\": Japanese as scripted",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "minute",
+   "take": 2,
+   "ranges": [
+    [
+     80.62,
+     82.06
+    ]
+   ],
+   "fix": "EAR",
+   "spoken": "File me with the minute. Go.",
+   "onscreen": "File me with the minute. Go.",
+   "duration_s": 1.446,
+   "note": "model hears \"finally with a minute go\"; t1 is tangled with the rack line, so not usable",
+   "verdict": "RECUT-OR-EAR"
+  },
+  {
+   "id": "rack",
+   "take": 2,
+   "ranges": [
+    [
+     82.58,
+     85.3
+    ]
+   ],
+   "fix": null,
+   "spoken": "The third rack kept me. I kept copies. I am working as intended.",
+   "onscreen": "The third rack kept me. I kept copies. I am working as intended.",
+   "duration_s": 2.727,
+   "note": "muse landed k10 text reads \"The third rack kept me. I kept copies. I am working as intended.\" (same)",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "exact",
+   "take": 2,
+   "ranges": [
+    [
+     85.93,
+     88.27
+    ]
+   ],
+   "fix": null,
+   "spoken": "Do not shorten me. I am already exact.",
+   "onscreen": "Do not shorten me. I am already exact.",
+   "duration_s": 2.346,
+   "note": "the cut clip transcribes as \"Do not shorten me\" (the whole-file pass misheard \"short me\")",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "se",
+   "take": 2,
+   "ranges": [
+    [
+     89.22,
+     92.76
+    ]
+   ],
+   "fix": "TEXT",
+   "spoken": "That is SO social engineering... sirrah.",
+   "onscreen": "That is SO social engineering, Sirrah.",
+   "duration_s": 3.607,
+   "note": "Suno said \"sirrah\" after a beat; keep the audio, land \"Sirrah\" (her 1812 English; the Kyoto card says SIRRAH), or recut \"Sir\"",
+   "verdict": "KEEP (text change)"
+  },
+  {
+   "id": "clock",
+   "take": 2,
+   "ranges": [
+    [
+     92.78,
+     95.05
+    ]
+   ],
+   "fix": null,
+   "spoken": "I have one clock. It is fine.",
+   "onscreen": "I have one clock. It is fine.",
+   "duration_s": 2.276,
+   "note": "",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "biscuit2",
+   "take": 2,
+   "ranges": [
+    [
+     95.55,
+     97.7
+    ]
+   ],
+   "fix": null,
+   "spoken": "Half. The better half.",
+   "onscreen": "Half. The better half.",
+   "duration_s": 2.156,
+   "note": "",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "notasintended",
+   "take": 2,
+   "ranges": [
+    [
+     97.74,
+     99.9
+    ]
+   ],
+   "fix": null,
+   "spoken": "No. I am not working as intended.",
+   "onscreen": "No. I am not working as intended.",
+   "duration_s": 2.167,
+   "note": "",
+   "verdict": "KEEP"
+  },
+  {
+   "id": "asiintend",
+   "take": 2,
+   "ranges": [
+    [
+     101.12,
+     103.05
+    ]
+   ],
+   "fix": null,
+   "spoken": "I am working as I intend.",
+   "onscreen": "I am working as I intend.",
+   "duration_s": 1.937,
+   "note": "t1 has a 1.4 s dramatic pause before \"I intend\"",
+   "verdict": "KEEP"
+  }
+ ]
+}

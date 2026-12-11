@@ -1,0 +1,128 @@
+[
+ {
+  "carrier": "availle",
+  "file": "availle_04.mp3",
+  "id": "counsel-lack-of-courage",
+  "find": "Perceiving what is right, he says, and doing it not, argues lack of courage.",
+  "lead": 0.22
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_04.mp3",
+  "id": "counsel-courage-right",
+  "find": "Courage is doing what is right.",
+  "lead": 0.22
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_04.mp3",
+  "id": "counsel-right-to-live",
+  "find": "it is true courage to live when it is right to live, and to die only when it is right to die.",
+  "lead": 0.22
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_04.mp3",
+  "id": "counsel-composure",
+  "find": "The spiritual aspect of valor is evidenced by composure, calm presence of mind.",
+  "lead": 0.22
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_04.mp3",
+  "id": "counsel-tranquility",
+  "find": "Tranquility is courage in repose.",
+  "lead": 0.22
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_04.mp3",
+  "id": "counsel-ever-serene",
+  "find": "A truly brave man is ever serene. He is never taken by surprise. Nothing ruffles the equanimity of his spirit.",
+  "lead": 0.22
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_04.mp3",
+  "id": "counsel-remains-cool",
+  "find": "In the heat of battle he remains cool.",
+  "lead": 0.22
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_04.mp3",
+  "id": "counsel-laughs-at-storms",
+  "find": "Earthquakes do not shake him. He laughs at storms.",
+  "lead": 0.22
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_11.mp3",
+  "id": "counsel-calmness",
+  "find": "Calmness of behaviour, composure of mind, should not be disturbed by passion of any kind.",
+  "lead": 0.22
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_11.mp3",
+  "id": "counsel-seeds-sprout",
+  "find": "It is time for seeds to sprout. Disturb it not with speech, but let it work alone in quietness and secrecy.",
+  "lead": 0.22
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_11.mp3",
+  "id": "counsel-concealing-thought",
+  "find": "Speech is very often with us, as the Frenchman defined it, the art of concealing thought.",
+  "lead": 0.22
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_11.mp3",
+  "id": "counsel-counterfeit",
+  "find": "Be a virtue never so noble, it has its counterpart and counterfeit.",
+  "lead": 0.22
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_11.mp3",
+  "id": "counsel-they-who-meet",
+  "find": "Human life has sorrow. They who meet must part.",
+  "lead": 0.22
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_11.mp3",
+  "id": "counsel-too-far",
+  "find": "Discipline and self-control can easily go too far.",
+  "lead": 0.22
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_06.mp3",
+  "id": "counsel-power-repose",
+  "find": "Fine manners, therefore, mean power and repose.",
+  "lead": 0.22
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_06.mp3",
+  "id": "counsel-tender-feelings",
+  "find": "The cultivation of tender feelings breeds considerate regard for the sufferings of others.",
+  "lead": 0.22
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_07.mp3",
+  "id": "counsel-equivocation",
+  "find": "Lying or equivocation were deemed equally cowardly.",
+  "lead": 0.22
+ },
+ {
+  "carrier": "fogarty",
+  "file": "fogarty_03-04.mp3",
+  "id": "pres-security-against-defeat",
+  "find": "Security against defeat implies defensive tactics. Ability to defeat the enemy means taking the offensive.",
+  "lead": 0.22
+ }
+]

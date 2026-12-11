@@ -1,0 +1,41 @@
+{
+ "rows": [
+  {
+   "name": "war:k13-no-victory",
+   "verdict": "ok",
+   "detail": "k13 win flow: ENDGAME VICTORY cards=0 (want 0) · credits rolled=true (info) · trace talk>board:k13>result>card>photo>card>credits>initials>card>timeline"
+  },
+  {
+   "name": "war:reachable",
+   "verdict": "ok",
+   "detail": "Shift+U -> k40 clickable=true -> board=true · trace talk>board:k40"
+  },
+  {
+   "name": "war:esc-resume",
+   "verdict": "ok",
+   "detail": "paused=true after ESC: board"
+  },
+  {
+   "name": "war:winnable-victory",
+   "verdict": "ok",
+   "detail": "ENDGAME VICTORY cards in the k40 flow=1 · trace board:k40>result>card>ending>credits>initials>card>timeline"
+  },
+  {
+   "name": "war:credits-roll-exit",
+   "verdict": "ok",
+   "detail": "credits shown=true rolled=true exited=true"
+  },
+  {
+   "name": "war:returns-clean",
+   "verdict": "ok",
+   "detail": "back on timeline=true trueFinished 0->1 initials=true · last=timeline"
+  },
+  {
+   "name": "war:losable-retry",
+   "verdict": "ok",
+   "detail": "idle -> result lost=true won=false · TRY AGAIN -> board round 1"
+  }
+ ],
+ "errors": [],
+ "overlay": null
+}

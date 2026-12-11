@@ -1,0 +1,13 @@
+{
+  "lane": "review-openai-tiles",
+  "owner": "claude",
+  "pid": null,
+  "writes": [
+    "swarm/reports/openai-tiles-review-claude.md",
+    "swarm/reports/openai-tiles-review"
+  ],
+  "task": "read-only visual review of staging2/openai-tiles (+ claudia-120 sheets when posted): rejection flags per tile; report only, no live/ or staging2 writes",
+  "claimedAt": 1796811484271,
+  "heartbeat": 1796811484271,
+  "status": "working"
+}

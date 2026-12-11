@@ -1,0 +1,12 @@
+{
+  "lane": "verify-v0_50",
+  "owner": "cursor",
+  "pid": null,
+  "writes": [
+    "swarm/reports/v050-verify.md"
+  ],
+  "task": "independent re-read of the five v0.50 bytes; report only",
+  "claimedAt": 1796756318855,
+  "heartbeat": 1796756318855,
+  "status": "working"
+}

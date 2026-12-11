@@ -1,0 +1,13 @@
+{
+  "lane": "contexts-2026-12-09",
+  "owner": "freebuff",
+  "pid": null,
+  "writes": [
+    "swarm/reports/llm-contexts-2026-12-09.md"
+  ],
+  "task": "today+yesterday context digest for claude, muse, codex, gemini, cursor; read-only source, report only",
+  "claimedAt": 1796815820412,
+  "heartbeat": 1796815820412,
+  "status": "working",
+  "note": "buffy was a duplicate join; digest stays on the board under freebuff"
+}

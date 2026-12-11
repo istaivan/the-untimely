@@ -1,0 +1,55 @@
+[
+ {
+  "carrier": "fogarty",
+  "file": "fogarty_03-04.mp3",
+  "a": 59,
+  "b": 60,
+  "id": "pres-beyond-possibility-defeat"
+ },
+ {
+  "carrier": "fogarty",
+  "file": "fogarty_03-04.mp3",
+  "a": 23,
+  "b": 23,
+  "id": "pres-attacking-by-stratagem"
+ },
+ {
+  "carrier": "fogarty",
+  "file": "fogarty_03-04.mp3",
+  "a": 17,
+  "b": 17,
+  "id": "pres-disastrous-siege"
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_06.mp3",
+  "id": "counsel-politeness-love",
+  "find": "In its highest form, politeness almost approaches love."
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_06.mp3",
+  "id": "counsel-stands-alone",
+  "find": "for what virtue stands alone."
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_07.mp3",
+  "id": "counsel-without-movement",
+  "find": "its power to produce changes without movement and by its mere presence to accomplish its purpose without effort."
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_04.mp3",
+  "id": "counsel-composure",
+  "find": "The spiritual aspect of valor is evidenced by composure, calm presence of mind.",
+  "lead": 0.22
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_11.mp3",
+  "id": "counsel-seeds-sprout",
+  "find": "It is time for seeds to sprout. Disturb it not with speech, but let it work alone in quietness and secrecy.",
+  "lead": 0.22
+ }
+]

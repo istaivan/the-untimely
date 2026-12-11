@@ -1,0 +1,56 @@
+[
+ {
+  "carrier": "fogarty",
+  "file": "fogarty_03-04.mp3",
+  "a": 81,
+  "b": 82,
+  "id": "pres-clever-fighter"
+ },
+ {
+  "carrier": "fogarty",
+  "file": "fogarty_03-04.mp3",
+  "a": 65,
+  "b": 65,
+  "id": "pres-know-how-to-conquer"
+ },
+ {
+  "carrier": "fogarty",
+  "file": "fogarty_03-04.mp3",
+  "a": 70,
+  "b": 71,
+  "id": "pres-secret-recesses"
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_06.mp3",
+  "id": "counsel-quietly-seated",
+  "find": "The end of all etiquette is to so cultivate your mind that even when you are quietly seated, not the roughest ruffian can dare make onset on your person."
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_07.mp3",
+  "id": "counsel-faithful",
+  "find": "To thyself be faithful, if in thy heart thou strayest not from truth, without prayer of thine the gods will keep thee whole."
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_04.mp3",
+  "id": "counsel-lack-of-courage",
+  "find": "Perceiving what is right, he says, and doing it not, argues lack of courage.",
+  "lead": 0.22
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_04.mp3",
+  "id": "counsel-remains-cool",
+  "find": "In the heat of battle he remains cool.",
+  "lead": 0.22
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_11.mp3",
+  "id": "counsel-they-who-meet",
+  "find": "Human life has sorrow. They who meet must part.",
+  "lead": 0.22
+ }
+]

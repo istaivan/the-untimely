@@ -1,0 +1,86 @@
+{
+ "rows": [
+  {
+   "name": "plain:select-1-4",
+   "verdict": "SKIP",
+   "detail": "not selected (--only)"
+  },
+  {
+   "name": "plain:undo-u",
+   "verdict": "SKIP",
+   "detail": "not selected (--only)"
+  },
+  {
+   "name": "plain:autopilot-t",
+   "verdict": "SKIP",
+   "detail": "not selected (--only)"
+  },
+  {
+   "name": "plain:esc-pause",
+   "verdict": "SKIP",
+   "detail": "not selected (--only)"
+  },
+  {
+   "name": "plain:help-esc",
+   "verdict": "SKIP",
+   "detail": "not selected (--only)"
+  },
+  {
+   "name": "plain:music-m",
+   "verdict": "SKIP",
+   "detail": "not selected (--only)"
+  },
+  {
+   "name": "plain:lost-retry-enter-esc",
+   "verdict": "SKIP",
+   "detail": "not selected (--only)"
+  },
+  {
+   "name": "cheat:help-lists-five",
+   "verdict": "SKIP",
+   "detail": "not selected (--only)"
+  },
+  {
+   "name": "cheat:shift-u-unlocks-invents-nothing",
+   "verdict": "SKIP",
+   "detail": "not selected (--only)"
+  },
+  {
+   "name": "cheat:shift-u-on-board-is-not-undo",
+   "verdict": "SKIP",
+   "detail": "not selected (--only)"
+  },
+  {
+   "name": "cheat:shift-k-inert-off-board",
+   "verdict": "SKIP",
+   "detail": "not selected (--only)"
+  },
+  {
+   "name": "cheat:shift-k-wins-active-board",
+   "verdict": "SKIP",
+   "detail": "not selected (--only)"
+  },
+  {
+   "name": "cheat:shift-d-one-line",
+   "verdict": "SKIP",
+   "detail": "not selected (--only)"
+  },
+  {
+   "name": "cheat:shift-g-skips-scenes",
+   "verdict": "NOT",
+   "detail": "talk=true photoScene=true flight=false"
+  },
+  {
+   "name": "cheat:shift-e-next-episode",
+   "verdict": "NOT",
+   "detail": "k1 board=true · Shift+E -> null (want k14) · Shift+E -> null (want k18)"
+  },
+  {
+   "name": "cheat:inert-during-initials",
+   "verdict": "SKIP",
+   "detail": "initials rotary did not open (carve path differs)"
+  }
+ ],
+ "errors": [],
+ "overlay": null
+}

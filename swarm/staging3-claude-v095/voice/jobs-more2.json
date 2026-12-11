@@ -1,0 +1,30 @@
+[
+ {
+  "carrier": "availle",
+  "file": "availle_03.mp3",
+  "id": "counsel-bone",
+  "find": "Rectitude is the bone that gives firmness and stature.",
+  "lead": 0.22
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_03.mp3",
+  "id": "counsel-imperative",
+  "find": "Should not right reason be our categorical imperative?",
+  "lead": 0.22
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_06.mp3",
+  "id": "counsel-to-eat",
+  "find": "Which is more important, to eat, or to observe rules of propriety about eating?",
+  "lead": 0.22
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_11.mp3",
+  "id": "counsel-no-sign",
+  "find": "He shows no sign of joy or anger, was a phrase used in describing a strong character.",
+  "lead": 0.22
+ }
+]

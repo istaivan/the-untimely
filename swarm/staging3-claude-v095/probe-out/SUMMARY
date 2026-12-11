@@ -1,0 +1,7 @@
+war95:scenes-in-order ok :: EPISODE IX · THE CHAIR AT CORE-SOLTHE PRESIDENT OF THE CORE | EPISODE IX · THE REVEALSARA, AT LAST IN FRAME | EPISODE IX · THE NIGHT BEFORETHE COUNSEL OF THE CHAIR | EPISODE IX · THE WAR, FIRST BATTLESARA ATTACKS THE CORE | EPISODE IX · THE WAR, A PAUSETHE PARLEY AT THE HEM | EPISODE IX · AFTER THE  (1/7)
+war95:four-battles-won ok :: best has k41,k42,k43,k40 · rounds k41:7 k42:7 k43:8 k40:9 (2/7)
+war95:president-on-board ok :: {"k39":[3],"k41":[4],"k42":[4],"k43":[4],"k40":[4]} (3/7)
+war95:sara-on-field ok :: {"k41":1,"k40":1} (4/7)
+war95:voices-load ok :: no voice 404s (5/7)
+war95:victory-credits ok :: victory 1 credits 1 · 135 s (6/7)
+war95:no-page-errors ok :: none (7/7)

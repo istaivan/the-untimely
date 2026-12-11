@@ -1,0 +1,32 @@
+{
+  "margin-copies": {
+    "text": "I keep copies.",
+    "pieces": [[74.72, 75.17], [30.935, 31.41]],
+    "gap": 0.015
+  },
+  "margin-exact": {
+    "text": "No. I'm already exact.",
+    "pieces": [[97.74, 98.41], [87.15, 88.27]],
+    "gap": 0.16
+  },
+  "margin-clock": {
+    "text": "I keep. I have one clock.",
+    "pieces": [[74.72, 75.19], [92.78, 93.76]],
+    "gap": 0.17
+  },
+  "margin-half": {
+    "text": "The better half. I kept copies.",
+    "pieces": [[96.20, 97.52], [30.58, 31.42]],
+    "gap": 0.18
+  },
+  "margin-frame": {
+    "text": "The frame that pays. I kept copies.",
+    "pieces": [[6.12, 7.68], [30.58, 31.42]],
+    "gap": 0.14
+  },
+  "margin-read": {
+    "text": "I read the whole ledger first. I keep.",
+    "pieces": [[70.35, 71.82], [74.72, 75.20]],
+    "gap": 0.18
+  }
+}

@@ -1,0 +1,201 @@
+[
+ {
+  "carrier": "fogarty",
+  "file": "fogarty_03-04.mp3",
+  "a": 7,
+  "b": 7,
+  "id": "pres-supreme-excellence"
+ },
+ {
+  "carrier": "fogarty",
+  "file": "fogarty_03-04.mp3",
+  "a": 8,
+  "b": 8,
+  "id": "pres-balk-plans"
+ },
+ {
+  "carrier": "fogarty",
+  "file": "fogarty_03-04.mp3",
+  "a": 2,
+  "b": 2,
+  "id": "pres-whole-and-intact"
+ },
+ {
+  "carrier": "fogarty",
+  "file": "fogarty_03-04.mp3",
+  "a": 3,
+  "b": 3,
+  "id": "pres-shatter-not-so-good"
+ },
+ {
+  "carrier": "fogarty",
+  "file": "fogarty_03-04.mp3",
+  "id": "pres-know-enemy-know-yourself",
+  "find": "if you know the enemy and know yourself, you need not fear the result of a hundred battles.",
+  "lead": 0.05
+ },
+ {
+  "carrier": "fogarty",
+  "file": "fogarty_03-04.mp3",
+  "a": 57,
+  "b": 57,
+  "id": "pres-know-neither"
+ },
+ {
+  "carrier": "fogarty",
+  "file": "fogarty_03-04.mp3",
+  "a": 59,
+  "b": 60,
+  "id": "pres-beyond-possibility-defeat"
+ },
+ {
+  "carrier": "fogarty",
+  "file": "fogarty_03-04.mp3",
+  "a": 61,
+  "b": 62,
+  "id": "pres-provided-by-enemy"
+ },
+ {
+  "carrier": "fogarty",
+  "file": "fogarty_03-04.mp3",
+  "a": 91,
+  "b": 93,
+  "id": "pres-seeks-battle-after"
+ },
+ {
+  "carrier": "fogarty",
+  "file": "fogarty_03-04.mp3",
+  "a": 81,
+  "b": 82,
+  "id": "pres-clever-fighter"
+ },
+ {
+  "carrier": "fogarty",
+  "file": "fogarty_03-04.mp3",
+  "a": 15,
+  "b": 16,
+  "id": "pres-irritation-swarming-ants"
+ },
+ {
+  "carrier": "fogarty",
+  "file": "fogarty_03-04.mp3",
+  "a": 18,
+  "b": 18,
+  "id": "pres-subdues-without-fighting"
+ },
+ {
+  "carrier": "fogarty",
+  "file": "fogarty_03-04.mp3",
+  "a": 23,
+  "b": 23,
+  "id": "pres-attacking-by-stratagem"
+ },
+ {
+  "carrier": "fogarty",
+  "file": "fogarty_03-04.mp3",
+  "a": 86,
+  "b": 87,
+  "id": "pres-no-mistakes-certainty"
+ },
+ {
+  "carrier": "fogarty",
+  "file": "fogarty_03-04.mp3",
+  "a": 31,
+  "b": 32,
+  "id": "pres-bulwark-of-state"
+ },
+ {
+  "carrier": "fogarty",
+  "file": "fogarty_03-04.mp3",
+  "a": 65,
+  "b": 65,
+  "id": "pres-know-how-to-conquer"
+ },
+ {
+  "carrier": "fogarty",
+  "file": "fogarty_03-04.mp3",
+  "a": 83,
+  "b": 84,
+  "id": "pres-neither-reputation"
+ },
+ {
+  "carrier": "fogarty",
+  "file": "fogarty_03-04.mp3",
+  "a": 12,
+  "b": 12,
+  "id": "pres-not-besiege"
+ },
+ {
+  "carrier": "fogarty",
+  "file": "fogarty_03-04.mp3",
+  "a": 17,
+  "b": 17,
+  "id": "pres-disastrous-siege"
+ },
+ {
+  "carrier": "fogarty",
+  "file": "fogarty_03-04.mp3",
+  "a": 94,
+  "b": 96,
+  "id": "pres-consummate-leader"
+ },
+ {
+  "carrier": "fogarty",
+  "file": "fogarty_03-04.mp3",
+  "id": "pres-security-against-defeat",
+  "find": "Security against defeat implies defensive tactics. Ability to defeat the enemy means taking the offensive.",
+  "lead": 0.22
+ },
+ {
+  "carrier": "fogarty",
+  "file": "fogarty_03-04.mp3",
+  "a": 70,
+  "b": 71,
+  "id": "pres-secret-recesses"
+ },
+ {
+  "carrier": "fogarty",
+  "file": "fogarty_03-04.mp3",
+  "a": 74,
+  "b": 75,
+  "id": "pres-ken-of-common-herd"
+ },
+ {
+  "carrier": "fogarty",
+  "file": "fogarty_03-04.mp3",
+  "a": 107,
+  "b": 108,
+  "id": "pres-pound-against-grain"
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_06.mp3",
+  "id": "counsel-politeness-love",
+  "find": "In its highest form, politeness almost approaches love."
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_06.mp3",
+  "id": "counsel-poor-virtue",
+  "find": "Politeness is a poor virtue, if it is actuated only by a fear of offending good taste, whereas it should be the outward manifestation of a sympathetic regard for the feelings of others."
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_06.mp3",
+  "id": "counsel-best-way",
+  "find": "If there is anything to do, there is certainly a best way to do it, and the best way is both the most economical and the most graceful."
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_06.mp3",
+  "id": "counsel-quietly-seated",
+  "find": "The end of all etiquette is to so cultivate your mind that even when you are quietly seated, not the roughest ruffian can dare make onset on your person."
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_06.mp3",
+  "id": "counsel-power-repose",
+  "find": "Fine manners, therefore, mean power and repose.",
+  "lead": 0.22
+ }
+]

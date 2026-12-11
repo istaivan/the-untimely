@@ -1,0 +1,123 @@
+{
+ "master": "swarm/staging/v080/jonathan-voice/dps_jonathan_evercookie_suno_pack_01.m4a",
+ "passes": 1,
+ "added_by_douglas": [
+  [
+   5.25,
+   10.32,
+   "zen: given a reason in zen-reason.md"
+  ]
+ ],
+ "encode": "opus 32k voip mono 48k + vorbis q4; -18 LUFS",
+ "lines": [
+  {
+   "id": "alright",
+   "range": [
+    1.28,
+    4.0
+   ],
+   "script": "Claudia! Are you alright?!",
+   "heard_blind": "Claudia, are you all right?",
+   "duration_s": 2.72,
+   "status": "ready-to-wire",
+   "home": "rubble PhotoScene (main.js, after k13): JONATHAN \"Claudia! Are you alright?!\" exists on-screen; add voice id jonathan/alright"
+  },
+  {
+   "id": "zen",
+   "range": [
+    5.25,
+    10.32
+   ],
+   "script": "This is really messing with my Zen. It really tied the sector together.",
+   "heard_blind": "This is really messing with my zen it really tied the sector together",
+   "duration_s": 5.07,
+   "status": "needs-home",
+   "home": "added by Douglas; home proposed in zen-reason.md (k13 Mikka seed + rubble scene after wai_sir)"
+  },
+  {
+   "id": "building",
+   "range": [
+    12.4,
+    13.4
+   ],
+   "script": "You were under a building.",
+   "heard_blind": "under a building.",
+   "duration_s": 1.0,
+   "status": "held: text call",
+   "home": "audio is \"Under a building.\"; on-screen \"You were under a building.\" must change to match, per zen-reason.md"
+  },
+  {
+   "id": "chair",
+   "range": [
+    14.2,
+    20.1
+   ],
+   "script": "Gus, they’ve been travelling for two thousand years. Maybe lead with a chair.",
+   "heard_blind": "Thus, they've been travelling for 2,000 years, maybe lead with a chair.",
+   "duration_s": 5.9,
+   "status": "held: ear",
+   "home": "k11 brief JONATHAN \"Gus, they’ve been travelling…\" exists; confirm \"Gus\" by ear"
+  },
+  {
+   "id": "yellow",
+   "range": [
+    22.45,
+    25.3
+   ],
+   "script": "On the yellow copy. I keep that one.",
+   "heard_blind": "In the yellow copy, I keep that one.",
+   "duration_s": 2.85,
+   "status": "held: ear",
+   "home": "k11 win JONATHAN \"On the yellow copy. I keep that one.\" exists; confirm \"On\" by ear"
+  },
+  {
+   "id": "early",
+   "range": [
+    26.98,
+    29.45
+   ],
+   "script": "I know. That’s why I came early.",
+   "heard_blind": "I know, that's why I came out.",
+   "duration_s": 2.47,
+   "status": "held: ear",
+   "home": "k13 win JONATHAN \"I know. That’s why I came early.\" exists; confirm \"early\" by ear"
+  },
+  {
+   "id": "late",
+   "range": [
+    30.36,
+    32.16
+   ],
+   "script": "Then I’m late. I’ve had practice.",
+   "heard_blind": "And I'm late I've had practice",
+   "duration_s": 1.8,
+   "status": "held: ear",
+   "home": "k13 win JONATHAN \"Then I’m late. I’ve had practice.\" exists; \"Then\" vs \"And\" by ear, or text → \"And I’m late.\""
+  },
+  {
+   "id": "messiah",
+   "range": [
+    33.98,
+    38.26
+   ],
+   "script": "I’m not a messiah. I play one on TV.",
+   "heard_blind": "I'm not Messiah, I play one TV.",
+   "duration_s": 4.28,
+   "status": "held: ear",
+   "home": "k13 win JONATHAN \"I’m not a messiah. I play one on TV.\" exists; \"a\" and \"on\" thin"
+  },
+  {
+   "id": "laugh",
+   "range": [
+    39.05,
+    40.12
+   ],
+   "script": "(a short laugh, optional)",
+   "heard_blind": "Ha ha.",
+   "duration_s": 1.07,
+   "status": "needs-home",
+   "home": "optional: close the rubble scene after CLAUDIA \"Briefly. The copies were already out.\""
+  }
+ ],
+ "status_vocabulary": "wired / ready-to-wire / needs-home / held (ear | text call), per muse standing rule 07:37Z"
+}

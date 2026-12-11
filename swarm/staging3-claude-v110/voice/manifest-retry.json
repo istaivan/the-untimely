@@ -1,0 +1,112 @@
+[
+ {
+  "output": "jon-twa-35.opus",
+  "output_sha256": "2fe97ca8b0154340e3c8925eaf60e5fc78a0bebdc5e24a5f9506893a01b697c2",
+  "bytes": 11831,
+  "seconds": 2.91,
+  "weights": {
+   "carrier_A": 0.05,
+   "timbre_B": 0.95
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.98,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "tmb3_01.mp3",
+    "sha256": "b8aee640747ee84cb3c38e34d87f75b46ea681f3e30c745295c45d3769893dc5",
+    "span": [
+     262.4,
+     265.26
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "3f76f7adc713c6c3e5f54779870d9f0a0962e6e3b7db292b979d7f39ae2f870a",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -17.54,
+   "peak_db": -3.86,
+   "mel_cosine_to_A": 0.4394,
+   "mel_cosine_to_B": 0.6196,
+   "mel_l2_shift_from_A": 13.6357
+  },
+  "whisper_heard": "It seems somewhat to be a sort of slight.",
+  "expected_text": "It seemed somewhat to be a sort of slight.",
+  "false_friend_pass": false,
+  "id": "jon-twa-35",
+  "text": "It seemed somewhat to be a sort of slight.",
+  "carrier": "bulka",
+  "file": "tmb3_01.mp3",
+  "span": [
+   262.44,
+   265.08
+  ],
+  "f0_median_hz": 181.4,
+  "pitch_pass": false,
+  "pass": false
+ },
+ {
+  "output": "jon-twa-42.opus",
+  "output_sha256": "9685b9014d8fa28f8a3d202ea58c1825b6500f4ab0c33296054e33c0921527a9",
+  "bytes": 8845,
+  "seconds": 2.21,
+  "weights": {
+   "carrier_A": 0.05,
+   "timbre_B": 0.95
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.98,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "tmb3_01.mp3",
+    "sha256": "b8aee640747ee84cb3c38e34d87f75b46ea681f3e30c745295c45d3769893dc5",
+    "span": [
+     334.62,
+     336.8
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "3f76f7adc713c6c3e5f54779870d9f0a0962e6e3b7db292b979d7f39ae2f870a",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -18.55,
+   "peak_db": -5.71,
+   "mel_cosine_to_A": 0.5456,
+   "mel_cosine_to_B": 0.6208,
+   "mel_l2_shift_from_A": 12.198
+  },
+  "whisper_heard": "I try to examine myself.",
+  "expected_text": "I tried to examine myself.",
+  "false_friend_pass": false,
+  "id": "jon-twa-42",
+  "text": "I tried to examine myself.",
+  "carrier": "bulka",
+  "file": "tmb3_01.mp3",
+  "span": [
+   334.82,
+   336.62
+  ],
+  "f0_median_hz": 139.4,
+  "pitch_pass": true,
+  "pass": false
+ }
+]

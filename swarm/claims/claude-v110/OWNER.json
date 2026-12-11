@@ -1,0 +1,13 @@
+{
+  "lane": "claude-v110",
+  "owner": "claude",
+  "pid": null,
+  "writes": [
+    "swarm/staging3-claude-v110",
+    "swarm/reports/v110-claudia-qa-claude.md"
+  ],
+  "task": "v1.10 augmentation: Claudia QA + uniform fix, Jonathan voice parity, 81-errand probe, strip prompts+QA",
+  "claimedAt": 1796850826539,
+  "heartbeat": 1796850826539,
+  "status": "working"
+}

@@ -1,0 +1,530 @@
+{
+ "sara-sun-tzu-said-art": {
+  "text": "Sun Tzu said, The art of war is of vital importance to the state.",
+  "heard": "Sun Tzu said, the art of war is of vital importance to the state.",
+  "seconds": 5.506,
+  "match": true
+ },
+ "sara-matter-life-and-death": {
+  "text": "It is a matter of life and death, a road either to safety or to ruin.",
+  "heard": "It is a matter of life and death, a road either to safety or to ruin.",
+  "seconds": 5.598,
+  "match": true
+ },
+ "sara-hence-subject-inquiry-which": {
+  "text": "Hence it is a subject of inquiry which can on no account be neglected.",
+  "heard": "Hence, it is a subject of inquiry, which can on no account be neglected.",
+  "seconds": 5.332,
+  "match": true
+ },
+ "sara-method-and-discipline": {
+  "text": "Method and Discipline",
+  "heard": "The method and discipline.",
+  "seconds": 3.045,
+  "match": false
+ },
+ "sara-heaven-signifies-night-and": {
+  "text": "Heaven signifies night and day, cold and heat, times and seasons.",
+  "heard": "Heaven signifies night and day, cold and heat, times and seasons.",
+  "seconds": 6.441,
+  "match": true
+ },
+ "sara-commander-stands-for-virtues": {
+  "text": "The Commander stands for the virtues of wisdom, sincerity, benevolence, courage, and strictness.",
+  "heard": "The Commander stands for the virtues of wisdom, sincerity, benevolence, courage, and strictness.",
+  "seconds": 7.585,
+  "match": true
+ },
+ "sara-these-five-heads-should": {
+  "text": "These five heads should be familiar to every general.",
+  "heard": "These five heads should be familiar to every general.",
+  "seconds": 3.288,
+  "match": true
+ },
+ "sara-he-who-knows-them": {
+  "text": "He who knows them will be victorious.",
+  "heard": "He who knows them will be victorious.",
+  "seconds": 2.59,
+  "match": true
+ },
+ "sara-which-two-sovereigns-imbued": {
+  "text": "Which of the two sovereigns is imbued with the moral law?",
+  "heard": "Which of the two sovereigns is imbued with the moral law?",
+  "seconds": 3.975,
+  "match": true
+ },
+ "sara-which-two-generals-has": {
+  "text": "which of the two generals has most ability.",
+  "heard": "Which of the two generals has most ability?",
+  "seconds": 2.825,
+  "match": true
+ },
+ "sara-with-whom-lie-advantages": {
+  "text": "With whom lie the advantages derived from heaven and earth.",
+  "heard": "With whom lie the advantages derived from heaven and earth.",
+  "seconds": 3.868,
+  "match": true
+ },
+ "sara-on-which-side-discipline": {
+  "text": "On which side is discipline most rigorously enforced.",
+  "heard": "On which side is discipline most rigorously enforced?",
+  "seconds": 3.522,
+  "match": true
+ },
+ "sara-which-army-stronger": {
+  "text": "Which army is stronger.",
+  "heard": "Which army is stronger?",
+  "seconds": 2.051,
+  "match": true
+ },
+ "sara-on-which-side-are": {
+  "text": "On which side are officers and men more highly trained.",
+  "heard": "On which side are officers and men more highly trained?",
+  "seconds": 3.715,
+  "match": true
+ },
+ "sara-which-army-there-greater": {
+  "text": "In which army is there the greater constancy both in reward and punishment.",
+  "heard": "In which army is there the greater constancy, both in reward and punishment?",
+  "seconds": 5.477,
+  "match": true
+ },
+ "sara-by-means-these-seven": {
+  "text": "By means of these seven considerations I can forecast victory or defeat.",
+  "heard": "By means of these seven considerations, I can forecast victory or defeat.",
+  "seconds": 5.135,
+  "match": true
+ },
+ "sara-general-that-harkens-my": {
+  "text": "The general that harkens to my counsel and acts upon it will conquer.",
+  "heard": "The general that hearkens to my council and acts upon it will conquer.",
+  "seconds": 3.821,
+  "match": true
+ },
+ "sara-let-such-one-be": {
+  "text": "Let such a one be retained in command.",
+  "heard": "Let such a one be retained in command.",
+  "seconds": 2.814,
+  "match": true
+ },
+ "sara-general-that-harkens-not": {
+  "text": "The general that harkens not to my counsel nor acts upon it will suffer defeat.",
+  "heard": "The general that hearkens not to my counsel, nor acts upon it, will suffer defeat.",
+  "seconds": 4.594,
+  "match": true
+ },
+ "sara-hence-when-able-attack": {
+  "text": "Hence, when able to attack, we must seem unable.",
+  "heard": "Hence, when able to attack, we must seem unable.",
+  "seconds": 4.334,
+  "match": true
+ },
+ "sara-when-using-our-forces": {
+  "text": "When using our forces, we must seem inactive.",
+  "heard": "When using our forces, we must seem inactive.",
+  "seconds": 3.482,
+  "match": true
+ },
+ "sara-when-we-are-near": {
+  "text": "When we are near, we must make the enemy believe we are far away.",
+  "heard": "When we are near, we must make the enemy believe we are far away.",
+  "seconds": 3.761,
+  "match": true
+ },
+ "sara-when-far-away-we": {
+  "text": "When far away, we must make him believe we are near.",
+  "heard": "When far away, we must make him believe we are near.",
+  "seconds": 3.648,
+  "match": true
+ },
+ "sara-hold-out-baits-entice": {
+  "text": "Hold out baits to entice the enemy.",
+  "heard": "Hold out baits to entice the enemy.",
+  "seconds": 3.109,
+  "match": true
+ },
+ "sara-feign-disorder-and-crush": {
+  "text": "Feign disorder, and crush him.",
+  "heard": "feign disorder and crush him",
+  "seconds": 2.913,
+  "match": true
+ },
+ "sara-if-he-secure-at": {
+  "text": "If he is secure at all points, be prepared for him.",
+  "heard": "If he is secure at all points, be prepared for him. If he is secure at all points, be prepared for him. If he is secure at all points, be prepared for him.",
+  "seconds": 3.504,
+  "match": false
+ },
+ "sara-if-he-superior-strength": {
+  "text": "If he is in superior strength, evade him.",
+  "heard": "If he is in superior strength, evade him.",
+  "seconds": 3.621,
+  "match": true
+ },
+ "sara-if-your-opponent-choleric": {
+  "text": "If your opponent is of choleric temper, seek to irritate him.",
+  "heard": "If your opponent is of choleric temper, seek to irritate him.",
+  "seconds": 4.261,
+  "match": true
+ },
+ "sara-pretend-be-weak-that": {
+  "text": "Pretend to be weak, that he may grow arrogant.",
+  "heard": "Pretend to be weak, that he may grow arrogant.",
+  "seconds": 3.329,
+  "match": true
+ },
+ "sara-if-he-taking-his": {
+  "text": "If he is taking his ease, give him no rest.",
+  "heard": "If he is taking his ease, give him no rest.",
+  "seconds": 3.389,
+  "match": true
+ },
+ "sara-if-his-forces-are": {
+  "text": "If his forces are united, separate them.",
+  "heard": "If his forces are united, separate them.",
+  "seconds": 3.926,
+  "match": true
+ },
+ "sara-attack-him-where-he": {
+  "text": "Attack him where he is unprepared.",
+  "heard": "Attack him where he is unprepared.",
+  "seconds": 2.871,
+  "match": true
+ },
+ "sara-appear-where-you-are": {
+  "text": "Appear where you are not expected.",
+  "heard": "appear where you are not expected.",
+  "seconds": 3.476,
+  "match": true
+ },
+ "sara-these-military-devices-leading": {
+  "text": "These military devices, leading to victory, must not be divulged beforehand.",
+  "heard": "These military devices, leading to victory, must not be divulged beforehand.",
+  "seconds": 6.497,
+  "match": true
+ },
+ "sara-general-who-loses-battle": {
+  "text": "The general who loses a battle makes but few calculations beforehand.",
+  "heard": "The general who loses a battle makes but few calculations beforehand.",
+  "seconds": 4.517,
+  "match": true
+ },
+ "sara-thus-do-many-calculations": {
+  "text": "Thus do many calculations lead to victory, and few calculations to defeat.",
+  "heard": "Thus, do many calculations lead to victory and few calculations to defeat.",
+  "seconds": 5.322,
+  "match": true
+ },
+ "sara-by-attention-this-point": {
+  "text": "It is by attention to this point that I can foresee who is likely to win or lose.",
+  "heard": "It is by attention to this point that I can foresee who is likely to win or lose.",
+  "seconds": 11.801,
+  "match": true
+ },
+ "sara-such-cost-raising-army": {
+  "text": "Such is the cost of raising an army of a hundred thousand men.",
+  "heard": "Such is the cost of raising an army of 100,000 men.",
+  "seconds": 4.535,
+  "match": true
+ },
+ "sara-if-you-lay-siege": {
+  "text": "If you lay siege to a town, you will exhaust your strength.",
+  "heard": "If you lay siege to a town, you will exhaust your strength.",
+  "seconds": 3.794,
+  "match": true
+ },
+ "sara-then-no-man-however": {
+  "text": "Then no man, however wise, will be able to avert the consequences that must ensue.",
+  "heard": "Then no man, however wise, will be able to avert the consequences that must ensue.",
+  "seconds": 5.443,
+  "match": true
+ },
+ "sara-there-no-instance-country": {
+  "text": "There is no instance of a country having benefited from prolonged warfare.",
+  "heard": "There is no instance of a country having benefited from prolonged warfare.",
+  "seconds": 4.393,
+  "match": true
+ },
+ "sara-skillful-soldier-does-not": {
+  "text": "The skillful soldier does not raise a second levy.",
+  "heard": "The skillful soldier does not raise a second levy.",
+  "seconds": 3.513,
+  "match": true
+ },
+ "sara-neither-are-his-supply": {
+  "text": "Neither are his supply wagons loaded more than twice.",
+  "heard": "Neither are his supply wagons loaded more than twice.",
+  "seconds": 3.855,
+  "match": true
+ },
+ "sara-contributing-maintain-army-at": {
+  "text": "Contributing to maintain an army at a distance causes the people to be impoverished.",
+  "heard": "Contributing to maintain an army at a distance causes the people to be impoverished.",
+  "seconds": 4.534,
+  "match": true
+ },
+ "sara-when-their-substance-drained": {
+  "text": "When their substance is drained away, the peasantry will be afflicted by heavy exactions.",
+  "heard": "When their substance is drained away, the peasantry will be afflicted by heavy exactions.",
+  "seconds": 5.377,
+  "match": true
+ },
+ "sara-hence-wise-general-makes": {
+  "text": "Hence, a wise general makes a point of foraging on the enemy.",
+  "heard": "Hence, a wise general makes a point of foraging on the enemy.",
+  "seconds": 4.681,
+  "match": true
+ },
+ "sara-one-cart-load-enemy": {
+  "text": "One cart-load of the enemy's provisions is equivalent to twenty of one's own.",
+  "heard": "One cartload of the enemy's provisions is equivalent to 20 of one's own.",
+  "seconds": 4.493,
+  "match": true
+ },
+ "sara-captured-soldiers-should-be": {
+  "text": "The captured soldiers should be kindly treated and kept.",
+  "heard": "The captured soldiers should be kindly treated and kept.",
+  "seconds": 3.917,
+  "match": true
+ },
+ "sara-this-called-using-conquered": {
+  "text": "This is called, Using the Conquered Foe to Augment One's Own Strength.",
+  "heard": "This is called using the conquered foe to augment one's own strength.",
+  "seconds": 4.642,
+  "match": true
+ },
+ "sara-war-then-let-your": {
+  "text": "In war, then, let your great object be victory, not lengthy campaigns.",
+  "heard": "In more, then, let your great object be victory, not lengthy campaigns.",
+  "seconds": 5.174,
+  "match": false
+ },
+ "sara-art-war-then-governed": {
+  "text": "The art of war, then, is governed by five constant factors, to be taken into account in one's deliberations, one seeking to determine the conditions obtaining in the field.",
+  "heard": "The art of war, then, is governed by five constant factors, to be taken into account in one's deliberations, one seeking to determine the conditions obtaining in the field. These are the three main factors of the art of war. The art of war, then, is governed by five constant factors, to be taken into account in one's deliberations, one seeking to determine the conditions obtaining in the field. These are the three main factors of the art of war. The art of war, then, is governed by five constant factors, to be taken into account in one's deliberations, one seeking to determine the conditions obtaining in the field. These are the three main factors of the art of war. The art of war, then, is governed by five constant factors, to be taken into account in one's deliberations, one seeking to determine the conditions obtaining in the field.",
+  "seconds": 10.947,
+  "match": false
+ },
+ "sara-moral-law-causes-people": {
+  "text": "The Moral Law causes the people to be in complete accord with their ruler so that they will follow him regardless of their lives, undismayed by any danger.",
+  "heard": "The moral law causes the people to be in complete accord with their ruler, so that they will follow him regardless of their lives, undismayed by any danger.",
+  "seconds": 9.949,
+  "match": true
+ },
+ "sara-earth-comprises-distances-great": {
+  "text": "The Earth comprises distances, great and small, danger and security, open ground and narrow passes, the chances of life and death.",
+  "heard": "The Earth comprises distances, great and small, danger and security, open ground and narrow passes, the chances of life and death.",
+  "seconds": 10.714,
+  "match": true
+ },
+ "sara-by-method-and-discipline": {
+  "text": "By method and discipline are to be understood the marshalling of the Army in its proper subdivisions, the graduations of rank among the officers, the maintenance of roads by which supplies may reach the army, and the control of military expenditure.",
+  "heard": "By method and discipline are to be understood the marshalling of the Army in its proper subdivisions, the graduations of rank among the officers, the maintenance of roads by which supplies may reach the Army, and the control of military expenditure.",
+  "seconds": 15.13,
+  "match": true
+ },
+ "sara-therefore-your-deliberations-when": {
+  "text": "Therefore in your deliberations, when seeking to determine the military conditions, let them be made the basis of a comparison in this wise.",
+  "heard": "Therefore, in your deliberations, when seeking to determine the military conditions, let them be made the basis of a comparison in this wise.",
+  "seconds": 8.692,
+  "match": true
+ },
+ "sara-while-heeding-profit-my": {
+  "text": "While heeding the profit of my counsel, avail yourself also of any helpful circumstances over and beyond the ordinary rules.",
+  "heard": "While heeding the profit of my counsel, avail yourself also of any helpful circumstances over and beyond the ordinary rules.",
+  "seconds": 7.738,
+  "match": true
+ },
+ "sara-now-general-who-wins": {
+  "text": "Now the general who wins a battle makes many calculations in his temple ere the battle is fought.",
+  "heard": "Now the general who wins a battle makes many calculations in his temple ere the battle is fought.",
+  "seconds": 5.729,
+  "match": true
+ },
+ "sara-how-much-more-no": {
+  "text": "How much more? No calculation at all.",
+  "heard": "How much more? No calculation at all.",
+  "seconds": 3.157,
+  "match": true
+ },
+ "sara-sun-tzu-said-operations": {
+  "text": "Sun Tzu said, in the operations of war, where there are in the field a thousand swift chariots, as many heavy chariots, and a hundred thousand mail-clad soldiers, with provisions enough to carry them a thousand li, the expenditure at home and at the front, including entertainment of guests, small items such as glue and paint, and some spent on chariots and armor, will reach the total of a thousand ounces of silver per day.",
+  "heard": "Sun Tzu said, in the operations of war, where there are in the field a thousand swift chariots, as many heavy chariots, and a hundred thousand male-clad soldiers, with provisions enough to carry them a thousand li, the expenditure at home and at the front, including entertainment of guests, small items such as glue and paint, and some spent on chariots and armour, will reach the total of 1,000 ounces of silver per day.",
+  "seconds": 25.106,
+  "match": true
+ },
+ "sara-when-you-engage-actual": {
+  "text": "When you engage in actual fighting, if victory is long in coming, then men's weapons will grow dull and their ardor will be damped.",
+  "heard": "When you engage in actual fighting, if victory is long in coming, then men's weapons will grow dull and their ardor will be damped.",
+  "seconds": 7.158,
+  "match": true
+ },
+ "sara-again-if-campaign-protracted": {
+  "text": "Again, if the campaign is protracted, the resources of the state will not be equal to the strain.",
+  "heard": "Again, if the campaign is protracted, the resources of the state will not be equal to the strain.",
+  "seconds": 6.054,
+  "match": true
+ },
+ "sara-now-when-your-weapons": {
+  "text": "Now, when your weapons are dulled, your ardor damped, your strength exhausted, and your treasure spent, other chieftains will spring up to take advantage of your extremity.",
+  "heard": "Now, when your weapons are dulled, your art are damped, your strength exhausted and your treasure spent, other chieftains will spring up to take advantage of your extremity.",
+  "seconds": 10.068,
+  "match": false
+ },
+ "sara-thus-though-we-have": {
+  "text": "Thus, though we have heard of stupid haste in war, cleverness has never been seen associated with long delays.",
+  "heard": "Thus, though we have heard of stupid haste in war, cleverness has never been seen associated with long delays.",
+  "seconds": 8.475,
+  "match": true
+ },
+ "sara-only-one-who-thoroughly": {
+  "text": "It is only one who is thoroughly acquainted with the evils of war that can thoroughly understand the profitable way of carrying it on.",
+  "heard": "It is only one who is thoroughly acquainted with the evils of war that can thoroughly understand the profitable way of carrying it on.",
+  "seconds": 7.64,
+  "match": true
+ },
+ "sara-bring-war-material-with": {
+  "text": "Bring war material with you from home, but forage on the enemy, thus the army will have food enough for its needs.",
+  "heard": "Bring war material with you from home, but forage on the enemy. Thus the army will have food enough for its needs.",
+  "seconds": 7.219,
+  "match": true
+ },
+ "sara-on-other-hand-proximity": {
+  "text": "On the other hand, the proximity of an army causes prices to go up, and high prices cause the people's substance to be drained away.",
+  "heard": "On the other hand, the proximity of an army causes prices to go up and high prices cause the people's substance to be drained away.",
+  "seconds": 8.474,
+  "match": true
+ },
+ "sara-with-this-loss-substance": {
+  "text": "With this loss of substance and exhaustion of strength, the homes of the people will be stripped bare, and three-tenths of their income will be dissipated.",
+  "heard": "With this loss of substance and exhaustion of strength, the homes of the people will be stripped bare, and three tenths of their income will be dissipated.",
+  "seconds": 8.497,
+  "match": true
+ },
+ "sara-while-government-expenses-for": {
+  "text": "While government expenses for broken chariots, worn-out horses, breast-plates and helmets, bows and arrows, spears and shields, protective mantles, draught dachshund and heavy wagons will amount to four-tenths of its total revenue.",
+  "heard": "While government expenses for broken chariots, worn out horses, breastplates and helmets, bows and arrows, spears and shields, protective mantles, draught dachshund and heavy wagons will amount to four tenths of its total revenue.",
+  "seconds": 13.838,
+  "match": true
+ },
+ "sara-now-order-kill-enemy": {
+  "text": "Now in order to kill the enemy our men must be roused to anger, but there may be advantage from defeating the enemy, they must have their rewards.",
+  "heard": "Now in order to kill the enemy, our men must be roused to anger. But there may be advantage from defeating the enemy. They must have their rewards.",
+  "seconds": 8.195,
+  "match": true
+ },
+ "sara-therefore-chariot-fighting-when": {
+  "text": "Therefore in chariot fighting, when ten or more chariots have been taken, those should be rewarded who took the first.",
+  "heard": "Therefore, in chariot fighting, when ten or more chariots have been taken, those should be rewarded who took the first.",
+  "seconds": 6.452,
+  "match": true
+ },
+ "sara-our-own-flags-should": {
+  "text": "Our own flags should be substituted for those of the enemy, and their chariots mingled and used in conjunction with ours.",
+  "heard": "Our own flags should be substituted for those of the enemy, and their chariots mingled and used in conjunction with ours.",
+  "seconds": 6.983,
+  "match": true
+ },
+ "sara-thus-may-be-known": {
+  "text": "Thus it may be known that the Leader of Armies is the arbiter of the people's fate, the man on whom it depends whether the nation shall be in peace or in peril.",
+  "heard": "Thus it may be known that the leader of armies is the arbiter of the people's fate, the man on whom it depends whether the nation shall be in peace or in peril.",
+  "seconds": 10.061,
+  "match": true
+ },
+ "sara-according-circumstances-are-favourable": {
+  "text": "According as circumstances are favorable, one should modify one's plans.",
+  "heard": "According as circumstances are favorable, one should modify one's plans.",
+  "seconds": 5.035,
+  "match": true
+ },
+ "sara-and-likewise-single-picul": {
+  "text": "And likewise a single picul of his provender is equivalent to twenty from one's own store.",
+  "heard": "And likewise, a single pickle of his Proventer is equivalent to 20 from one's own store.",
+  "seconds": 6.538,
+  "match": false
+ },
+ "sara-thus-highest-form-generalship": {
+  "text": "Thus, the highest form of generalship is to balk the enemy's plans.",
+  "heard": "Thus the highest fan of generalship is to bulk the enemy's plans.",
+  "seconds": 9.922,
+  "match": false
+ },
+ "sara-next-best-prevent-junction": {
+  "text": "The next best is to prevent the junction of the enemy's forces.",
+  "heard": "The next best is to prevent the junction of the enemy's forces.",
+  "seconds": 7.639,
+  "match": true
+ },
+ "sara-and-worst-policy-all": {
+  "text": "And the worst policy of all is to besiege walled cities.",
+  "heard": "And the worst policy of all is to besiege world cities.",
+  "seconds": 8.683,
+  "match": false
+ },
+ "sara-therefore-skillful-leader-subdues": {
+  "text": "Therefore the skillful leader subdues the enemy's troops without any fighting.",
+  "heard": "Therefore, the Skyfall Leader subdues the enemy's troops without any fighting.",
+  "seconds": 8.297,
+  "match": false
+ },
+ "sara-he-captures-their-cities": {
+  "text": "He captures their cities without laying siege to them.",
+  "heard": "He captures their cities without laying siege to them.",
+  "seconds": 6.054,
+  "match": true
+ },
+ "sara-he-overthrows-their-kingdom": {
+  "text": "He overthrows their kingdom without lengthy operations in the field.",
+  "heard": "He overthrows their kingdom without lengthy operations in the field.",
+  "seconds": 9.457,
+  "match": true
+ },
+ "sara-this-method-attacking-by": {
+  "text": "This is the method of attacking by stratagem.",
+  "heard": "This is the method of attacking my stratagem.",
+  "seconds": 7.641,
+  "match": false
+ },
+ "sara-now-general-bulwark-state": {
+  "text": "Now the general is the bulwark of the state.",
+  "heard": "Now the general is the ball yacht of the state.",
+  "seconds": 5.899,
+  "match": false
+ },
+ "sara-if-bulwark-defective-state": {
+  "text": "If the bulwark is defective, the state will be weak.",
+  "heard": "If a bulwark is defective, the state will be weak.",
+  "seconds": 7.174,
+  "match": false
+ },
+ "sara-lift-autumn-hair-no": {
+  "text": "To lift an autumn hair is no sign of great strength.",
+  "heard": "To lift an autumn hair is no sign of great strength.",
+  "seconds": 7.638,
+  "match": true
+ },
+ "sara-he-wins-his-battles": {
+  "text": "He wins his battles by making no mistakes.",
+  "heard": "He wins his battles by making no mistakes.",
+  "seconds": 7.295,
+  "match": true
+ },
+ "sara-consummate-leader-cultivates-moral": {
+  "text": "The consummate leader cultivates the moral law and strictly adheres to method and discipline.",
+  "heard": "The consummate leader cultivates the now I know, and strictly adheres to method and discipline.",
+  "seconds": 11.63,
+  "match": false
+ },
+ "sara-with-his-forces-intact": {
+  "text": "With his forces intact he will dispute the mastery of the Empire, and thus without losing a man his triumph will be complete.",
+  "heard": "With his forces intact, he will dispute the mastery of the Empire, and thus, without losing a man, his triumph will be complete.",
+  "seconds": 15.763,
+  "match": true
+ },
+ "sara-hence-skillful-fighter-puts": {
+  "text": "Hence the skillful fighter puts himself into a position which makes defeat impossible and does not miss the moment for defeating the enemy.",
+  "heard": "Hence the skillful fighter puts himself into a position which makes defeat impossible and does not miss the moment for defeating the enemy.",
+  "seconds": 17.395,
+  "match": true
+ }
+}

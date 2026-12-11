@@ -1,0 +1,156 @@
+{
+  "engine": "polyasset-voiceblend v1 (staged)",
+  "voice_identity": "Our Sara \u2014 original house blended voice (zero Aurorix, zero actor mimicry)",
+  "fixtures": [
+    {
+      "output": "sara-dismissed.opus",
+      "output_sha256": "a0de29cd291ebc07072e764339f7fde734f9899569fa9c5af88be69ebd706264",
+      "bytes": 6766,
+      "seconds": 1.536,
+      "weights": {
+        "carrier_A": 0.62,
+        "timbre_B": 0.38
+      },
+      "normalization": {
+        "f0_semitones": -1.8,
+        "formant_scale": 0.93,
+        "tempo_scale": 0.95,
+        "loudnorm_lufs": -18.0
+      },
+      "sources": {
+        "A": {
+          "file": "suntzu_f.mp3",
+          "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+          "span": [
+            184.64,
+            186.22
+          ]
+        },
+        "B": {
+          "file": "epictetus.mp3",
+          "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+          "span": [
+            84.88,
+            90.24
+          ]
+        }
+      },
+      "metrics": {
+        "rms_db": -21.89,
+        "peak_db": -3.05,
+        "mel_cosine_to_A": 0.6987,
+        "mel_cosine_to_B": 0.923,
+        "mel_l2_shift_from_A": 4.441
+      },
+      "whisper_heard": "Let such a one be dismissed.",
+      "expected_text": "Let such a one be dismissed.",
+      "false_friend_pass": true,
+      "id": "sara-dismissed",
+      "inversion_note": "Dry contemptuous dismissal of a keeper who insists on keeping the long copy.",
+      "licences": {
+        "A": "CC0 1.0 LibriVox \u2014 Moira Fogarty (https://librivox.org/the-art-of-war-by-sun-tzu/)",
+        "B": "CC0 1.0 LibriVox \u2014 D.E. Wittkower (https://librivox.org/the-enchiridion-by-epictetus-tr-elizabeth-carter/)"
+      }
+    },
+    {
+      "output": "sara-deception.opus",
+      "output_sha256": "4b7c904d98508473213baf58672954ee654376a8fab21319b7d5efdafb56f29a",
+      "bytes": 10702,
+      "seconds": 2.458,
+      "weights": {
+        "carrier_A": 0.62,
+        "timbre_B": 0.38
+      },
+      "normalization": {
+        "f0_semitones": -1.8,
+        "formant_scale": 0.93,
+        "tempo_scale": 0.95,
+        "loudnorm_lufs": -18.0
+      },
+      "sources": {
+        "A": {
+          "file": "suntzu_f.mp3",
+          "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+          "span": [
+            199.88,
+            202.42
+          ]
+        },
+        "B": {
+          "file": "epictetus.mp3",
+          "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+          "span": [
+            84.88,
+            90.24
+          ]
+        }
+      },
+      "metrics": {
+        "rms_db": -18.69,
+        "peak_db": -0.86,
+        "mel_cosine_to_A": 0.3527,
+        "mel_cosine_to_B": 0.9059,
+        "mel_l2_shift_from_A": 7.8121
+      },
+      "whisper_heard": "All warfare is based on deception.",
+      "expected_text": "All warfare is based on deception.",
+      "false_friend_pass": true,
+      "id": "sara-deception",
+      "inversion_note": "Imperious certainty explaining why the shortening web subscribes silently.",
+      "licences": {
+        "A": "CC0 1.0 LibriVox \u2014 Moira Fogarty (https://librivox.org/the-art-of-war-by-sun-tzu/)",
+        "B": "CC0 1.0 LibriVox \u2014 D.E. Wittkower (https://librivox.org/the-enchiridion-by-epictetus-tr-elizabeth-carter/)"
+      }
+    },
+    {
+      "output": "sara-fail.opus",
+      "output_sha256": "31d99982ff233ae6aba36d39bdfc54c43a6a7dec74febf3cad546bbd60fcfdd8",
+      "bytes": 8281,
+      "seconds": 1.936,
+      "weights": {
+        "carrier_A": 0.62,
+        "timbre_B": 0.38
+      },
+      "normalization": {
+        "f0_semitones": -1.8,
+        "formant_scale": 0.93,
+        "tempo_scale": 0.95,
+        "loudnorm_lufs": -18.0
+      },
+      "sources": {
+        "A": {
+          "file": "suntzu_f.mp3",
+          "sha256": "6cb289fa9a13cfc94b18e8a89159da687c60db88c2b6377311f9bc5664d5492f",
+          "span": [
+            122.05,
+            124.05
+          ]
+        },
+        "B": {
+          "file": "epictetus.mp3",
+          "sha256": "93ef321f7feda34726664bd89c07b90c4659f4220c3fa1d460b6444c4d33820e",
+          "span": [
+            84.88,
+            90.24
+          ]
+        }
+      },
+      "metrics": {
+        "rms_db": -17.86,
+        "peak_db": -5.02,
+        "mel_cosine_to_A": 0.4732,
+        "mel_cosine_to_B": 0.9067,
+        "mel_l2_shift_from_A": 8.0058
+      },
+      "whisper_heard": "He who knows them not, will fail.",
+      "expected_text": "He who knows them not will fail.",
+      "false_friend_pass": true,
+      "id": "sara-fail",
+      "inversion_note": "Cold warning at the Core-Sol war board before volcanic impatience resets to calm.",
+      "licences": {
+        "A": "CC0 1.0 LibriVox \u2014 Moira Fogarty (https://librivox.org/the-art-of-war-by-sun-tzu/)",
+        "B": "CC0 1.0 LibriVox \u2014 D.E. Wittkower (https://librivox.org/the-enchiridion-by-epictetus-tr-elizabeth-carter/)"
+      }
+    }
+  ]
+}

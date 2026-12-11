@@ -1,0 +1,210 @@
+[
+ {
+  "output": "counsel-bone.opus",
+  "output_sha256": "9e948f42a585ae65834f62638160d7ec73eca2bf63a4504b868dee7938f72f6e",
+  "bytes": 13527,
+  "seconds": 3.17,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_03.mp3",
+    "sha256": "09c077ae1a0a36e0104f8351791e9d0860115d30fc274895237c93dac370c5a8",
+    "span": [
+     66.56,
+     69.55000000000001
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.18,
+   "peak_db": -1.56,
+   "mel_cosine_to_A": 0.7188,
+   "mel_cosine_to_B": 0.9604,
+   "mel_l2_shift_from_A": 4.1098
+  },
+  "whisper_heard": "Rectitude is the bone that gives firmness and stature.",
+  "expected_text": "Rectitude is the bone that gives firmness and stature.",
+  "false_friend_pass": true,
+  "id": "counsel-bone",
+  "text": "Rectitude is the bone that gives firmness and stature.",
+  "carrier": "availle",
+  "seg": [
+   "availle_03.mp3",
+   146,
+   154
+  ]
+ },
+ {
+  "output": "counsel-imperative.opus",
+  "output_sha256": "e8f0e1bdb7874ab7c35536cb9edb52aae3eaa8b820ad14215842a670f3aaee9a",
+  "bytes": 15221,
+  "seconds": 3.557,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_03.mp3",
+    "sha256": "09c077ae1a0a36e0104f8351791e9d0860115d30fc274895237c93dac370c5a8",
+    "span": [
+     232.06,
+     235.41
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.93,
+   "peak_db": -1.25,
+   "mel_cosine_to_A": 0.6279,
+   "mel_cosine_to_B": 0.9389,
+   "mel_l2_shift_from_A": 6.5902
+  },
+  "whisper_heard": "Should not right reason be our categorical imperative?",
+  "expected_text": "Should not right reason be our categorical imperative?",
+  "false_friend_pass": true,
+  "id": "counsel-imperative",
+  "text": "Should not right reason be our categorical imperative?",
+  "carrier": "availle",
+  "seg": [
+   "availle_03.mp3",
+   577,
+   584
+  ]
+ },
+ {
+  "output": "counsel-to-eat.opus",
+  "output_sha256": "0169612aed2d83f30abaf66730aefa78f287c7c0247ebe8f801312be7f796cc1",
+  "bytes": 22523,
+  "seconds": 5.317,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_06.mp3",
+    "sha256": "a6f7a342fe4608a7dee0dc41eefa9e9a0f46ed009ac1292e88c050779b0f472e",
+    "span": [
+     739.0,
+     744.01
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.23,
+   "peak_db": -0.58,
+   "mel_cosine_to_A": 0.7331,
+   "mel_cosine_to_B": 0.919,
+   "mel_l2_shift_from_A": 4.2377
+  },
+  "whisper_heard": "Which is more important, to eat or to observe rules of propriety about eating?",
+  "expected_text": "Which is more important, to eat, or to observe rules of propriety about eating?",
+  "false_friend_pass": true,
+  "id": "counsel-to-eat",
+  "text": "Which is more important, to eat, or to observe rules of propriety about eating?",
+  "carrier": "availle",
+  "seg": [
+   "availle_06.mp3",
+   1877,
+   1890
+  ]
+ },
+ {
+  "output": "counsel-no-sign.opus",
+  "output_sha256": "cbbb468926f6dfa711e6342a20ea73db2007163aff85df19af02e94258b20025",
+  "bytes": 26167,
+  "seconds": 6.229,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_11.mp3",
+    "sha256": "f63f0597542c182f0c92c2941d2dcc5306c243d7215cc573a48fc3fe04da1803",
+    "span": [
+     102.78,
+     108.65
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.46,
+   "peak_db": -1.63,
+   "mel_cosine_to_A": 0.8162,
+   "mel_cosine_to_B": 0.93,
+   "mel_l2_shift_from_A": 3.6235
+  },
+  "whisper_heard": "He shows no sign of joy or anger, was a phrase used in describing a strong character.",
+  "expected_text": "He shows no sign of joy or anger, was a phrase used in describing a strong character.",
+  "false_friend_pass": true,
+  "id": "counsel-no-sign",
+  "text": "He shows no sign of joy or anger, was a phrase used in describing a strong character.",
+  "carrier": "availle",
+  "seg": [
+   "availle_11.mp3",
+   205,
+   221
+  ]
+ }
+]

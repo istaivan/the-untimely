@@ -1,0 +1,512 @@
+[
+ {
+  "id": "jon-tmb-01",
+  "text": "The chief among them being a general disinclination to work of any kind.",
+  "whisper_heard": "The chief among them being a general disinclination to work of any kind.",
+  "seconds": 5.526,
+  "f0_median_hz": 124.6,
+  "carrier_f0_hz": null,
+  "pitch_ratio": 1.0,
+  "toJonathan": 0.5341,
+  "toCarrier": 0.3448,
+  "file": "tmb3_01.mp3",
+  "span": [
+   565.48,
+   570.6
+  ],
+  "sha256": "a95a4bb7ecc060a695004b4ee4971e7bb1ae7cc0a94b7916ec76ef900de9560c"
+ },
+ {
+  "id": "jon-tmb-02",
+  "text": "What I suffer in that way no tongue can tell.",
+  "whisper_heard": "What I suffer in that way, no tongue can tell.",
+  "seconds": 3.887,
+  "f0_median_hz": 141.9,
+  "carrier_f0_hz": 150.8,
+  "pitch_ratio": 0.9286,
+  "toJonathan": 0.6831,
+  "toCarrier": 0.1617,
+  "file": "tmb3_01.mp3",
+  "span": [
+   571.84,
+   575.36
+  ],
+  "sha256": "94a551992e14264bcc51b76dd8aa85f9fcec3c47b8ecfd12a17e208b0e2d8137"
+ },
+ {
+  "id": "jon-tmb-03",
+  "text": "From my earliest infancy I have been a martyr to it.",
+  "whisper_heard": "From my earliest infancy, I have been a martyr to it.",
+  "seconds": 3.597,
+  "f0_median_hz": 119.3,
+  "carrier_f0_hz": 155.6,
+  "pitch_ratio": 0.7711,
+  "toJonathan": 0.6798,
+  "toCarrier": 0.2666,
+  "file": "tmb3_01.mp3",
+  "span": [
+   576.38,
+   579.62
+  ],
+  "sha256": "af4a21a38f91a1ac151af7a9888209f3fb95fc0c7e95164db05eeed790979f76"
+ },
+ {
+  "id": "jon-tmb-04",
+  "text": "I had walked into that reading-room a happy, healthy man.",
+  "whisper_heard": "I had walked into that reading room a happy healthy man.",
+  "seconds": 4.11,
+  "f0_median_hz": 121.4,
+  "carrier_f0_hz": null,
+  "pitch_ratio": 1.0,
+  "toJonathan": 0.5776,
+  "toCarrier": 0.3927,
+  "file": "tmb3_01.mp3",
+  "span": [
+   401.7,
+   405.44
+  ],
+  "sha256": "a98844150b0b22e563159d7ed3f38b9dc7def5f6068f9be6c8003f005b8b6b16"
+ },
+ {
+  "id": "jon-tmb-05",
+  "text": "I said, I will not take up your time, dear boy, with telling you what is the matter with me.",
+  "whisper_heard": "I said, I will not take up your time, dear boy, with telling you what is the matter with me.",
+  "seconds": 6.151,
+  "f0_median_hz": 125.3,
+  "carrier_f0_hz": null,
+  "pitch_ratio": 1.0,
+  "toJonathan": 0.6588,
+  "toCarrier": 0.4654,
+  "file": "tmb3_01.mp3",
+  "span": [
+   445.04,
+   450.78
+  ],
+  "sha256": "4c3d8fd7622700ea0f595294037bb78a30bca669a00b6e68e88d9c43a26176ea"
+ },
+ {
+  "id": "jon-tmb-06",
+  "text": "Life is brief, and you might pass away before I had finished.",
+  "whisper_heard": "Life is brief, and you might pass away before I had finished.",
+  "seconds": 4.316,
+  "f0_median_hz": 127.1,
+  "carrier_f0_hz": null,
+  "pitch_ratio": 1.0,
+  "toJonathan": 0.6407,
+  "toCarrier": 0.524,
+  "file": "tmb3_01.mp3",
+  "span": [
+   451.18,
+   455.12
+  ],
+  "sha256": "29642b98a2c41a6b90d6013b954dceb11ac2c9d275994c6884d2b2004369336e"
+ },
+ {
+  "id": "jon-tmb-07",
+  "text": "But I will tell you what is not the matter with me.",
+  "whisper_heard": "But I will tell you what is not the matter with me.",
+  "seconds": 3.6,
+  "f0_median_hz": 129.4,
+  "carrier_f0_hz": null,
+  "pitch_ratio": 1.0,
+  "toJonathan": 0.6464,
+  "toCarrier": 0.462,
+  "file": "tmb3_01.mp3",
+  "span": [
+   456.22,
+   459.46
+  ],
+  "sha256": "a66522ef0171795f625faaceef6d93333cc5fa978fe6103070a022699641810e"
+ },
+ {
+  "id": "jon-tmb-08",
+  "text": "And don't stuff up your head with things you don't understand.",
+  "whisper_heard": "And don't stuff up your head with things you don't understand.",
+  "seconds": 3.931,
+  "f0_median_hz": 130.1,
+  "carrier_f0_hz": null,
+  "pitch_ratio": 1.0,
+  "toJonathan": 0.5897,
+  "toCarrier": 0.4635,
+  "file": "tmb3_01.mp3",
+  "span": [
+   542.76,
+   546.32
+  ],
+  "sha256": "d263efd24d5f56c5b6b446d3726702dc17966a1081ff5dfc3be0d47e9c929aa5"
+ },
+ {
+  "id": "jon-tmb-10",
+  "text": "What it was that was actually the matter with us we none of us could be sure of, but the unanimous opinion was that it, whatever it was, had been brought on by overwork.",
+  "whisper_heard": "What it was that was actually the matter with us, we none of us could be sure of. But the unanimous opinion was that it, whatever it was, had been brought on by overwork.",
+  "seconds": 12.44,
+  "f0_median_hz": 145.2,
+  "carrier_f0_hz": null,
+  "pitch_ratio": 1.0,
+  "toJonathan": 0.6584,
+  "toCarrier": 0.5358,
+  "file": "tmb3_01.mp3",
+  "span": [
+   726.38,
+   738.28
+  ],
+  "sha256": "672399c161b1d6c69ef7e9d819388df95a3a06f19724928f7936944fbbbebfe6"
+ },
+ {
+  "id": "jon-tmb-11",
+  "text": "For the next four days he lived a simple and blameless life on thin captain's biscuits.",
+  "whisper_heard": "For the next four days, he lived a simple and blameless life on thin captain's biscuits.",
+  "seconds": 6.597,
+  "f0_median_hz": 134.7,
+  "carrier_f0_hz": null,
+  "pitch_ratio": 1.0,
+  "toJonathan": 0.642,
+  "toCarrier": 0.532,
+  "file": "tmb3_01.mp3",
+  "span": [
+   1095.3,
+   1101.48
+  ],
+  "sha256": "6e45c8790ebff6bd193b46d6bef4d6556363e9ec8fd28b6899b712e71e41c330"
+ },
+ {
+  "id": "jon-tmb-12",
+  "text": "I mean that the biscuits were thin, not the captain.",
+  "whisper_heard": "I mean that the biscuits were thin, not the captain.",
+  "seconds": 3.075,
+  "f0_median_hz": 113.9,
+  "carrier_f0_hz": null,
+  "pitch_ratio": 1.0,
+  "toJonathan": 0.5809,
+  "toCarrier": 0.4363,
+  "file": "tmb3_01.mp3",
+  "span": [
+   1102.14,
+   1104.86
+  ],
+  "sha256": "b8c4f4bd7b10c240e491e8e48e3090a0cc4dffe91c651b7da5364c13af5be4e7"
+ },
+ {
+  "id": "jon-tmb-13",
+  "text": "There she goes, with two pounds worth of food on board that belongs to me and that I haven't had.",
+  "whisper_heard": "There she goes, with two pounds worth of food on board that belongs to me and that I haven't had.",
+  "seconds": 6.724,
+  "f0_median_hz": 122.8,
+  "carrier_f0_hz": null,
+  "pitch_ratio": 1.0,
+  "toJonathan": 0.6114,
+  "toCarrier": 0.5399,
+  "file": "tmb3_01.mp3",
+  "span": [
+   1128.58,
+   1134.88
+  ],
+  "sha256": "76fc5db0cf35afba7a6392f499ec18e210fcdda06a5efdaaf15ac83288fd3084"
+ },
+ {
+  "id": "jon-tmb-14",
+  "text": "It is a curious fact, but nobody ever is seasick on land.",
+  "whisper_heard": "It is a curious fact, but nobody ever is seasick on land.",
+  "seconds": 6.112,
+  "f0_median_hz": 146.0,
+  "carrier_f0_hz": 151.2,
+  "pitch_ratio": 0.7937,
+  "toJonathan": 0.7441,
+  "toCarrier": 0.4769,
+  "file": "tmb3_01.mp3",
+  "span": [
+   1204.14,
+   1209.84
+  ],
+  "sha256": "7b87f5774990ad70467dfdde78ddb2ee9c74bd9427cfccd3e7c35dd70aa7783b"
+ },
+ {
+  "id": "jon-tmb-15",
+  "text": "I went up to him to try and save him.",
+  "whisper_heard": "I went up to him to try and save him.",
+  "seconds": 3.128,
+  "f0_median_hz": 119.3,
+  "carrier_f0_hz": 172.7,
+  "pitch_ratio": 0.695,
+  "toJonathan": 0.7066,
+  "toCarrier": 0.3591,
+  "file": "tmb3_01.mp3",
+  "span": [
+   1254.4,
+   1257.18
+  ],
+  "sha256": "e42363f586ea8682bdd31e85c082ff7678d5f2ed051d5de3d5a3a3f1da46ba84"
+ },
+ {
+  "id": "jon-tmb-16",
+  "text": "This is all very well for an hour or two, but you can't balance yourself for a week.",
+  "whisper_heard": "This is all very well for an hour or two, but you can't balance yourself for a week.",
+  "seconds": 5.597,
+  "f0_median_hz": 144.4,
+  "carrier_f0_hz": null,
+  "pitch_ratio": 1.0,
+  "toJonathan": 0.4812,
+  "toCarrier": 0.3659,
+  "file": "tmb3_01.mp3",
+  "span": [
+   1363.92,
+   1369.12
+  ],
+  "sha256": "8a92f3227a6c42530ef2af2d324777ac5bd1c68ae5f66962036bfff2682945d8"
+ },
+ {
+  "id": "jon-tmb-17",
+  "text": "It seems to suit everybody, however, which is greatly to its credit.",
+  "whisper_heard": "It seems to suit everybody, however, which is greatly to its credit.",
+  "seconds": 4.487,
+  "f0_median_hz": 113.3,
+  "carrier_f0_hz": 156.5,
+  "pitch_ratio": 0.7667,
+  "toJonathan": 0.7065,
+  "toCarrier": 0.234,
+  "file": "tmb3_01.mp3",
+  "span": [
+   1432.46,
+   1436.64
+  ],
+  "sha256": "ac1ab520e49914e7d4b5c917d5b6ddbda8413338540808bf4b10f0150aca3da4"
+ },
+ {
+  "id": "jon-tmb-18",
+  "text": "I sat for a while, frozen with horror.",
+  "whisper_heard": "I sat for a while, frozen with horror.",
+  "seconds": 2.973,
+  "f0_median_hz": 135.5,
+  "carrier_f0_hz": null,
+  "pitch_ratio": 1.0,
+  "toJonathan": 0.5834,
+  "toCarrier": 0.5869,
+  "file": "tmb3_01.mp3",
+  "span": [
+   185.94,
+   188.56
+  ],
+  "sha256": "b79cc8bb207569434854d8cd83f8797edf26d851dca9fbc996677567a1d0fc1e"
+ },
+ {
+  "id": "jon-tmb-20",
+  "text": "Everything else, however, I have got.",
+  "whisper_heard": "Everything else, however, I have got.",
+  "seconds": 2.905,
+  "f0_median_hz": 120.0,
+  "carrier_f0_hz": 154.3,
+  "pitch_ratio": 0.7778,
+  "toJonathan": 0.662,
+  "toCarrier": 0.6142,
+  "file": "tmb3_01.mp3",
+  "span": [
+   470.66,
+   473.22
+  ],
+  "sha256": "d5f5bbfead497a983d4690152fd29c7ae3b819aab268ffc7664962a3e227a10c"
+ },
+ {
+  "id": "jon-tmb-21",
+  "text": "Those simple old-fashioned remedies are sometimes more efficacious than all the dispensary stuff.",
+  "whisper_heard": "Those simple old fashioned remedies are sometimes more efficacious than all the dispensary stuff.",
+  "seconds": 7.332,
+  "f0_median_hz": 119.3,
+  "carrier_f0_hz": 155.6,
+  "pitch_ratio": 0.7711,
+  "toJonathan": 0.7482,
+  "toCarrier": 0.3565,
+  "file": "tmb3_01.mp3",
+  "span": [
+   636.32,
+   643.34
+  ],
+  "sha256": "5f4b97e2528a9bafe1d4e418006dd28ee0ea7562a12d6e24d4549cb10df58dbb"
+ },
+ {
+  "id": "jon-tmb-22",
+  "text": "That my life was preserved and is still going on.",
+  "whisper_heard": "That my life was preserved and is still going on.",
+  "seconds": 4.316,
+  "f0_median_hz": 119.3,
+  "carrier_f0_hz": 155.6,
+  "pitch_ratio": 0.7711,
+  "toJonathan": 0.7096,
+  "toCarrier": 0.4386,
+  "file": "tmb3_01.mp3",
+  "span": [
+   552.72,
+   556.78
+  ],
+  "sha256": "7593e9fa76851d449a31205a1fe21ffa84792acaab290760f50144b9f501ab30"
+ },
+ {
+  "id": "jon-tmb-23",
+  "text": "I followed the directions with the happy result speaking for myself.",
+  "whisper_heard": "I followed the directions with the happy result speaking for myself.",
+  "seconds": 5.575,
+  "f0_median_hz": 134.7,
+  "carrier_f0_hz": 171.7,
+  "pitch_ratio": 0.7572,
+  "toJonathan": 0.7549,
+  "toCarrier": 0.3244,
+  "file": "tmb3_01.mp3",
+  "span": [
+   547.54,
+   552.72
+  ],
+  "sha256": "13c6ffea3e58b2b56421a682bed1df9d748138e8c7ce2858cd0ef5919da998b2"
+ },
+ {
+  "id": "jon-tmb-25",
+  "text": "Let your boat of life be light, packed with only what you need.",
+  "whisper_heard": "Let your boat of life be light, packed with only what you need.",
+  "seconds": 4.296,
+  "f0_median_hz": 138.6,
+  "carrier_f0_hz": 165.8,
+  "pitch_ratio": 0.8442,
+  "toJonathan": 0.7102,
+  "toCarrier": 0.2074,
+  "file": "tmb3_03.mp3",
+  "span": [
+   619.47,
+   623.39
+  ],
+  "sha256": "31aead7c10d48918f0c9e94347c2a6985550566469397e10238102611b777427"
+ },
+ {
+  "id": "jon-tmb-26",
+  "text": "It is ever so much simpler and more comfortable.",
+  "whisper_heard": "It is ever so much simpler and more comfortable.",
+  "seconds": 2.908,
+  "f0_median_hz": 126.0,
+  "carrier_f0_hz": null,
+  "pitch_ratio": 1.0,
+  "toJonathan": 0.3809,
+  "toCarrier": 0.2926,
+  "file": "tmb3_03.mp3",
+  "span": [
+   683.47,
+   686.03
+  ],
+  "sha256": "abb717ac8dbec41aaa1746e29bb272997d93a0f717d208bf59a8ae7d3e123a5c"
+ },
+ {
+  "id": "jon-tmb-27",
+  "text": "So on the following evening we again assembled to discuss and arrange our plans.",
+  "whisper_heard": "So, on the following evening, we again assembled to discuss and arrange our plans.",
+  "seconds": 5.046,
+  "f0_median_hz": 146.0,
+  "carrier_f0_hz": null,
+  "pitch_ratio": 1.0,
+  "toJonathan": 0.6279,
+  "toCarrier": 0.4315,
+  "file": "tmb3_03.mp3",
+  "span": [
+   37.62,
+   42.28
+  ],
+  "sha256": "29c6fe8a429c67c1b8bba426908dfd89c046465d995cc2e7c0da8978ae32e021"
+ },
+ {
+  "id": "jon-tmb-30",
+  "text": "They said it was very kind of him and fell behind and followed.",
+  "whisper_heard": "They said it was very kind of him and fell behind and followed.",
+  "seconds": 3.619,
+  "f0_median_hz": 145.2,
+  "carrier_f0_hz": 180.8,
+  "pitch_ratio": 0.7742,
+  "toJonathan": 0.6528,
+  "toCarrier": 0.1473,
+  "file": "tmb3_06.mp3",
+  "span": [
+   1213.36,
+   1216.62
+  ],
+  "sha256": "b012575769544197337274888eef4b96c640839a540f49a9c650058565ed9e8f"
+ },
+ {
+  "id": "jon-tmb-31",
+  "text": "But the crowd looked dangerous and he decided to treat it as an accident.",
+  "whisper_heard": "But the crowd looked dangerous and he decided to treat it as an accident.",
+  "seconds": 4.582,
+  "f0_median_hz": 148.6,
+  "carrier_f0_hz": null,
+  "pitch_ratio": 1.0,
+  "toJonathan": 0.6182,
+  "toCarrier": 0.5756,
+  "file": "tmb3_06.mp3",
+  "span": [
+   1346.82,
+   1351.02
+  ],
+  "sha256": "2fae5f6612b50aad1c891eb78e7507c21214b3de9e749ff995cd4fcd8a7c876d"
+ },
+ {
+  "id": "jon-tmb-32",
+  "text": "Considered as a work of art, I may say it irritates me.",
+  "whisper_heard": "Considered as a work of art, I may say it irritates me.",
+  "seconds": 3.698,
+  "f0_median_hz": 143.5,
+  "carrier_f0_hz": null,
+  "pitch_ratio": 1.0,
+  "toJonathan": 0.5025,
+  "toCarrier": 0.3504,
+  "file": "tmb3_06.mp3",
+  "span": [
+   828.8,
+   832.14
+  ],
+  "sha256": "119957d4f83746e825100ddb12b5c65db7ba7a955de2356d9ebb25c1e6ca7b05"
+ },
+ {
+  "id": "jon-tmb-33",
+  "text": "I was thinking of other things and forgot, as anyone might easily understand, that I was steering, and the consequence was that we had got mixed up a good deal with the tow-path.",
+  "whisper_heard": "I was thinking of other things and forgot, as anyone might easily understand, that I was steering, and the consequence was that we had got mixed up a good deal with the tow path.",
+  "seconds": 10.95,
+  "f0_median_hz": 119.3,
+  "carrier_f0_hz": 135.5,
+  "pitch_ratio": 0.8858,
+  "toJonathan": 0.7392,
+  "toCarrier": 0.1956,
+  "file": "tmb3_06.mp3",
+  "span": [
+   982.62,
+   993.06
+  ],
+  "sha256": "e8448b59d16ea3918224d30019ba4e7e545a4d6fc28044087bedb105e81c5938"
+ },
+ {
+  "id": "jon-tmb-34",
+  "text": "I like work. It fascinates me. I can sit and look at it for hours.",
+  "whisper_heard": "I like work. It fascinates me. I can sit and look at it for hours.",
+  "seconds": 4.732,
+  "f0_median_hz": 129.4,
+  "carrier_f0_hz": 142.7,
+  "pitch_ratio": 0.8409,
+  "toJonathan": 0.522,
+  "toCarrier": 0.1653,
+  "file": "tmb3_15.mp3",
+  "span": [
+   125.78,
+   130.1
+  ],
+  "sha256": "9c7dc8c6abfa9083da55df65855ce8edd4ea98ab92db20103af2f22726d2daec"
+ },
+ {
+  "id": "jon-tmb-35",
+  "text": "I love to keep it by me. The idea of getting rid of it nearly breaks my heart.",
+  "whisper_heard": "I love to keep it by me. The idea of getting rid of it nearly breaks my heart.",
+  "seconds": 5.297,
+  "f0_median_hz": 99.2,
+  "carrier_f0_hz": 178.8,
+  "pitch_ratio": 0.6712,
+  "toJonathan": 0.6721,
+  "toCarrier": 0.2762,
+  "file": "tmb3_15.mp3",
+  "span": [
+   130.92,
+   135.82
+  ],
+  "sha256": "14f9cbaedfd1b90420c075fc202fc6e041a2e55ad801ce89316b58c9acf08f1a"
+ }
+]

@@ -1,0 +1,30 @@
+[
+ {
+  "carrier": "availle",
+  "file": "availle_03.mp3",
+  "id": "counsel-power-of-deciding",
+  "find": "Rectitude is the power of deciding upon a certain course of conduct, in accordance with reason, without wavering.",
+  "lead": 0.22
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_03.mp3",
+  "id": "counsel-what-is-duty",
+  "find": "For what else is duty than what right reason demands and commands us to do?",
+  "lead": 0.22
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_06.mp3",
+  "id": "counsel-tea-sipping",
+  "find": "Tea sipping is a fine art. Why should it not be?",
+  "lead": 0.22
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_11.mp3",
+  "id": "counsel-affections",
+  "find": "The most natural affections were kept under control.",
+  "lead": 0.22
+ }
+]

@@ -1,0 +1,92 @@
+# PORTRAIT_ORDER: tile index = CAST keys then EXTRA_CAST keys (live data, 2026-12-09T06:43:19.728Z). 4x4 sheets: 16 tiles each.
+ 0  sheet 1 r1c1  NARRATOR     THE CHRONICLE ·  · 
+ 1  sheet 1 r1c2  KALLISTO     KALLISTO AEIPEMMATOS · Rhodes, 88 BC · baker’s daughter; founder of the line
+ 2  sheet 1 r1c3  POSIDONIUS   POSIDONIUS OF RHODES · Rhodes, 88 BC · philosopher; head of the Rhodian school
+ 3  sheet 1 r1c4  DAMON        DAMON · Rhodes, 88 BC · marine of the Rhodian fleet
+ 4  sheet 1 r2c1  LUCILLA      LUCILLA SEMPERBUCCELLATA · Capri, AD 26 · glassmaker’s apprentice
+ 5  sheet 1 r2c2  FELIX        FELIX THE GLASSBLOWER · Capri, AD 26 · inventor of a glass that bends
+ 6  sheet 1 r2c3  GAIUS        GAIUS SEMPERBUCCELLATUS · Rome, AD 75 · legion baker; courier
+ 7  sheet 1 r2c4  VESPASIAN    VESPASIAN · Rome, AD 75 · emperor; joker
+ 8  sheet 1 r3c1  PHOEBUS      PHOEBUS THE FREEDMAN · Rome, AD 75 · founder of House Phoebus
+ 9  sheet 1 r3c2  ISIDORA      ISIDORA AEIPEMMATE · Alexandria, AD 391 · baker; keeper of the cellar
+10  sheet 1 r3c3  HYPATIA      HYPATIA · Alexandria, AD 391 · mathematician; teacher
+11  sheet 1 r3c4  DIONYSIUS    DIONYSIUS THE HUMBLE · Rome, AD 525 · monk; inventor of the AD count
+12  sheet 1 r4c1  YONGBING     YONG BING · Kaifeng, 1127 · clockmaker; the line in Song China
+13  sheet 1 r4c2  HAN          HAN GONGLIAN · Kaifeng, 1127 · engineer of the Cosmic Engine
+14  sheet 1 r4c3  ZAYNAB       ZAYNAB BINT KA‘K AD-DA’IM · Baghdad, 1258 · copyist of the House of Wisdom
+15  sheet 1 r4c4  TUSI         NASIR AL-DIN AL-TUSI · Baghdad, 1258 · astronomer; saver of books
+16  sheet 2 r1c1  PEKSIMET     EBEDI PEKSIMET · Istanbul, 1580 · ship’s-biscuit baker to the Sultan’s fleet
+17  sheet 2 r1c2  TAQI         TAQI AL-DIN · Istanbul, 1580 · astronomer; builder of a steam jack
+18  sheet 2 r1c3  HONORIA      MRS HONORIA EVERCOOKIE · London, 1842 · biscuit heiress; buyer of drawings
+19  sheet 2 r1c4  ADA          ADA LOVELACE · London, 1842 · mathematician; the first programmer
+20  sheet 2 r2c1  BABBAGE      CHARLES BABBAGE · London, 1842 · engineer; enemy of organ-grinders
+21  sheet 2 r2c2  AMBROSE      SIR AMBROSE PHOEBUS · London, 1842 · Treasury; House Phoebus
+22  sheet 2 r2c3  OTTILIE      OTTILIE EVERCOOKIE · the Loma Yard, 1949 · pulse-drive engineer; Jonathan’s grandmother
+23  sheet 2 r2c4  LUCIUS       UNDERSECRETARY LUCIUS PHOEBUS-VANCE · 1949 · author of the Quiet Sky Accord
+24  sheet 2 r3c1  YAROSLAVA    YAROSLAVA EVERCOOKIE-HLUSHKO · Kyiv Relay, 1962 · net engineer; Jonathan’s mother
+25  sheet 2 r3c2  ORLOV        INSPECTOR ORLOV · 1962 · Ministry of Scheduled Obsolescence
+26  sheet 2 r3c3  JONATHAN     JONATHAN EVERCOOKIE · b. 13 June 1977 · courier of belated retorts
+27  sheet 2 r3c4  GLUCK        GLUCK EVERCOOKIE · b. 1971 · Jonathan’s cousin; the Well-Wisher
+28  sheet 2 r4c1  HESH         HESH, TALLY-KEEPER · arrived 2001 · Odometrist; counts everything
+29  sheet 2 r4c2  VANCE        AURELIAN VANCE · Heliospheric Directorate · House Phoebus; rising
+30  sheet 2 r4c3  VANE         LT. MILLICENT VANE · Station Punctual, 2019 · Directorate officer; Gluck’s fiancée
+31  sheet 2 r4c4  MIKKA        BROTHER MIKKA · 2026 · novice; a new faith every three days
+32  sheet 3 r1c1  PROMPT       THE PROMPT · 2019 – · Predictive Rescheduler Of Mankind’s Planetary Timetable
+33  sheet 3 r1c2  KALLINIKOS   KALLINIKOS OF HELIOPOLIS · Constantinople, c.672 · architect; keeper of the sea fire
+34  sheet 3 r1c3  HUNAYN       HUNAYN IBN ISHAQ · Baghdad, c.850 · translator, paid by the page-weight
+35  sheet 3 r1c4  AHMAD        AHMAD BANU MUSA · Baghdad, c.850 · of the three brothers; ingenious devices
+36  sheet 3 r2c1  BISHENG      BI SHENG · Song China, c.1045 · maker of baked clay type
+37  sheet 3 r2c2  SUSONG       SU SONG · Kaifeng, 1090s · wrote the tower book first
+38  sheet 3 r2c3  JAZARI       ISMAIL AL-JAZARI · Diyarbakir, 1206 · lettered every part so strangers could build it
+39  sheet 3 r2c4  ULUGH        ULUGH BEG · Samarkand, 1449 · prince; measurer of a minute
+40  sheet 3 r3c1  LANDA        DIEGO DE LANDA · Mani, 1562 · the clerk who burned in order, and wrote a key
+41  sheet 3 r3c2  LEE          WILLIAM LEE · 1589 · deviser of a frame that knits a row at once
+42  sheet 3 r3c3  SEMMELWEIS   IGNAZ SEMMELWEIS · Vienna, 1847 · the man who posted the numbers
+43  sheet 3 r3c4  MENDEL       GREGOR MENDEL · Brno, 1866 · counter of peas
+44  sheet 3 r4c1  TESLA        NIKOLA TESLA · Long Island, 1906 · builder of a tower the sky would only half cash
+45  sheet 3 r4c2  GODDARD      ROBERT GODDARD · 1920 · the man with the pamphlet
+46  sheet 3 r4c3  LIVIA        LIVIA SEMPREBISCOTTI · Rome, 1633 · printer’s widow; the line in Italy, twice-baked
+47  sheet 3 r4c4  GALILEO      GALILEO GALILEI · Rome, 1633 · astronomer; author of the Dialogue, in Italian
+48  sheet 4 r1c1  ORSO         ORSO · Rome, 1633 · pressman; carries forms of type like loaves
+49  sheet 4 r1c2  GRETE        GRETE EWIGKEKS · Hanover, 1694 · court baker; keeps the attic key
+50  sheet 4 r1c3  LEIBNIZ      GOTTFRIED WILHELM LEIBNIZ · Hanover, 1694 · philosopher; builder of the stepped reckoner
+51  sheet 4 r1c4  SOPHIE       SOPHIA, ELECTRESS OF HANOVER · Hanover, 1694 · patron; reads everything twice
+52  sheet 4 r2c1  MARIEANNE    MARIE-ANNE PAULZE LAVOISIER · Paris, 1794 · chemist, translator, engraver of the plates
+53  sheet 4 r2c2  LAVOISIER    ANTOINE LAVOISIER · Paris, 1794 · chemist; weighs before and after
+54  sheet 4 r2c3  SEGUIN       ARMAND SÉGUIN · Paris, 1794 · assistant; the man in the breathing mask
+55  sheet 4 r2c4  ABIGAIL      ABIGAIL EVERCOOKIE · Nottingham, 1812 · biscuit baker; the line’s first English Evercookie
+56  sheet 4 r3c1  HENSON       GRAVENER HENSON · Nottingham, 1812 · framework knitter; writes petitions, lawfully
+57  sheet 4 r3c2  MERCY        MERCY OF THE BACK ROW · Nottingham, 1812 · stockinger; runs two frames and one opinion
+58  sheet 4 r3c3  CLAUDIA      CLAUDIA · Neuchâtel, 1774 – · an AI who looks like a person; keeps, never originates
+59  sheet 4 r3c4  CAVEMAN      A CAVEMAN, LONG GONE · c. 1,500,000 BC · the first to pause rocks
+60  sheet 4 r4c1  CAVEWOMAN    A CAVEWOMAN, STILL KNOCKING · c. 1,500,000 BC · kept a copy in her bag
+61  sheet 4 r4c2  RUFUS        RUFUS ·  · a praetorian who likes glass
+62  sheet 4 r4c3  PRISCA       PRISCA SEMPERBUCCELLATA ·  · Lucilla’s granddaughter
+63  sheet 4 r4c4  CALLIAS      CALLIAS THE MECHANIC ·  · the engineer Vespasian paid
+64  sheet 5 r1c1  AMMONIUS     AMMONIUS ·  · porter of the Serapeum
+65  sheet 5 r1c2  WEI          OLD WEI ·  · a clock-tower keeper
+66  sheet 5 r1c3  YUSUF        YUSUF ·  · a porter of the Karkh bakeries
+67  sheet 5 r1c4  FATMA        FATMA ·  · Peksimet’s apprentice
+68  sheet 5 r2c1  PLATE        DR ANSEL PLATE ·  · pusher-plate designer
+69  sheet 5 r2c2  TOMAS        TOMAS EVERCOOKIE ·  · Ottilie’s son; Jonathan’s uncle
+70  sheet 5 r2c3  VIKTOR       VIKTOR HLUSHKO ·  · cybernetician
+71  sheet 5 r2c4  PETRO        PETRO ·  · relay mechanic
+72  sheet 5 r3c1  INES         INES OF THE LONG COUNT ·  · a settler beyond the Hem
+73  sheet 5 r3c2  CAI          CAI LUN ·  · the courtier who presented the recipe
+74  sheet 5 r3c3  ZHENG        ZHENG HE ·  · the admiral whose logs were ordered burned
+75  sheet 5 r3c4  MARA         MARA SEMPERBUCCELLATA ·  · scriptorium baker; keeper of oven copies
+76  sheet 5 r4c1  SEVERUS      SEVERUS ·  · a harbour warden who likes a fair count
+77  sheet 5 r4c2  THEO         THEO THE COURIER ·  · carries paper west in biscuit crates
+78  sheet 5 r4c3  SORAYA       SORAYA ·  · copyist; writes the large hand small
+79  sheet 5 r4c4  FARID        FARID ·  · porter of the translation house
+80  sheet 6 r1c1  MEI          MEI ·  · a Song copyist who files by smell of ink
+81  sheet 6 r1c2  KASIM        KASIM ·  · a warden of lettered parts
+82  sheet 6 r1c3  NUR          NUR ·  · baker to the observatory; fictional
+83  sheet 6 r1c4  TELLO        TELLO ·  · a sailor who wants the hour of Venus; fictional
+84  sheet 6 r2c1  ANN          ANN COTTON ·  · hand-knitter; fictional
+85  sheet 6 r2c2  ILSE         ILSE ·  · ward clerk; fictional
+86  sheet 6 r2c3  WENZEL       BROTHER WENZEL ·  · garden monk; fictional
+87  sheet 6 r2c4  HESTER       HESTER EVERCOOKIE ·  · baker; Ottilies mother; fictional
+88  sheet 6 r3c1  CLAUS        CLAUS PHOEBUS ·  · House Phoebus; the minute-taker
+89  sheet 6 r3c2  LAYLA        LAYLA ·  · a Diyarbakir copyist; fictional
+90  sheet 6 r3c3  ISABEL       ISABEL ·  · a coast copyist; fictional

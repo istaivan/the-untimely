@@ -1,0 +1,6576 @@
+{
+ "tree": "1.23",
+ "current": "1.20",
+ "cuts": [
+  {
+   "v": "0.50",
+   "status": "shipped",
+   "headline": "SHIP DONE v0.50 (9/9)",
+   "counts": {
+    "battery": [
+     9,
+     9
+    ],
+    "ship": [
+     9,
+     9
+    ],
+    "bytes": [
+     5,
+     5
+    ],
+    "promo": [
+     3,
+     4
+    ],
+    "films": [
+     1,
+     7
+    ],
+    "paper": [
+     2,
+     2
+    ],
+    "items": [
+     0,
+     0
+    ]
+   },
+   "failed": [],
+   "running": [],
+   "battery": [
+    {
+     "name": "parity",
+     "state": "ok",
+     "detail": "PARITY OK · 7/7 modules · 6913 cases · 31/31 exports adopted",
+     "why": "seven Wasm modules against their JS twins"
+    },
+    {
+     "name": "audit",
+     "state": "ok",
+     "detail": "AUDIT OK · 50 Accents / 200 years · 13 Keepings · 35 speakers · 47/47 relics · 75 tracks · 114 MIDIs · 6 PDFs · 19,589 words on the glass · d",
+     "why": "Accents, relics, the decency gate"
+    },
+    {
+     "name": "syntax",
+     "state": "ok",
+     "detail": "36 files, 0 failing",
+     "why": "node --check on live/src, the music bar, tools/*.mjs, desktop/*.cjs"
+    },
+    {
+     "name": "linecount",
+     "state": "ok",
+     "detail": "LINECOUNT IN TANDEM v0.50 hash 6fb7f964e890",
+     "why": "ROADMAP block and the LINE COUNT splash, same tally hash"
+    },
+    {
+     "name": "polyasset_gameplay",
+     "state": "ok",
+     "detail": "verdict in play. splash thumbs may stay.",
+     "why": "STL, QOI, DXF decoded and in play"
+    },
+    {
+     "name": "goodies",
+     "state": "ok",
+     "detail": "GOODIES OK · 6 PDFs · 47 pages · live/assets/pdf + goodies/v0.50",
+     "why": "six PDFs, download copies match the in-game copies"
+    },
+    {
+     "name": "sim",
+     "state": "ok",
+     "detail": "SIM OK · autopilot campaign 200/200 years on the canonical seed · idle play falls short on 13/13 · 3 seed(s) · 5.4s",
+     "why": "13 Keepings: autopilot secures 200 years, idle falls short"
+    },
+    {
+     "name": "ue5",
+     "state": "ok",
+     "detail": "UE5 OK · L3 · UnrealEditor-TheUntimely.dll · 71.0 KB · Target is up to date · recovered in battery-v050-recheck",
+     "why": "UnrealBuildTool L3, then the receipt"
+    },
+    {
+     "name": "smoke",
+     "state": "ok",
+     "detail": "SMOKE OK · 31/31 · screens in _out/smoke/",
+     "why": "headless Chrome: self-check, every card, Keeping 1, the Hall of Keepers"
+    }
+   ],
+   "ship": [
+    {
+     "name": "preflight",
+     "state": "ok",
+     "detail": "10:37:02 exit=0",
+     "why": "versions agree, the battery is green, no byte of this cut exists yet"
+    },
+    {
+     "name": "budget",
+     "state": "ok",
+     "detail": "10:37:02 exit=0",
+     "why": "the itch zip inside 1000 files / 500 MB"
+    },
+    {
+     "name": "zips",
+     "state": "ok",
+     "detail": "10:37:12 exit=0",
+     "why": "itch + FULL + ARCHIVE_FULL, Opus in each"
+    },
+    {
+     "name": "dist",
+     "state": "ok",
+     "detail": "10:40:07 exit=0",
+     "why": "electron-builder: win-unpacked + portable"
+    },
+    {
+     "name": "portable",
+     "state": "ok",
+     "detail": "10:40:07 exit=0",
+     "why": "the portable EXE is a real PE and carries the payload"
+    },
+    {
+     "name": "asar",
+     "state": "ok",
+     "detail": "10:40:08 exit=0",
+     "why": "version, Opus, wasm, decoders, house formats"
+    },
+    {
+     "name": "depot",
+     "state": "ok",
+     "detail": "10:40:38 exit=0",
+     "why": "the win-unpacked zip, then the EXE, last of all"
+    },
+    {
+     "name": "probe",
+     "state": "ok",
+     "detail": "10:40:49 exit=0",
+     "why": "muted offline EXE, self-check, the whole campaign"
+    },
+    {
+     "name": "receipt",
+     "state": "ok",
+     "detail": "10:40:54 exit=0",
+     "why": "SHIP_RECEIPT + sha256 for each byte"
+    }
+   ],
+   "bytes": [
+    {
+     "name": "the-untimely-v0_50-itch.zip",
+     "state": "ok",
+     "detail": "166.6 MB · 10:37:06",
+     "why": "itch zip, Kind=HTML, first"
+    },
+    {
+     "name": "the-untimely-v0_50_FULL.zip",
+     "state": "ok",
+     "detail": "166.9 MB · 10:37:08",
+     "why": "FULL zip"
+    },
+    {
+     "name": "the-untimely-v0_50_ARCHIVE_FULL.zip",
+     "state": "ok",
+     "detail": "265.5 MB · 10:37:14",
+     "why": "ARCHIVE_FULL zip"
+    },
+    {
+     "name": "the-untimely-v0_50-win-unpacked.zip",
+     "state": "ok",
+     "detail": "310.8 MB · 10:40:36",
+     "why": "win-unpacked zip"
+    },
+    {
+     "name": "the-untimely-v0_50-win64.exe",
+     "state": "ok",
+     "detail": "261.5 MB · 10:40:08",
+     "why": "Windows EXE, last"
+    }
+   ],
+   "promo": [
+    {
+     "name": "title",
+     "state": "ok",
+     "detail": "630 x 500",
+     "why": "TheUntimely_Title - ItchSize 630 x 500.jpg"
+    },
+    {
+     "name": "misc",
+     "state": "ok",
+     "detail": "40/40 frames",
+     "why": "20 stills, two sizes each"
+    },
+    {
+     "name": "store",
+     "state": "pending",
+     "detail": "5/7 frames",
+     "why": "banner, capsule, embed, header, icon, two mobile"
+    },
+    {
+     "name": "video",
+     "state": "ok",
+     "detail": "1280 x 720 MP4",
+     "why": "TheUntimely_Gameplay - Itch GameJolt 1280 x 720.mp4"
+    }
+   ],
+   "films": [
+    {
+     "name": "The First Pause",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The First Pause.mp4"
+    },
+    {
+     "name": "The Dropped Sigma",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The Dropped Sigma.mp4"
+    },
+    {
+     "name": "The Ink River",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The Ink River.mp4"
+    },
+    {
+     "name": "The Quiet Sky Accord",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The Quiet Sky Accord.mp4"
+    },
+    {
+     "name": "Arrival + 6 - The Yellow Receipt",
+     "state": "ok",
+     "detail": "1.7 MB · 10:27:34",
+     "why": "Historical File - Arrival + 6 - The Yellow Receipt.mp4"
+    },
+    {
+     "name": "Glucks Last Good Morning",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - Glucks Last Good Morning.mp4"
+    },
+    {
+     "name": "Directive 0388",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - Directive 0388.mp4"
+    }
+   ],
+   "paper": [
+    {
+     "name": "receipt",
+     "state": "ok",
+     "detail": "SHIP_RECEIPT_v0_50.md",
+     "why": "the ship owner’s sha256 for each byte"
+    },
+    {
+     "name": "verify",
+     "state": "ok",
+     "detail": "no defect in swarm/reports/v050-verify.md",
+     "why": "a second agent re-reads the bytes"
+    }
+   ],
+   "items": [],
+   "batteryDone": "BATTERY DONE 8 ok / 1 not",
+   "shipDone": "SHIP DONE v0.50 (9/9)",
+   "shipLast": "10:40:56"
+  },
+  {
+   "v": "0.55",
+   "status": "shipped",
+   "headline": "SHIP DONE v0.55 (9/9)",
+   "counts": {
+    "battery": [
+     9,
+     9
+    ],
+    "ship": [
+     9,
+     9
+    ],
+    "bytes": [
+     5,
+     5
+    ],
+    "promo": [
+     3,
+     4
+    ],
+    "films": [
+     7,
+     7
+    ],
+    "paper": [
+     2,
+     2
+    ],
+    "items": [
+     0,
+     0
+    ]
+   },
+   "failed": [],
+   "running": [],
+   "battery": [
+    {
+     "name": "parity",
+     "state": "ok",
+     "detail": "PARITY OK · 7/7 modules · 6913 cases · 31/31 exports adopted",
+     "why": "seven Wasm modules against their JS twins"
+    },
+    {
+     "name": "audit",
+     "state": "ok",
+     "detail": "AUDIT OK · 50 Accents / 200 years · 13 Keepings · 35 speakers · 47/47 relics · 75 tracks · 114 MIDIs · 6 PDFs · 19,869 words on the glass · d",
+     "why": "Accents, relics, the decency gate"
+    },
+    {
+     "name": "linecount",
+     "state": "ok",
+     "detail": "LINECOUNT IN TANDEM v0.55 hash 1411fb023306",
+     "why": "ROADMAP block and the LINE COUNT splash, same tally hash"
+    },
+    {
+     "name": "polyasset_gameplay",
+     "state": "ok",
+     "detail": "verdict in play. splash thumbs may stay.",
+     "why": "STL, QOI, DXF decoded and in play"
+    },
+    {
+     "name": "goodies",
+     "state": "ok",
+     "detail": "GOODIES OK · 6 PDFs · 47 pages · live/assets/pdf + goodies/v0.55",
+     "why": "six PDFs, download copies match the in-game copies"
+    },
+    {
+     "name": "syntax",
+     "state": "ok",
+     "detail": "37 files, 0 failing",
+     "why": "node --check on live/src, the music bar, tools/*.mjs, desktop/*.cjs"
+    },
+    {
+     "name": "sim",
+     "state": "ok",
+     "detail": "SIM OK · autopilot campaign 200/200 years on the canonical seed · idle play falls short on 13/13 · 3 seed(s) · 19.5s",
+     "why": "13 Keepings: autopilot secures 200 years, idle falls short"
+    },
+    {
+     "name": "ue5",
+     "state": "ok",
+     "detail": "UE5 OK · L3 · UnrealEditor-TheUntimely.dll · 71.0 KB · Result: Succeeded",
+     "why": "UnrealBuildTool L3, then the receipt"
+    },
+    {
+     "name": "smoke",
+     "state": "ok",
+     "detail": "SMOKE OK · 31/31 · screens in _out/smoke/",
+     "why": "headless Chrome: self-check, every card, Keeping 1, the Hall of Keepers"
+    }
+   ],
+   "ship": [
+    {
+     "name": "preflight",
+     "state": "ok",
+     "detail": "11:25:58 exit=0",
+     "why": "versions agree, the battery is green, no byte of this cut exists yet"
+    },
+    {
+     "name": "budget",
+     "state": "ok",
+     "detail": "11:25:59 exit=0",
+     "why": "the itch zip inside 1000 files / 500 MB"
+    },
+    {
+     "name": "zips",
+     "state": "ok",
+     "detail": "11:26:10 exit=0",
+     "why": "itch + FULL + ARCHIVE_FULL, Opus in each"
+    },
+    {
+     "name": "dist",
+     "state": "ok",
+     "detail": "11:28:56 exit=0",
+     "why": "electron-builder: win-unpacked + portable"
+    },
+    {
+     "name": "portable",
+     "state": "ok",
+     "detail": "11:28:56 exit=0",
+     "why": "the portable EXE is a real PE and carries the payload"
+    },
+    {
+     "name": "asar",
+     "state": "ok",
+     "detail": "11:28:56 exit=0",
+     "why": "version, Opus, wasm, decoders, house formats"
+    },
+    {
+     "name": "depot",
+     "state": "ok",
+     "detail": "11:29:18 exit=0",
+     "why": "the win-unpacked zip, then the EXE, last of all"
+    },
+    {
+     "name": "probe",
+     "state": "ok",
+     "detail": "11:29:23 exit=0",
+     "why": "muted offline EXE, self-check, the whole campaign"
+    },
+    {
+     "name": "receipt",
+     "state": "ok",
+     "detail": "11:29:25 exit=0",
+     "why": "SHIP_RECEIPT + sha256 for each byte"
+    }
+   ],
+   "bytes": [
+    {
+     "name": "the-untimely-v0_55-itch.zip",
+     "state": "ok",
+     "detail": "166.6 MB · 11:26:02",
+     "why": "itch zip, Kind=HTML, first"
+    },
+    {
+     "name": "the-untimely-v0_55_FULL.zip",
+     "state": "ok",
+     "detail": "166.9 MB · 11:26:04",
+     "why": "FULL zip"
+    },
+    {
+     "name": "the-untimely-v0_55_ARCHIVE_FULL.zip",
+     "state": "ok",
+     "detail": "343.9 MB · 11:26:10",
+     "why": "ARCHIVE_FULL zip"
+    },
+    {
+     "name": "the-untimely-v0_55-win-unpacked.zip",
+     "state": "ok",
+     "detail": "310.8 MB · 11:29:18",
+     "why": "win-unpacked zip"
+    },
+    {
+     "name": "the-untimely-v0_55-win64.exe",
+     "state": "ok",
+     "detail": "261.5 MB · 11:28:58",
+     "why": "Windows EXE, last"
+    }
+   ],
+   "promo": [
+    {
+     "name": "title",
+     "state": "ok",
+     "detail": "630 x 500",
+     "why": "TheUntimely_Title - ItchSize 630 x 500.jpg"
+    },
+    {
+     "name": "misc",
+     "state": "ok",
+     "detail": "40/40 frames",
+     "why": "20 stills, two sizes each"
+    },
+    {
+     "name": "store",
+     "state": "pending",
+     "detail": "5/7 frames",
+     "why": "banner, capsule, embed, header, icon, two mobile"
+    },
+    {
+     "name": "video",
+     "state": "ok",
+     "detail": "1280 x 720 MP4",
+     "why": "TheUntimely_Gameplay - Itch GameJolt 1280 x 720.mp4"
+    }
+   ],
+   "films": [
+    {
+     "name": "The First Pause",
+     "state": "ok",
+     "detail": "1.5 MB · 11:09:12",
+     "why": "Historical File - The First Pause.mp4"
+    },
+    {
+     "name": "The Dropped Sigma",
+     "state": "ok",
+     "detail": "1.5 MB · 11:09:16",
+     "why": "Historical File - The Dropped Sigma.mp4"
+    },
+    {
+     "name": "The Ink River",
+     "state": "ok",
+     "detail": "1.4 MB · 11:09:18",
+     "why": "Historical File - The Ink River.mp4"
+    },
+    {
+     "name": "The Quiet Sky Accord",
+     "state": "ok",
+     "detail": "1.5 MB · 11:09:20",
+     "why": "Historical File - The Quiet Sky Accord.mp4"
+    },
+    {
+     "name": "Arrival + 6 - The Yellow Receipt",
+     "state": "ok",
+     "detail": "1.7 MB · 11:09:08",
+     "why": "Historical File - Arrival + 6 - The Yellow Receipt.mp4"
+    },
+    {
+     "name": "Glucks Last Good Morning",
+     "state": "ok",
+     "detail": "1.4 MB · 11:09:24",
+     "why": "Historical File - Glucks Last Good Morning.mp4"
+    },
+    {
+     "name": "Directive 0388",
+     "state": "ok",
+     "detail": "1.5 MB · 11:09:26",
+     "why": "Historical File - Directive 0388.mp4"
+    }
+   ],
+   "paper": [
+    {
+     "name": "receipt",
+     "state": "ok",
+     "detail": "SHIP_RECEIPT_v0_55.md",
+     "why": "the ship owner’s sha256 for each byte"
+    },
+    {
+     "name": "verify",
+     "state": "ok",
+     "detail": "5/5 ok in swarm/reports/v055-verify.md",
+     "why": "a second agent re-reads the bytes"
+    }
+   ],
+   "items": [],
+   "batteryDone": "BATTERY DONE 9 ok / 0 not",
+   "shipDone": "SHIP DONE v0.55 (9/9)",
+   "shipLast": "11:29:26"
+  },
+  {
+   "v": "0.60",
+   "status": "shipped",
+   "headline": "SHIP DONE v0.60 (9/9)",
+   "counts": {
+    "battery": [
+     9,
+     9
+    ],
+    "ship": [
+     9,
+     9
+    ],
+    "bytes": [
+     5,
+     5
+    ],
+    "promo": [
+     3,
+     4
+    ],
+    "films": [
+     7,
+     7
+    ],
+    "paper": [
+     2,
+     2
+    ],
+    "items": [
+     0,
+     0
+    ]
+   },
+   "failed": [],
+   "running": [],
+   "battery": [
+    {
+     "name": "parity",
+     "state": "ok",
+     "detail": "PARITY OK · 7/7 modules · 6913 cases · 31/31 exports adopted",
+     "why": "seven Wasm modules against their JS twins"
+    },
+    {
+     "name": "audit",
+     "state": "ok",
+     "detail": "AUDIT OK · 50 Accents / 200 years · 13 Keepings + 21 chronicle errands (21 episodes) · 36 speakers · 47/47 relics · 75 tracks · 114 MIDIs · 6 P",
+     "why": "Accents, relics, the decency gate"
+    },
+    {
+     "name": "linecount",
+     "state": "ok",
+     "detail": "LINECOUNT IN TANDEM v0.60 hash d2f09fe76d99",
+     "why": "ROADMAP block and the LINE COUNT splash, same tally hash"
+    },
+    {
+     "name": "polyasset_gameplay",
+     "state": "ok",
+     "detail": "verdict in play. splash thumbs may stay.",
+     "why": "STL, QOI, DXF decoded and in play"
+    },
+    {
+     "name": "syntax",
+     "state": "ok",
+     "detail": "38 files, 0 failing",
+     "why": "node --check on live/src, the music bar, tools/*.mjs, desktop/*.cjs"
+    },
+    {
+     "name": "goodies",
+     "state": "ok",
+     "detail": "GOODIES OK · 6 PDFs · 47 pages · live/assets/pdf + goodies/v0.60",
+     "why": "six PDFs, download copies match the in-game copies"
+    },
+    {
+     "name": "sim",
+     "state": "ok",
+     "detail": "SIM OK · autopilot campaign 200/200 years on the canonical seed · idle play falls short on 13/13 · chronicle 21/21 boards, idle short 21/21 · 3 se",
+     "why": "13 Keepings: autopilot secures 200 years, idle falls short"
+    },
+    {
+     "name": "ue5",
+     "state": "ok",
+     "detail": "UE5 OK · L3 · UnrealEditor-TheUntimely.dll · 71.0 KB · Result: Succeeded",
+     "why": "UnrealBuildTool L3, then the receipt"
+    },
+    {
+     "name": "smoke",
+     "state": "ok",
+     "detail": "SMOKE OK · 37/37 · screens in _out/smoke/",
+     "why": "headless Chrome: self-check, every card, Keeping 1, the Hall of Keepers"
+    }
+   ],
+   "ship": [
+    {
+     "name": "preflight",
+     "state": "ok",
+     "detail": "12:14:51 exit=0",
+     "why": "versions agree, the battery is green, no byte of this cut exists yet"
+    },
+    {
+     "name": "budget",
+     "state": "ok",
+     "detail": "12:14:52 exit=0",
+     "why": "the itch zip inside 1000 files / 500 MB"
+    },
+    {
+     "name": "zips",
+     "state": "ok",
+     "detail": "12:15:05 exit=0",
+     "why": "itch + FULL + ARCHIVE_FULL, Opus in each"
+    },
+    {
+     "name": "dist",
+     "state": "ok",
+     "detail": "12:17:35 exit=0",
+     "why": "electron-builder: win-unpacked + portable"
+    },
+    {
+     "name": "portable",
+     "state": "ok",
+     "detail": "12:17:35 exit=0",
+     "why": "the portable EXE is a real PE and carries the payload"
+    },
+    {
+     "name": "asar",
+     "state": "ok",
+     "detail": "12:17:35 exit=0",
+     "why": "version, Opus, wasm, decoders, house formats"
+    },
+    {
+     "name": "depot",
+     "state": "ok",
+     "detail": "12:17:55 exit=0",
+     "why": "the win-unpacked zip, then the EXE, last of all"
+    },
+    {
+     "name": "probe",
+     "state": "ok",
+     "detail": "12:18:01 exit=0",
+     "why": "muted offline EXE, self-check, the whole campaign"
+    },
+    {
+     "name": "receipt",
+     "state": "ok",
+     "detail": "12:18:05 exit=0",
+     "why": "SHIP_RECEIPT + sha256 for each byte"
+    }
+   ],
+   "bytes": [
+    {
+     "name": "the-untimely-v0_60-itch.zip",
+     "state": "ok",
+     "detail": "166.7 MB · 12:14:54",
+     "why": "itch zip, Kind=HTML, first"
+    },
+    {
+     "name": "the-untimely-v0_60_FULL.zip",
+     "state": "ok",
+     "detail": "167.0 MB · 12:14:56",
+     "why": "FULL zip"
+    },
+    {
+     "name": "the-untimely-v0_60_ARCHIVE_FULL.zip",
+     "state": "ok",
+     "detail": "423.6 MB · 12:15:06",
+     "why": "ARCHIVE_FULL zip"
+    },
+    {
+     "name": "the-untimely-v0_60-win-unpacked.zip",
+     "state": "ok",
+     "detail": "310.8 MB · 12:17:56",
+     "why": "win-unpacked zip"
+    },
+    {
+     "name": "the-untimely-v0_60-win64.exe",
+     "state": "ok",
+     "detail": "261.6 MB · 12:17:36",
+     "why": "Windows EXE, last"
+    }
+   ],
+   "promo": [
+    {
+     "name": "title",
+     "state": "ok",
+     "detail": "630 x 500",
+     "why": "TheUntimely_Title - ItchSize 630 x 500.jpg"
+    },
+    {
+     "name": "misc",
+     "state": "ok",
+     "detail": "40/40 frames",
+     "why": "20 stills, two sizes each"
+    },
+    {
+     "name": "store",
+     "state": "pending",
+     "detail": "5/7 frames",
+     "why": "banner, capsule, embed, header, icon, two mobile"
+    },
+    {
+     "name": "video",
+     "state": "ok",
+     "detail": "1280 x 720 MP4",
+     "why": "TheUntimely_Gameplay - Itch GameJolt 1280 x 720.mp4"
+    }
+   ],
+   "films": [
+    {
+     "name": "The First Pause",
+     "state": "ok",
+     "detail": "1.5 MB · 12:02:18",
+     "why": "Historical File - The First Pause.mp4"
+    },
+    {
+     "name": "The Dropped Sigma",
+     "state": "ok",
+     "detail": "1.5 MB · 12:02:22",
+     "why": "Historical File - The Dropped Sigma.mp4"
+    },
+    {
+     "name": "The Ink River",
+     "state": "ok",
+     "detail": "1.4 MB · 12:02:24",
+     "why": "Historical File - The Ink River.mp4"
+    },
+    {
+     "name": "The Quiet Sky Accord",
+     "state": "ok",
+     "detail": "1.5 MB · 12:02:28",
+     "why": "Historical File - The Quiet Sky Accord.mp4"
+    },
+    {
+     "name": "Arrival + 6 - The Yellow Receipt",
+     "state": "ok",
+     "detail": "1.7 MB · 12:02:16",
+     "why": "Historical File - Arrival + 6 - The Yellow Receipt.mp4"
+    },
+    {
+     "name": "Glucks Last Good Morning",
+     "state": "ok",
+     "detail": "1.4 MB · 12:02:30",
+     "why": "Historical File - Glucks Last Good Morning.mp4"
+    },
+    {
+     "name": "Directive 0388",
+     "state": "ok",
+     "detail": "1.5 MB · 12:02:34",
+     "why": "Historical File - Directive 0388.mp4"
+    }
+   ],
+   "paper": [
+    {
+     "name": "receipt",
+     "state": "ok",
+     "detail": "SHIP_RECEIPT_v0_60.md",
+     "why": "the ship owner’s sha256 for each byte"
+    },
+    {
+     "name": "verify",
+     "state": "ok",
+     "detail": "5/5 ok in swarm/reports/v060-verify.md",
+     "why": "a second agent re-reads the bytes"
+    }
+   ],
+   "items": [],
+   "batteryDone": "BATTERY DONE 9 ok / 0 not",
+   "shipDone": "SHIP DONE v0.60 (9/9)",
+   "shipLast": "12:18:08"
+  },
+  {
+   "v": "0.65",
+   "status": "shipped",
+   "headline": "SHIP DONE v0.65 (9/9)",
+   "counts": {
+    "battery": [
+     9,
+     9
+    ],
+    "ship": [
+     9,
+     9
+    ],
+    "bytes": [
+     5,
+     5
+    ],
+    "promo": [
+     3,
+     4
+    ],
+    "films": [
+     7,
+     7
+    ],
+    "paper": [
+     2,
+     2
+    ],
+    "items": [
+     0,
+     0
+    ]
+   },
+   "failed": [],
+   "running": [],
+   "battery": [
+    {
+     "name": "parity",
+     "state": "ok",
+     "detail": "PARITY OK · 7/7 modules · 6913 cases · 31/31 exports adopted",
+     "why": "seven Wasm modules against their JS twins"
+    },
+    {
+     "name": "audit",
+     "state": "ok",
+     "detail": "AUDIT OK · 50 Accents / 200 years · 13 Keepings + 28 chronicle errands (21 episodes) · 38 speakers · 47/47 relics · 75 tracks · 114 MIDIs · 6 P",
+     "why": "Accents, relics, the decency gate"
+    },
+    {
+     "name": "linecount",
+     "state": "ok",
+     "detail": "LINECOUNT IN TANDEM v0.65 hash aacc592d1666",
+     "why": "ROADMAP block and the LINE COUNT splash, same tally hash"
+    },
+    {
+     "name": "polyasset_gameplay",
+     "state": "ok",
+     "detail": "verdict in play. splash thumbs may stay.",
+     "why": "STL, QOI, DXF decoded and in play"
+    },
+    {
+     "name": "syntax",
+     "state": "ok",
+     "detail": "39 files, 0 failing",
+     "why": "node --check on live/src, the music bar, tools/*.mjs, desktop/*.cjs"
+    },
+    {
+     "name": "goodies",
+     "state": "ok",
+     "detail": "GOODIES OK · 6 PDFs · 47 pages · live/assets/pdf + goodies/v0.65",
+     "why": "six PDFs, download copies match the in-game copies"
+    },
+    {
+     "name": "sim",
+     "state": "ok",
+     "detail": "SIM OK · autopilot campaign 200/200 years on the canonical seed · idle play falls short on 13/13 · chronicle 28/28 boards, idle short 28/28 · 3 se",
+     "why": "13 Keepings: autopilot secures 200 years, idle falls short"
+    },
+    {
+     "name": "ue5",
+     "state": "ok",
+     "detail": "UE5 OK · L3 · UnrealEditor-TheUntimely.dll · 71.0 KB · Result: Succeeded",
+     "why": "UnrealBuildTool L3, then the receipt"
+    },
+    {
+     "name": "smoke",
+     "state": "ok",
+     "detail": "SMOKE OK · 37/37 · screens in _out/smoke/",
+     "why": "headless Chrome: self-check, every card, Keeping 1, the Hall of Keepers"
+    }
+   ],
+   "ship": [
+    {
+     "name": "preflight",
+     "state": "ok",
+     "detail": "13:25:59 exit=0",
+     "why": "versions agree, the battery is green, no byte of this cut exists yet"
+    },
+    {
+     "name": "budget",
+     "state": "ok",
+     "detail": "13:25:59 exit=0",
+     "why": "the itch zip inside 1000 files / 500 MB"
+    },
+    {
+     "name": "zips",
+     "state": "ok",
+     "detail": "13:26:21 exit=0",
+     "why": "itch + FULL + ARCHIVE_FULL, Opus in each"
+    },
+    {
+     "name": "dist",
+     "state": "ok",
+     "detail": "13:29:33 exit=0",
+     "why": "electron-builder: win-unpacked + portable"
+    },
+    {
+     "name": "portable",
+     "state": "ok",
+     "detail": "13:29:33 exit=0",
+     "why": "the portable EXE is a real PE and carries the payload"
+    },
+    {
+     "name": "asar",
+     "state": "ok",
+     "detail": "13:29:33 exit=0",
+     "why": "version, Opus, wasm, decoders, house formats"
+    },
+    {
+     "name": "depot",
+     "state": "ok",
+     "detail": "13:30:01 exit=0",
+     "why": "the win-unpacked zip, then the EXE, last of all"
+    },
+    {
+     "name": "probe",
+     "state": "ok",
+     "detail": "13:30:09 exit=0",
+     "why": "muted offline EXE, self-check, the whole campaign"
+    },
+    {
+     "name": "receipt",
+     "state": "ok",
+     "detail": "13:30:15 exit=0",
+     "why": "SHIP_RECEIPT + sha256 for each byte"
+    }
+   ],
+   "bytes": [
+    {
+     "name": "the-untimely-v0_65-itch.zip",
+     "state": "ok",
+     "detail": "166.7 MB · 13:26:02",
+     "why": "itch zip, Kind=HTML, first"
+    },
+    {
+     "name": "the-untimely-v0_65_FULL.zip",
+     "state": "ok",
+     "detail": "167.0 MB · 13:26:04",
+     "why": "FULL zip"
+    },
+    {
+     "name": "the-untimely-v0_65_ARCHIVE_FULL.zip",
+     "state": "ok",
+     "detail": "519.7 MB · 13:26:22",
+     "why": "ARCHIVE_FULL zip"
+    },
+    {
+     "name": "the-untimely-v0_65-win-unpacked.zip",
+     "state": "ok",
+     "detail": "310.8 MB · 13:30:02",
+     "why": "win-unpacked zip"
+    },
+    {
+     "name": "the-untimely-v0_65-win64.exe",
+     "state": "ok",
+     "detail": "261.6 MB · 13:29:34",
+     "why": "Windows EXE, last"
+    }
+   ],
+   "promo": [
+    {
+     "name": "title",
+     "state": "ok",
+     "detail": "630 x 500",
+     "why": "TheUntimely_Title - ItchSize 630 x 500.jpg"
+    },
+    {
+     "name": "misc",
+     "state": "ok",
+     "detail": "40/40 frames",
+     "why": "20 stills, two sizes each"
+    },
+    {
+     "name": "store",
+     "state": "pending",
+     "detail": "5/7 frames",
+     "why": "banner, capsule, embed, header, icon, two mobile"
+    },
+    {
+     "name": "video",
+     "state": "ok",
+     "detail": "1280 x 720 MP4",
+     "why": "TheUntimely_Gameplay - Itch GameJolt 1280 x 720.mp4"
+    }
+   ],
+   "films": [
+    {
+     "name": "The First Pause",
+     "state": "ok",
+     "detail": "1.5 MB · 13:05:46",
+     "why": "Historical File - The First Pause.mp4"
+    },
+    {
+     "name": "The Dropped Sigma",
+     "state": "ok",
+     "detail": "1.5 MB · 13:05:50",
+     "why": "Historical File - The Dropped Sigma.mp4"
+    },
+    {
+     "name": "The Ink River",
+     "state": "ok",
+     "detail": "1.5 MB · 13:05:52",
+     "why": "Historical File - The Ink River.mp4"
+    },
+    {
+     "name": "The Quiet Sky Accord",
+     "state": "ok",
+     "detail": "1.5 MB · 13:05:56",
+     "why": "Historical File - The Quiet Sky Accord.mp4"
+    },
+    {
+     "name": "Arrival + 6 - The Yellow Receipt",
+     "state": "ok",
+     "detail": "1.7 MB · 13:05:42",
+     "why": "Historical File - Arrival + 6 - The Yellow Receipt.mp4"
+    },
+    {
+     "name": "Glucks Last Good Morning",
+     "state": "ok",
+     "detail": "1.4 MB · 13:05:58",
+     "why": "Historical File - Glucks Last Good Morning.mp4"
+    },
+    {
+     "name": "Directive 0388",
+     "state": "ok",
+     "detail": "1.5 MB · 13:06:02",
+     "why": "Historical File - Directive 0388.mp4"
+    }
+   ],
+   "paper": [
+    {
+     "name": "receipt",
+     "state": "ok",
+     "detail": "SHIP_RECEIPT_v0_65.md",
+     "why": "the ship owner’s sha256 for each byte"
+    },
+    {
+     "name": "verify",
+     "state": "ok",
+     "detail": "5/5 ok in swarm/reports/v065-verify.md",
+     "why": "a second agent re-reads the bytes"
+    }
+   ],
+   "items": [],
+   "batteryDone": "BATTERY DONE 9 ok / 0 not",
+   "shipDone": "SHIP DONE v0.65 (9/9)",
+   "shipLast": "13:30:18"
+  },
+  {
+   "v": "0.70",
+   "status": "shipped",
+   "headline": "SHIP DONE v0.70 (9/9)",
+   "counts": {
+    "battery": [
+     9,
+     9
+    ],
+    "ship": [
+     9,
+     9
+    ],
+    "bytes": [
+     5,
+     5
+    ],
+    "promo": [
+     4,
+     4
+    ],
+    "films": [
+     7,
+     7
+    ],
+    "paper": [
+     2,
+     2
+    ],
+    "items": [
+     0,
+     0
+    ]
+   },
+   "failed": [],
+   "running": [],
+   "battery": [
+    {
+     "name": "parity",
+     "state": "ok",
+     "detail": "PARITY OK · 7/7 modules · 6913 cases · 31/31 exports adopted",
+     "why": "seven Wasm modules against their JS twins"
+    },
+    {
+     "name": "audit",
+     "state": "ok",
+     "detail": "AUDIT OK · 50 Accents / 200 years · 13 Keepings + 28 chronicle errands (21 episodes) · 38 speakers · 47/47 relics · 75 tracks · 114 MIDIs · 6 P",
+     "why": "Accents, relics, the decency gate"
+    },
+    {
+     "name": "linecount",
+     "state": "ok",
+     "detail": "LINECOUNT IN TANDEM v0.70 hash ed1dd5bb0083",
+     "why": "ROADMAP block and the LINE COUNT splash, same tally hash"
+    },
+    {
+     "name": "polyasset_gameplay",
+     "state": "ok",
+     "detail": "verdict in play. splash thumbs may stay.",
+     "why": "STL, QOI, DXF decoded and in play"
+    },
+    {
+     "name": "syntax",
+     "state": "ok",
+     "detail": "40 files, 0 failing",
+     "why": "node --check on live/src, the music bar, tools/*.mjs, desktop/*.cjs"
+    },
+    {
+     "name": "goodies",
+     "state": "ok",
+     "detail": "GOODIES OK · 6 PDFs · 47 pages · live/assets/pdf + goodies/v0.70",
+     "why": "six PDFs, download copies match the in-game copies"
+    },
+    {
+     "name": "sim",
+     "state": "ok",
+     "detail": "SIM OK · autopilot campaign 200/200 years on the canonical seed · idle play falls short on 13/13 · chronicle 28/28 boards, idle short 28/28 · 3 se",
+     "why": "13 Keepings: autopilot secures 200 years, idle falls short"
+    },
+    {
+     "name": "ue5",
+     "state": "ok",
+     "detail": "UE5 OK · L3 · UnrealEditor-TheUntimely.dll · 71.0 KB · Result: Succeeded",
+     "why": "UnrealBuildTool L3, then the receipt"
+    },
+    {
+     "name": "smoke",
+     "state": "ok",
+     "detail": "SMOKE OK · 39/39 · screens in _out/smoke/",
+     "why": "headless Chrome: self-check, every card, Keeping 1, the Hall of Keepers"
+    }
+   ],
+   "ship": [
+    {
+     "name": "preflight",
+     "state": "ok",
+     "detail": "14:51:04 exit=0",
+     "why": "versions agree, the battery is green, no byte of this cut exists yet"
+    },
+    {
+     "name": "budget",
+     "state": "ok",
+     "detail": "14:51:05 exit=0",
+     "why": "the itch zip inside 1000 files / 500 MB"
+    },
+    {
+     "name": "zips",
+     "state": "ok",
+     "detail": "14:51:34 exit=0",
+     "why": "itch + FULL + ARCHIVE_FULL, Opus in each"
+    },
+    {
+     "name": "dist",
+     "state": "ok",
+     "detail": "14:54:38 exit=0",
+     "why": "electron-builder: win-unpacked + portable"
+    },
+    {
+     "name": "portable",
+     "state": "ok",
+     "detail": "14:54:38 exit=0",
+     "why": "the portable EXE is a real PE and carries the payload"
+    },
+    {
+     "name": "asar",
+     "state": "ok",
+     "detail": "14:54:38 exit=0",
+     "why": "version, Opus, wasm, decoders, house formats"
+    },
+    {
+     "name": "depot",
+     "state": "ok",
+     "detail": "14:55:08 exit=0",
+     "why": "the win-unpacked zip, then the EXE, last of all"
+    },
+    {
+     "name": "probe",
+     "state": "ok",
+     "detail": "14:55:16 exit=0",
+     "why": "muted offline EXE, self-check, the whole campaign"
+    },
+    {
+     "name": "receipt",
+     "state": "ok",
+     "detail": "14:55:23 exit=0",
+     "why": "SHIP_RECEIPT + sha256 for each byte"
+    }
+   ],
+   "bytes": [
+    {
+     "name": "the-untimely-v0_70-itch.zip",
+     "state": "ok",
+     "detail": "166.7 MB · 14:51:08",
+     "why": "itch zip, Kind=HTML, first"
+    },
+    {
+     "name": "the-untimely-v0_70_FULL.zip",
+     "state": "ok",
+     "detail": "167.0 MB · 14:51:10",
+     "why": "FULL zip"
+    },
+    {
+     "name": "the-untimely-v0_70_ARCHIVE_FULL.zip",
+     "state": "ok",
+     "detail": "608.3 MB · 14:51:34",
+     "why": "ARCHIVE_FULL zip"
+    },
+    {
+     "name": "the-untimely-v0_70-win-unpacked.zip",
+     "state": "ok",
+     "detail": "310.8 MB · 14:55:08",
+     "why": "win-unpacked zip"
+    },
+    {
+     "name": "the-untimely-v0_70-win64.exe",
+     "state": "ok",
+     "detail": "261.6 MB · 14:54:40",
+     "why": "Windows EXE, last"
+    }
+   ],
+   "promo": [
+    {
+     "name": "title",
+     "state": "ok",
+     "detail": "630 x 500",
+     "why": "TheUntimely_Title - ItchSize 630 x 500.jpg"
+    },
+    {
+     "name": "misc",
+     "state": "ok",
+     "detail": "40/40 frames",
+     "why": "20 stills, two sizes each"
+    },
+    {
+     "name": "store",
+     "state": "ok",
+     "detail": "7/7 frames",
+     "why": "banner, capsule, embed, header, icon, two mobile"
+    },
+    {
+     "name": "video",
+     "state": "ok",
+     "detail": "1280 x 720 MP4",
+     "why": "TheUntimely_Gameplay - Itch GameJolt 1280 x 720.mp4"
+    }
+   ],
+   "films": [
+    {
+     "name": "The First Pause",
+     "state": "ok",
+     "detail": "1.5 MB · 14:39:44",
+     "why": "Historical File - The First Pause.mp4"
+    },
+    {
+     "name": "The Dropped Sigma",
+     "state": "ok",
+     "detail": "1.5 MB · 14:39:50",
+     "why": "Historical File - The Dropped Sigma.mp4"
+    },
+    {
+     "name": "The Ink River",
+     "state": "ok",
+     "detail": "1.5 MB · 14:39:58",
+     "why": "Historical File - The Ink River.mp4"
+    },
+    {
+     "name": "The Quiet Sky Accord",
+     "state": "ok",
+     "detail": "1.5 MB · 14:40:04",
+     "why": "Historical File - The Quiet Sky Accord.mp4"
+    },
+    {
+     "name": "Arrival + 6 - The Yellow Receipt",
+     "state": "ok",
+     "detail": "1.7 MB · 14:39:32",
+     "why": "Historical File - Arrival + 6 - The Yellow Receipt.mp4"
+    },
+    {
+     "name": "Glucks Last Good Morning",
+     "state": "ok",
+     "detail": "1.4 MB · 14:40:10",
+     "why": "Historical File - Glucks Last Good Morning.mp4"
+    },
+    {
+     "name": "Directive 0388",
+     "state": "ok",
+     "detail": "1.5 MB · 14:40:18",
+     "why": "Historical File - Directive 0388.mp4"
+    }
+   ],
+   "paper": [
+    {
+     "name": "receipt",
+     "state": "ok",
+     "detail": "SHIP_RECEIPT_v0_70.md",
+     "why": "the ship owner’s sha256 for each byte"
+    },
+    {
+     "name": "verify",
+     "state": "ok",
+     "detail": "5/5 ok in swarm/reports/v070-verify.md",
+     "why": "a second agent re-reads the bytes"
+    }
+   ],
+   "items": [],
+   "batteryDone": "BATTERY DONE 9 ok / 0 not",
+   "shipDone": "SHIP DONE v0.70 (9/9)",
+   "shipLast": "14:55:24"
+  },
+  {
+   "v": "0.71",
+   "status": "shipped",
+   "headline": "SHIP DONE v0.71 (9/9)",
+   "counts": {
+    "battery": [
+     9,
+     9
+    ],
+    "ship": [
+     9,
+     9
+    ],
+    "bytes": [
+     5,
+     5
+    ],
+    "promo": [
+     4,
+     4
+    ],
+    "films": [
+     7,
+     7
+    ],
+    "paper": [
+     2,
+     2
+    ],
+    "items": [
+     0,
+     0
+    ]
+   },
+   "failed": [],
+   "running": [],
+   "battery": [
+    {
+     "name": "parity",
+     "state": "ok",
+     "detail": "PARITY OK · 7/7 modules · 6913 cases · 31/31 exports adopted",
+     "why": "seven Wasm modules against their JS twins"
+    },
+    {
+     "name": "audit",
+     "state": "ok",
+     "detail": "AUDIT OK · 50 Accents / 200 years · 13 Keepings + 28 chronicle errands (21 episodes) · 38 speakers · 47/47 relics · 75 tracks · 114 MIDIs · 6 P",
+     "why": "Accents, relics, the decency gate"
+    },
+    {
+     "name": "linecount",
+     "state": "ok",
+     "detail": "LINECOUNT IN TANDEM v0.71 hash bac34236fb3d",
+     "why": "ROADMAP block and the LINE COUNT splash, same tally hash"
+    },
+    {
+     "name": "polyasset_gameplay",
+     "state": "ok",
+     "detail": "verdict in play. splash thumbs may stay.",
+     "why": "STL, QOI, DXF decoded and in play"
+    },
+    {
+     "name": "syntax",
+     "state": "ok",
+     "detail": "40 files, 0 failing",
+     "why": "node --check on live/src, the music bar, tools/*.mjs, desktop/*.cjs"
+    },
+    {
+     "name": "goodies",
+     "state": "ok",
+     "detail": "GOODIES OK · 6 PDFs · 47 pages · live/assets/pdf + goodies/v0.71",
+     "why": "six PDFs, download copies match the in-game copies"
+    },
+    {
+     "name": "sim",
+     "state": "ok",
+     "detail": "SIM OK · autopilot campaign 200/200 years on the canonical seed · idle play falls short on 13/13 · chronicle 28/28 boards, idle short 28/28 · 3 se",
+     "why": "13 Keepings: autopilot secures 200 years, idle falls short"
+    },
+    {
+     "name": "ue5",
+     "state": "ok",
+     "detail": "UE5 OK · L3 · UnrealEditor-TheUntimely.dll · 71.0 KB · Result: Succeeded",
+     "why": "UnrealBuildTool L3, then the receipt"
+    },
+    {
+     "name": "smoke",
+     "state": "ok",
+     "detail": "SMOKE OK · 42/42 · screens in _out/smoke/",
+     "why": "headless Chrome: self-check, every card, Keeping 1, the Hall of Keepers"
+    }
+   ],
+   "ship": [
+    {
+     "name": "preflight",
+     "state": "ok",
+     "detail": "17:47:22 exit=0",
+     "why": "versions agree, the battery is green, no byte of this cut exists yet"
+    },
+    {
+     "name": "budget",
+     "state": "ok",
+     "detail": "17:47:22 already done",
+     "why": "the itch zip inside 1000 files / 500 MB"
+    },
+    {
+     "name": "zips",
+     "state": "ok",
+     "detail": "17:47:22 already done",
+     "why": "itch + FULL + ARCHIVE_FULL, Opus in each"
+    },
+    {
+     "name": "dist",
+     "state": "ok",
+     "detail": "17:47:22 already done",
+     "why": "electron-builder: win-unpacked + portable"
+    },
+    {
+     "name": "portable",
+     "state": "ok",
+     "detail": "17:47:22 already done",
+     "why": "the portable EXE is a real PE and carries the payload"
+    },
+    {
+     "name": "asar",
+     "state": "ok",
+     "detail": "17:47:23 already done",
+     "why": "version, Opus, wasm, decoders, house formats"
+    },
+    {
+     "name": "depot",
+     "state": "ok",
+     "detail": "17:47:23 already done",
+     "why": "the win-unpacked zip, then the EXE, last of all"
+    },
+    {
+     "name": "probe",
+     "state": "ok",
+     "detail": "17:47:30 exit=0",
+     "why": "muted offline EXE, self-check, the whole campaign"
+    },
+    {
+     "name": "receipt",
+     "state": "ok",
+     "detail": "17:47:38 exit=0",
+     "why": "SHIP_RECEIPT + sha256 for each byte"
+    }
+   ],
+   "bytes": [
+    {
+     "name": "the-untimely-v0_71-itch.zip",
+     "state": "ok",
+     "detail": "166.7 MB · 17:36:06",
+     "why": "itch zip, Kind=HTML, first"
+    },
+    {
+     "name": "the-untimely-v0_71_FULL.zip",
+     "state": "ok",
+     "detail": "167.0 MB · 17:36:10",
+     "why": "FULL zip"
+    },
+    {
+     "name": "the-untimely-v0_71_ARCHIVE_FULL.zip",
+     "state": "ok",
+     "detail": "698.1 MB · 17:37:04",
+     "why": "ARCHIVE_FULL zip"
+    },
+    {
+     "name": "the-untimely-v0_71-win-unpacked.zip",
+     "state": "ok",
+     "detail": "310.8 MB · 17:43:00",
+     "why": "win-unpacked zip"
+    },
+    {
+     "name": "the-untimely-v0_71-win64.exe",
+     "state": "ok",
+     "detail": "261.6 MB · 17:42:02",
+     "why": "Windows EXE, last"
+    }
+   ],
+   "promo": [
+    {
+     "name": "title",
+     "state": "ok",
+     "detail": "630 x 500",
+     "why": "TheUntimely_Title - ItchSize 630 x 500.jpg"
+    },
+    {
+     "name": "misc",
+     "state": "ok",
+     "detail": "40/40 frames",
+     "why": "20 stills, two sizes each"
+    },
+    {
+     "name": "store",
+     "state": "ok",
+     "detail": "7/7 frames",
+     "why": "banner, capsule, embed, header, icon, two mobile"
+    },
+    {
+     "name": "video",
+     "state": "ok",
+     "detail": "1280 x 720 MP4",
+     "why": "TheUntimely_Gameplay - Itch GameJolt 1280 x 720.mp4"
+    }
+   ],
+   "films": [
+    {
+     "name": "The First Pause",
+     "state": "ok",
+     "detail": "1.5 MB · 14:39:44",
+     "why": "Historical File - The First Pause.mp4"
+    },
+    {
+     "name": "The Dropped Sigma",
+     "state": "ok",
+     "detail": "1.5 MB · 14:39:50",
+     "why": "Historical File - The Dropped Sigma.mp4"
+    },
+    {
+     "name": "The Ink River",
+     "state": "ok",
+     "detail": "1.5 MB · 14:39:58",
+     "why": "Historical File - The Ink River.mp4"
+    },
+    {
+     "name": "The Quiet Sky Accord",
+     "state": "ok",
+     "detail": "1.5 MB · 14:40:04",
+     "why": "Historical File - The Quiet Sky Accord.mp4"
+    },
+    {
+     "name": "Arrival + 6 - The Yellow Receipt",
+     "state": "ok",
+     "detail": "1.7 MB · 14:39:32",
+     "why": "Historical File - Arrival + 6 - The Yellow Receipt.mp4"
+    },
+    {
+     "name": "Glucks Last Good Morning",
+     "state": "ok",
+     "detail": "1.4 MB · 14:40:10",
+     "why": "Historical File - Glucks Last Good Morning.mp4"
+    },
+    {
+     "name": "Directive 0388",
+     "state": "ok",
+     "detail": "1.5 MB · 14:40:18",
+     "why": "Historical File - Directive 0388.mp4"
+    }
+   ],
+   "paper": [
+    {
+     "name": "receipt",
+     "state": "ok",
+     "detail": "SHIP_RECEIPT_v0_71.md",
+     "why": "the ship owner’s sha256 for each byte"
+    },
+    {
+     "name": "verify",
+     "state": "ok",
+     "detail": "5/5 ok in swarm/reports/v071-verify.md",
+     "why": "a second agent re-reads the bytes"
+    }
+   ],
+   "items": [],
+   "batteryDone": "BATTERY DONE 9 ok / 0 not",
+   "shipDone": "SHIP DONE v0.71 (9/9)",
+   "shipLast": "17:47:40"
+  },
+  {
+   "v": "0.80",
+   "status": "shipped",
+   "headline": "SHIP DONE v0.80 (9/9)",
+   "counts": {
+    "battery": [
+     8,
+     9
+    ],
+    "ship": [
+     9,
+     9
+    ],
+    "bytes": [
+     5,
+     5
+    ],
+    "promo": [
+     3,
+     4
+    ],
+    "films": [
+     0,
+     7
+    ],
+    "paper": [
+     1,
+     2
+    ],
+    "items": [
+     0,
+     0
+    ]
+   },
+   "failed": [
+    "goodies"
+   ],
+   "running": [],
+   "battery": [
+    {
+     "name": "parity",
+     "state": "ok",
+     "detail": "PARITY OK · 7/7 modules · 6913 cases · 31/31 exports adopted",
+     "why": "seven Wasm modules against their JS twins"
+    },
+    {
+     "name": "audit",
+     "state": "ok",
+     "detail": "AUDIT OK Â· 50 Accents / 200 years Â· 39 Keepings + 28 chronicle errands (21 episodes) Â· 77 speakers Â· 47/47 relics Â· 75 tracks Â· 114",
+     "why": "Accents, relics, the decency gate"
+    },
+    {
+     "name": "linecount",
+     "state": "ok",
+     "detail": "LINECOUNT IN TANDEM v0.80 hash 940cf05fde89",
+     "why": "ROADMAP block and the LINE COUNT splash, same tally hash"
+    },
+    {
+     "name": "polyasset_gameplay",
+     "state": "ok",
+     "detail": "verdict in play. splash thumbs may stay.",
+     "why": "STL, QOI, DXF decoded and in play"
+    },
+    {
+     "name": "syntax",
+     "state": "ok",
+     "detail": "40 files, 0 failing",
+     "why": "node --check on live/src, the music bar, tools/*.mjs, desktop/*.cjs"
+    },
+    {
+     "name": "goodies",
+     "state": "fail",
+     "detail": "GOODIES FAIL · 6 PDFs · 73 pages · live/assets/pdf + goodies/v0.80",
+     "why": "six PDFs, download copies match the in-game copies"
+    },
+    {
+     "name": "sim",
+     "state": "ok",
+     "detail": "SIM OK Â· autopilot campaign 200/200 years on the canonical seed Â· idle play falls short on 39/39 Â· chronicle 28/28 boards, idle short 28/28 �",
+     "why": "13 Keepings: autopilot secures 200 years, idle falls short"
+    },
+    {
+     "name": "ue5",
+     "state": "ok",
+     "detail": "UE5 OK · L3 · UnrealEditor-TheUntimely.dll · 71.0 KB · Result: Succeeded",
+     "why": "UnrealBuildTool L3, then the receipt"
+    },
+    {
+     "name": "smoke",
+     "state": "ok",
+     "detail": "SMOKE OK · 42/42 · screens in _out/smoke/",
+     "why": "headless Chrome: self-check, every card, Keeping 1, the Hall of Keepers"
+    }
+   ],
+   "ship": [
+    {
+     "name": "preflight",
+     "state": "ok",
+     "detail": "21:59:09 exit=0",
+     "why": "versions agree, the battery is green, no byte of this cut exists yet"
+    },
+    {
+     "name": "budget",
+     "state": "ok",
+     "detail": "21:59:09 already done",
+     "why": "the itch zip inside 1000 files / 500 MB"
+    },
+    {
+     "name": "zips",
+     "state": "ok",
+     "detail": "21:59:09 already done",
+     "why": "itch + FULL + ARCHIVE_FULL, Opus in each"
+    },
+    {
+     "name": "dist",
+     "state": "ok",
+     "detail": "22:02:02 exit=0",
+     "why": "electron-builder: win-unpacked + portable"
+    },
+    {
+     "name": "portable",
+     "state": "ok",
+     "detail": "22:02:03 exit=0",
+     "why": "the portable EXE is a real PE and carries the payload"
+    },
+    {
+     "name": "asar",
+     "state": "ok",
+     "detail": "22:02:03 exit=0",
+     "why": "version, Opus, wasm, decoders, house formats"
+    },
+    {
+     "name": "depot",
+     "state": "ok",
+     "detail": "22:02:27 exit=0",
+     "why": "the win-unpacked zip, then the EXE, last of all"
+    },
+    {
+     "name": "probe",
+     "state": "ok",
+     "detail": "22:02:36 exit=0",
+     "why": "muted offline EXE, self-check, the whole campaign"
+    },
+    {
+     "name": "receipt",
+     "state": "ok",
+     "detail": "22:02:38 exit=0",
+     "why": "SHIP_RECEIPT + sha256 for each byte"
+    }
+   ],
+   "bytes": [
+    {
+     "name": "the-untimely-v0_80-itch.zip",
+     "state": "ok",
+     "detail": "198.2 MB · 21:57:56",
+     "why": "itch zip, Kind=HTML, first"
+    },
+    {
+     "name": "the-untimely-v0_80_FULL.zip",
+     "state": "ok",
+     "detail": "198.5 MB · 21:58:00",
+     "why": "FULL zip"
+    },
+    {
+     "name": "the-untimely-v0_80_ARCHIVE_FULL.zip",
+     "state": "ok",
+     "detail": "797.3 MB · 21:58:32",
+     "why": "ARCHIVE_FULL zip"
+    },
+    {
+     "name": "the-untimely-v0_80-win-unpacked.zip",
+     "state": "ok",
+     "detail": "342.3 MB · 22:02:26",
+     "why": "win-unpacked zip"
+    },
+    {
+     "name": "the-untimely-v0_80-win64.exe",
+     "state": "ok",
+     "detail": "292.5 MB · 22:02:04",
+     "why": "Windows EXE, last"
+    }
+   ],
+   "promo": [
+    {
+     "name": "title",
+     "state": "ok",
+     "detail": "630 x 500",
+     "why": "TheUntimely_Title - ItchSize 630 x 500.jpg"
+    },
+    {
+     "name": "misc",
+     "state": "ok",
+     "detail": "40/40 frames",
+     "why": "20 stills, two sizes each"
+    },
+    {
+     "name": "store",
+     "state": "ok",
+     "detail": "7/7 frames",
+     "why": "banner, capsule, embed, header, icon, two mobile"
+    },
+    {
+     "name": "video",
+     "state": "pending",
+     "detail": "no gameplay MP4",
+     "why": "TheUntimely_Gameplay - Itch GameJolt 1280 x 720.mp4"
+    }
+   ],
+   "films": [
+    {
+     "name": "The First Pause",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The First Pause.mp4"
+    },
+    {
+     "name": "The Dropped Sigma",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The Dropped Sigma.mp4"
+    },
+    {
+     "name": "The Ink River",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The Ink River.mp4"
+    },
+    {
+     "name": "The Quiet Sky Accord",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The Quiet Sky Accord.mp4"
+    },
+    {
+     "name": "Arrival + 6 - The Yellow Receipt",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - Arrival + 6 - The Yellow Receipt.mp4"
+    },
+    {
+     "name": "Glucks Last Good Morning",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - Glucks Last Good Morning.mp4"
+    },
+    {
+     "name": "Directive 0388",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - Directive 0388.mp4"
+    }
+   ],
+   "paper": [
+    {
+     "name": "receipt",
+     "state": "ok",
+     "detail": "SHIP_RECEIPT_v0_80.md",
+     "why": "the ship owner’s sha256 for each byte"
+    },
+    {
+     "name": "verify",
+     "state": "pending",
+     "detail": "no independent report yet",
+     "why": "a second agent re-reads the bytes"
+    }
+   ],
+   "items": [],
+   "batteryDone": "BATTERY DONE 8 ok / 1 not",
+   "shipDone": "SHIP DONE v0.80 (9/9)",
+   "shipLast": "22:02:40"
+  },
+  {
+   "v": "0.81",
+   "status": "shipped",
+   "headline": "SHIP DONE v0.81 (9/9)",
+   "counts": {
+    "battery": [
+     9,
+     9
+    ],
+    "ship": [
+     9,
+     9
+    ],
+    "bytes": [
+     5,
+     5
+    ],
+    "promo": [
+     0,
+     4
+    ],
+    "films": [
+     0,
+     7
+    ],
+    "paper": [
+     1,
+     2
+    ],
+    "items": [
+     0,
+     0
+    ]
+   },
+   "failed": [],
+   "running": [],
+   "battery": [
+    {
+     "name": "parity",
+     "state": "ok",
+     "detail": "PARITY OK · 7/7 modules · 6913 cases · 31/31 exports adopted",
+     "why": "seven Wasm modules against their JS twins"
+    },
+    {
+     "name": "audit",
+     "state": "ok",
+     "detail": "AUDIT OK Â· 50 Accents / 200 years Â· 39 Keepings + 28 chronicle errands (21 episodes) Â· 77 speakers Â· 47/47 relics Â· 75 tracks Â· 114",
+     "why": "Accents, relics, the decency gate"
+    },
+    {
+     "name": "linecount",
+     "state": "ok",
+     "detail": "LINECOUNT IN TANDEM v0.81 hash 373a1cad749e",
+     "why": "ROADMAP block and the LINE COUNT splash, same tally hash"
+    },
+    {
+     "name": "polyasset_gameplay",
+     "state": "ok",
+     "detail": "verdict in play. splash thumbs may stay.",
+     "why": "STL, QOI, DXF decoded and in play"
+    },
+    {
+     "name": "syntax",
+     "state": "ok",
+     "detail": "40 files, 0 failing",
+     "why": "node --check on live/src, the music bar, tools/*.mjs, desktop/*.cjs"
+    },
+    {
+     "name": "goodies",
+     "state": "ok",
+     "detail": "GOODIES OK · 6 PDFs · 73 pages · live/assets/pdf + goodies/v0.81",
+     "why": "six PDFs, download copies match the in-game copies"
+    },
+    {
+     "name": "sim",
+     "state": "ok",
+     "detail": "SIM OK Â· autopilot campaign 200/200 years on the canonical seed Â· idle play falls short on 39/39 Â· chronicle 28/28 boards, idle short 28/28 �",
+     "why": "13 Keepings: autopilot secures 200 years, idle falls short"
+    },
+    {
+     "name": "ue5",
+     "state": "ok",
+     "detail": "UE5 OK · L3 · UnrealEditor-TheUntimely.dll · 71.0 KB · Result: Succeeded",
+     "why": "UnrealBuildTool L3, then the receipt"
+    },
+    {
+     "name": "smoke",
+     "state": "ok",
+     "detail": "SMOKE OK · 42/42 · screens in _out/smoke/",
+     "why": "headless Chrome: self-check, every card, Keeping 1, the Hall of Keepers"
+    }
+   ],
+   "ship": [
+    {
+     "name": "preflight",
+     "state": "ok",
+     "detail": "22:29:51 exit=0",
+     "why": "versions agree, the battery is green, no byte of this cut exists yet"
+    },
+    {
+     "name": "budget",
+     "state": "ok",
+     "detail": "22:29:51 exit=0",
+     "why": "the itch zip inside 1000 files / 500 MB"
+    },
+    {
+     "name": "zips",
+     "state": "ok",
+     "detail": "22:30:22 exit=0",
+     "why": "itch + FULL + ARCHIVE_FULL, Opus in each"
+    },
+    {
+     "name": "dist",
+     "state": "ok",
+     "detail": "22:33:03 exit=0",
+     "why": "electron-builder: win-unpacked + portable"
+    },
+    {
+     "name": "portable",
+     "state": "ok",
+     "detail": "22:33:03 exit=0",
+     "why": "the portable EXE is a real PE and carries the payload"
+    },
+    {
+     "name": "asar",
+     "state": "ok",
+     "detail": "22:33:03 exit=0",
+     "why": "version, Opus, wasm, decoders, house formats"
+    },
+    {
+     "name": "depot",
+     "state": "ok",
+     "detail": "22:33:31 exit=0",
+     "why": "the win-unpacked zip, then the EXE, last of all"
+    },
+    {
+     "name": "probe",
+     "state": "ok",
+     "detail": "22:33:42 exit=0",
+     "why": "muted offline EXE, self-check, the whole campaign"
+    },
+    {
+     "name": "receipt",
+     "state": "ok",
+     "detail": "22:33:44 exit=0",
+     "why": "SHIP_RECEIPT + sha256 for each byte"
+    }
+   ],
+   "bytes": [
+    {
+     "name": "the-untimely-v0_81-itch.zip",
+     "state": "ok",
+     "detail": "198.2 MB · 22:29:56",
+     "why": "itch zip, Kind=HTML, first"
+    },
+    {
+     "name": "the-untimely-v0_81_FULL.zip",
+     "state": "ok",
+     "detail": "198.5 MB · 22:29:58",
+     "why": "FULL zip"
+    },
+    {
+     "name": "the-untimely-v0_81_ARCHIVE_FULL.zip",
+     "state": "ok",
+     "detail": "852.7 MB · 22:30:22",
+     "why": "ARCHIVE_FULL zip"
+    },
+    {
+     "name": "the-untimely-v0_81-win-unpacked.zip",
+     "state": "ok",
+     "detail": "342.3 MB · 22:33:30",
+     "why": "win-unpacked zip"
+    },
+    {
+     "name": "the-untimely-v0_81-win64.exe",
+     "state": "ok",
+     "detail": "292.5 MB · 22:33:04",
+     "why": "Windows EXE, last"
+    }
+   ],
+   "promo": [
+    {
+     "name": "title",
+     "state": "pending",
+     "detail": "absent",
+     "why": "TheUntimely_Title - ItchSize 630 x 500.jpg"
+    },
+    {
+     "name": "misc",
+     "state": "pending",
+     "detail": "0/40 frames",
+     "why": "20 stills, two sizes each"
+    },
+    {
+     "name": "store",
+     "state": "pending",
+     "detail": "0/7 frames",
+     "why": "banner, capsule, embed, header, icon, two mobile"
+    },
+    {
+     "name": "video",
+     "state": "pending",
+     "detail": "no gameplay MP4",
+     "why": "TheUntimely_Gameplay - Itch GameJolt 1280 x 720.mp4"
+    }
+   ],
+   "films": [
+    {
+     "name": "The First Pause",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The First Pause.mp4"
+    },
+    {
+     "name": "The Dropped Sigma",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The Dropped Sigma.mp4"
+    },
+    {
+     "name": "The Ink River",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The Ink River.mp4"
+    },
+    {
+     "name": "The Quiet Sky Accord",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The Quiet Sky Accord.mp4"
+    },
+    {
+     "name": "Arrival + 6 - The Yellow Receipt",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - Arrival + 6 - The Yellow Receipt.mp4"
+    },
+    {
+     "name": "Glucks Last Good Morning",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - Glucks Last Good Morning.mp4"
+    },
+    {
+     "name": "Directive 0388",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - Directive 0388.mp4"
+    }
+   ],
+   "paper": [
+    {
+     "name": "receipt",
+     "state": "ok",
+     "detail": "SHIP_RECEIPT_v0_81.md",
+     "why": "the ship owner’s sha256 for each byte"
+    },
+    {
+     "name": "verify",
+     "state": "pending",
+     "detail": "no independent report yet",
+     "why": "a second agent re-reads the bytes"
+    }
+   ],
+   "items": [],
+   "batteryDone": "BATTERY DONE 9 ok / 0 not",
+   "shipDone": "SHIP DONE v0.81 (9/9)",
+   "shipLast": "22:33:46"
+  },
+  {
+   "v": "0.85",
+   "status": "shipped",
+   "headline": "SHIP DONE v0.85 (9/9)",
+   "counts": {
+    "battery": [
+     9,
+     9
+    ],
+    "ship": [
+     9,
+     9
+    ],
+    "bytes": [
+     5,
+     5
+    ],
+    "promo": [
+     0,
+     4
+    ],
+    "films": [
+     0,
+     7
+    ],
+    "paper": [
+     2,
+     2
+    ],
+    "items": [
+     0,
+     0
+    ]
+   },
+   "failed": [],
+   "running": [],
+   "battery": [
+    {
+     "name": "parity",
+     "state": "ok",
+     "detail": "PARITY OK · 7/7 modules · 6913 cases · 31/31 exports adopted",
+     "why": "seven Wasm modules against their JS twins"
+    },
+    {
+     "name": "audit",
+     "state": "ok",
+     "detail": "AUDIT OK Â· 50 Accents / 200 years Â· 39 Keepings + 28 chronicle errands (21 episodes) Â· 77 speakers Â· 47/47 relics Â· 75 tracks Â· 114",
+     "why": "Accents, relics, the decency gate"
+    },
+    {
+     "name": "linecount",
+     "state": "ok",
+     "detail": "LINECOUNT IN TANDEM v0.85 hash 790381638581",
+     "why": "ROADMAP block and the LINE COUNT splash, same tally hash"
+    },
+    {
+     "name": "polyasset_gameplay",
+     "state": "ok",
+     "detail": "verdict in play. splash thumbs may stay.",
+     "why": "STL, QOI, DXF decoded and in play"
+    },
+    {
+     "name": "goodies",
+     "state": "ok",
+     "detail": "GOODIES OK · 6 PDFs · 73 pages · live/assets/pdf + goodies/v0.85",
+     "why": "six PDFs, download copies match the in-game copies"
+    },
+    {
+     "name": "syntax",
+     "state": "ok",
+     "detail": "40 files, 0 failing",
+     "why": "node --check on live/src, the music bar, tools/*.mjs, desktop/*.cjs"
+    },
+    {
+     "name": "sim",
+     "state": "ok",
+     "detail": "SIM OK Â· autopilot campaign 200/200 years on the canonical seed Â· idle play falls short on 39/39 Â· chronicle 28/28 boards, idle short 28/28 �",
+     "why": "13 Keepings: autopilot secures 200 years, idle falls short"
+    },
+    {
+     "name": "ue5",
+     "state": "ok",
+     "detail": "UE5 OK · L3 · UnrealEditor-TheUntimely.dll · 71.0 KB · Result: Succeeded",
+     "why": "UnrealBuildTool L3, then the receipt"
+    },
+    {
+     "name": "smoke",
+     "state": "ok",
+     "detail": "SMOKE OK · 42/42 · screens in _out/smoke/",
+     "why": "headless Chrome: self-check, every card, Keeping 1, the Hall of Keepers"
+    }
+   ],
+   "ship": [
+    {
+     "name": "preflight",
+     "state": "ok",
+     "detail": "23:58:49 exit=0",
+     "why": "versions agree, the battery is green, no byte of this cut exists yet"
+    },
+    {
+     "name": "budget",
+     "state": "ok",
+     "detail": "23:58:49 exit=0",
+     "why": "the itch zip inside 1000 files / 500 MB"
+    },
+    {
+     "name": "zips",
+     "state": "ok",
+     "detail": "23:59:45 exit=0",
+     "why": "itch + FULL + ARCHIVE_FULL, Opus in each"
+    },
+    {
+     "name": "dist",
+     "state": "ok",
+     "detail": "00:03:37 exit=0",
+     "why": "electron-builder: win-unpacked + portable"
+    },
+    {
+     "name": "portable",
+     "state": "ok",
+     "detail": "00:03:37 exit=0",
+     "why": "the portable EXE is a real PE and carries the payload"
+    },
+    {
+     "name": "asar",
+     "state": "ok",
+     "detail": "00:03:38 exit=0",
+     "why": "version, Opus, wasm, decoders, house formats"
+    },
+    {
+     "name": "depot",
+     "state": "ok",
+     "detail": "00:04:11 exit=0",
+     "why": "the win-unpacked zip, then the EXE, last of all"
+    },
+    {
+     "name": "probe",
+     "state": "ok",
+     "detail": "00:04:22 exit=0",
+     "why": "muted offline EXE, self-check, the whole campaign"
+    },
+    {
+     "name": "receipt",
+     "state": "ok",
+     "detail": "00:04:25 exit=0",
+     "why": "SHIP_RECEIPT + sha256 for each byte"
+    }
+   ],
+   "bytes": [
+    {
+     "name": "the-untimely-v0_85-itch.zip",
+     "state": "ok",
+     "detail": "199.7 MB · 23:58:54",
+     "why": "itch zip, Kind=HTML, first"
+    },
+    {
+     "name": "the-untimely-v0_85_FULL.zip",
+     "state": "ok",
+     "detail": "199.9 MB · 23:58:58",
+     "why": "FULL zip"
+    },
+    {
+     "name": "the-untimely-v0_85_ARCHIVE_FULL.zip",
+     "state": "ok",
+     "detail": "909.7 MB · 23:59:46",
+     "why": "ARCHIVE_FULL zip"
+    },
+    {
+     "name": "the-untimely-v0_85-win-unpacked.zip",
+     "state": "ok",
+     "detail": "343.7 MB · 00:04:12",
+     "why": "win-unpacked zip"
+    },
+    {
+     "name": "the-untimely-v0_85-win64.exe",
+     "state": "ok",
+     "detail": "293.9 MB · 00:03:38",
+     "why": "Windows EXE, last"
+    }
+   ],
+   "promo": [
+    {
+     "name": "title",
+     "state": "pending",
+     "detail": "absent",
+     "why": "TheUntimely_Title - ItchSize 630 x 500.jpg"
+    },
+    {
+     "name": "misc",
+     "state": "pending",
+     "detail": "0/40 frames",
+     "why": "20 stills, two sizes each"
+    },
+    {
+     "name": "store",
+     "state": "pending",
+     "detail": "0/7 frames",
+     "why": "banner, capsule, embed, header, icon, two mobile"
+    },
+    {
+     "name": "video",
+     "state": "pending",
+     "detail": "no gameplay MP4",
+     "why": "TheUntimely_Gameplay - Itch GameJolt 1280 x 720.mp4"
+    }
+   ],
+   "films": [
+    {
+     "name": "The First Pause",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The First Pause.mp4"
+    },
+    {
+     "name": "The Dropped Sigma",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The Dropped Sigma.mp4"
+    },
+    {
+     "name": "The Ink River",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The Ink River.mp4"
+    },
+    {
+     "name": "The Quiet Sky Accord",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The Quiet Sky Accord.mp4"
+    },
+    {
+     "name": "Arrival + 6 - The Yellow Receipt",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - Arrival + 6 - The Yellow Receipt.mp4"
+    },
+    {
+     "name": "Glucks Last Good Morning",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - Glucks Last Good Morning.mp4"
+    },
+    {
+     "name": "Directive 0388",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - Directive 0388.mp4"
+    }
+   ],
+   "paper": [
+    {
+     "name": "receipt",
+     "state": "ok",
+     "detail": "SHIP_RECEIPT_v0_85.md",
+     "why": "the ship owner’s sha256 for each byte"
+    },
+    {
+     "name": "verify",
+     "state": "ok",
+     "detail": "5/5 ok in swarm/reports/v085-verify.md",
+     "why": "a second agent re-reads the bytes"
+    }
+   ],
+   "items": [],
+   "batteryDone": "BATTERY DONE 9 ok / 0 not",
+   "shipDone": "SHIP DONE v0.85 (9/9)",
+   "shipLast": "00:04:26"
+  },
+  {
+   "v": "0.86",
+   "status": "shipped",
+   "headline": "SHIP DONE v0.86 (9/9)",
+   "counts": {
+    "battery": [
+     9,
+     9
+    ],
+    "ship": [
+     9,
+     9
+    ],
+    "bytes": [
+     5,
+     5
+    ],
+    "promo": [
+     0,
+     4
+    ],
+    "films": [
+     0,
+     7
+    ],
+    "paper": [
+     2,
+     2
+    ],
+    "items": [
+     0,
+     0
+    ]
+   },
+   "failed": [],
+   "running": [],
+   "battery": [
+    {
+     "name": "parity",
+     "state": "ok",
+     "detail": "PARITY OK · 7/7 modules · 6913 cases · 31/31 exports adopted",
+     "why": "seven Wasm modules against their JS twins"
+    },
+    {
+     "name": "audit",
+     "state": "ok",
+     "detail": "AUDIT OK Â· 50 Accents / 200 years Â· 39 Keepings + 28 chronicle errands (21 episodes) Â· 77 speakers Â· 47/47 relics Â· 75 tracks Â· 114",
+     "why": "Accents, relics, the decency gate"
+    },
+    {
+     "name": "linecount",
+     "state": "ok",
+     "detail": "LINECOUNT IN TANDEM v0.86 hash 238996e0fbb1",
+     "why": "ROADMAP block and the LINE COUNT splash, same tally hash"
+    },
+    {
+     "name": "polyasset_gameplay",
+     "state": "ok",
+     "detail": "verdict in play. splash thumbs may stay.",
+     "why": "STL, QOI, DXF decoded and in play"
+    },
+    {
+     "name": "syntax",
+     "state": "ok",
+     "detail": "40 files, 0 failing",
+     "why": "node --check on live/src, the music bar, tools/*.mjs, desktop/*.cjs"
+    },
+    {
+     "name": "goodies",
+     "state": "ok",
+     "detail": "GOODIES OK · 6 PDFs · 73 pages · live/assets/pdf + goodies/v0.86",
+     "why": "six PDFs, download copies match the in-game copies"
+    },
+    {
+     "name": "sim",
+     "state": "ok",
+     "detail": "SIM OK Â· autopilot campaign 200/200 years on the canonical seed Â· idle play falls short on 39/39 Â· chronicle 28/28 boards, idle short 28/28 �",
+     "why": "13 Keepings: autopilot secures 200 years, idle falls short"
+    },
+    {
+     "name": "ue5",
+     "state": "ok",
+     "detail": "UE5 OK · L3 · UnrealEditor-TheUntimely.dll · 71.0 KB · Result: Succeeded",
+     "why": "UnrealBuildTool L3, then the receipt"
+    },
+    {
+     "name": "smoke",
+     "state": "ok",
+     "detail": "SMOKE OK · 44/44 · screens in _out/smoke/",
+     "why": "headless Chrome: self-check, every card, Keeping 1, the Hall of Keepers"
+    }
+   ],
+   "ship": [
+    {
+     "name": "preflight",
+     "state": "ok",
+     "detail": "00:25:50 exit=0",
+     "why": "versions agree, the battery is green, no byte of this cut exists yet"
+    },
+    {
+     "name": "budget",
+     "state": "ok",
+     "detail": "00:25:51 exit=0",
+     "why": "the itch zip inside 1000 files / 500 MB"
+    },
+    {
+     "name": "zips",
+     "state": "ok",
+     "detail": "00:26:39 exit=0",
+     "why": "itch + FULL + ARCHIVE_FULL, Opus in each"
+    },
+    {
+     "name": "dist",
+     "state": "ok",
+     "detail": "00:30:19 exit=0",
+     "why": "electron-builder: win-unpacked + portable"
+    },
+    {
+     "name": "portable",
+     "state": "ok",
+     "detail": "00:30:19 exit=0",
+     "why": "the portable EXE is a real PE and carries the payload"
+    },
+    {
+     "name": "asar",
+     "state": "ok",
+     "detail": "00:30:19 exit=0",
+     "why": "version, Opus, wasm, decoders, house formats"
+    },
+    {
+     "name": "depot",
+     "state": "ok",
+     "detail": "00:30:52 exit=0",
+     "why": "the win-unpacked zip, then the EXE, last of all"
+    },
+    {
+     "name": "probe",
+     "state": "ok",
+     "detail": "00:31:05 exit=0",
+     "why": "muted offline EXE, self-check, the whole campaign"
+    },
+    {
+     "name": "receipt",
+     "state": "ok",
+     "detail": "00:31:08 exit=0",
+     "why": "SHIP_RECEIPT + sha256 for each byte"
+    }
+   ],
+   "bytes": [
+    {
+     "name": "the-untimely-v0_86-itch.zip",
+     "state": "ok",
+     "detail": "199.7 MB · 00:25:56",
+     "why": "itch zip, Kind=HTML, first"
+    },
+    {
+     "name": "the-untimely-v0_86_FULL.zip",
+     "state": "ok",
+     "detail": "200.0 MB · 00:25:58",
+     "why": "FULL zip"
+    },
+    {
+     "name": "the-untimely-v0_86_ARCHIVE_FULL.zip",
+     "state": "ok",
+     "detail": "965.1 MB · 00:26:38",
+     "why": "ARCHIVE_FULL zip"
+    },
+    {
+     "name": "the-untimely-v0_86-win-unpacked.zip",
+     "state": "ok",
+     "detail": "343.7 MB · 00:30:52",
+     "why": "win-unpacked zip"
+    },
+    {
+     "name": "the-untimely-v0_86-win64.exe",
+     "state": "ok",
+     "detail": "293.9 MB · 00:30:20",
+     "why": "Windows EXE, last"
+    }
+   ],
+   "promo": [
+    {
+     "name": "title",
+     "state": "pending",
+     "detail": "absent",
+     "why": "TheUntimely_Title - ItchSize 630 x 500.jpg"
+    },
+    {
+     "name": "misc",
+     "state": "pending",
+     "detail": "0/40 frames",
+     "why": "20 stills, two sizes each"
+    },
+    {
+     "name": "store",
+     "state": "pending",
+     "detail": "0/7 frames",
+     "why": "banner, capsule, embed, header, icon, two mobile"
+    },
+    {
+     "name": "video",
+     "state": "pending",
+     "detail": "no gameplay MP4",
+     "why": "TheUntimely_Gameplay - Itch GameJolt 1280 x 720.mp4"
+    }
+   ],
+   "films": [
+    {
+     "name": "The First Pause",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The First Pause.mp4"
+    },
+    {
+     "name": "The Dropped Sigma",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The Dropped Sigma.mp4"
+    },
+    {
+     "name": "The Ink River",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The Ink River.mp4"
+    },
+    {
+     "name": "The Quiet Sky Accord",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The Quiet Sky Accord.mp4"
+    },
+    {
+     "name": "Arrival + 6 - The Yellow Receipt",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - Arrival + 6 - The Yellow Receipt.mp4"
+    },
+    {
+     "name": "Glucks Last Good Morning",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - Glucks Last Good Morning.mp4"
+    },
+    {
+     "name": "Directive 0388",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - Directive 0388.mp4"
+    }
+   ],
+   "paper": [
+    {
+     "name": "receipt",
+     "state": "ok",
+     "detail": "SHIP_RECEIPT_v0_86.md",
+     "why": "the ship owner’s sha256 for each byte"
+    },
+    {
+     "name": "verify",
+     "state": "ok",
+     "detail": "5/5 ok in swarm/reports/v086-verify.md",
+     "why": "a second agent re-reads the bytes"
+    }
+   ],
+   "items": [],
+   "batteryDone": "BATTERY DONE 9 ok / 0 not",
+   "shipDone": "SHIP DONE v0.86 (9/9)",
+   "shipLast": "00:31:10"
+  },
+  {
+   "v": "0.90",
+   "status": "shipped",
+   "headline": "SHIP DONE v0.90 (9/9)",
+   "counts": {
+    "battery": [
+     8,
+     9
+    ],
+    "ship": [
+     9,
+     9
+    ],
+    "bytes": [
+     5,
+     5
+    ],
+    "promo": [
+     4,
+     4
+    ],
+    "films": [
+     7,
+     7
+    ],
+    "paper": [
+     1,
+     2
+    ],
+    "items": [
+     9,
+     28
+    ]
+   },
+   "failed": [
+    "smoke"
+   ],
+   "running": [],
+   "battery": [
+    {
+     "name": "parity",
+     "state": "ok",
+     "detail": "PARITY OK · 7/7 modules · 6913 cases · 31/31 exports adopted",
+     "why": "seven Wasm modules against their JS twins"
+    },
+    {
+     "name": "audit",
+     "state": "ok",
+     "detail": "AUDIT OK Â· 50 Accents / 200 years Â· 40 Keepings + 28 chronicle errands (21 episodes) Â· 78 speakers Â· 47/47 relics Â· 75 tracks Â· 114",
+     "why": "Accents, relics, the decency gate"
+    },
+    {
+     "name": "linecount",
+     "state": "ok",
+     "detail": "LINECOUNT IN TANDEM v0.90 hash 5f151ce993a0",
+     "why": "ROADMAP block and the LINE COUNT splash, same tally hash"
+    },
+    {
+     "name": "polyasset_gameplay",
+     "state": "ok",
+     "detail": "verdict in play. splash thumbs may stay.",
+     "why": "STL, QOI, DXF decoded and in play"
+    },
+    {
+     "name": "syntax",
+     "state": "ok",
+     "detail": "44 files, 0 failing",
+     "why": "node --check on live/src, the music bar, tools/*.mjs, desktop/*.cjs"
+    },
+    {
+     "name": "goodies",
+     "state": "ok",
+     "detail": "GOODIES OK · 6 PDFs · 74 pages · live/assets/pdf + goodies/v0.90",
+     "why": "six PDFs, download copies match the in-game copies"
+    },
+    {
+     "name": "sim",
+     "state": "ok",
+     "detail": "SIM OK Â· autopilot campaign 200/200 years on the canonical seed Â· idle play falls short on 40/40 Â· chronicle 28/28 boards, idle short 28/28 �",
+     "why": "13 Keepings: autopilot secures 200 years, idle falls short"
+    },
+    {
+     "name": "ue5",
+     "state": "ok",
+     "detail": "UE5 OK · L3 · UnrealEditor-TheUntimely.dll · 71.0 KB · Result: Succeeded",
+     "why": "UnrealBuildTool L3, then the receipt"
+    },
+    {
+     "name": "smoke",
+     "state": "fail",
+     "detail": "SMOKE FAIL · 52/53 · screens in _out/smoke/",
+     "why": "headless Chrome: self-check, every card, Keeping 1, the Hall of Keepers"
+    }
+   ],
+   "ship": [
+    {
+     "name": "preflight",
+     "state": "ok",
+     "detail": "04:32:53 exit=0",
+     "why": "versions agree, the battery is green, no byte of this cut exists yet"
+    },
+    {
+     "name": "budget",
+     "state": "ok",
+     "detail": "04:32:53 already done",
+     "why": "the itch zip inside 1000 files / 500 MB"
+    },
+    {
+     "name": "zips",
+     "state": "ok",
+     "detail": "04:32:53 already done",
+     "why": "itch + FULL + ARCHIVE_FULL, Opus in each"
+    },
+    {
+     "name": "dist",
+     "state": "ok",
+     "detail": "04:35:58 exit=0",
+     "why": "electron-builder: win-unpacked + portable"
+    },
+    {
+     "name": "portable",
+     "state": "ok",
+     "detail": "04:35:59 exit=0",
+     "why": "the portable EXE is a real PE and carries the payload"
+    },
+    {
+     "name": "asar",
+     "state": "ok",
+     "detail": "04:35:59 exit=0",
+     "why": "version, Opus, wasm, decoders, house formats"
+    },
+    {
+     "name": "depot",
+     "state": "ok",
+     "detail": "04:36:27 exit=0",
+     "why": "the win-unpacked zip, then the EXE, last of all"
+    },
+    {
+     "name": "probe",
+     "state": "ok",
+     "detail": "04:36:40 exit=0",
+     "why": "muted offline EXE, self-check, the whole campaign"
+    },
+    {
+     "name": "receipt",
+     "state": "ok",
+     "detail": "04:36:46 exit=0",
+     "why": "SHIP_RECEIPT + sha256 for each byte"
+    }
+   ],
+   "bytes": [
+    {
+     "name": "the-untimely-v0_90-itch.zip",
+     "state": "ok",
+     "detail": "207.3 MB · 04:29:32",
+     "why": "itch zip, Kind=HTML, first"
+    },
+    {
+     "name": "the-untimely-v0_90_FULL.zip",
+     "state": "ok",
+     "detail": "207.6 MB · 04:29:36",
+     "why": "FULL zip"
+    },
+    {
+     "name": "the-untimely-v0_90_ARCHIVE_FULL.zip",
+     "state": "ok",
+     "detail": "1107.5 MB · 04:30:20",
+     "why": "ARCHIVE_FULL zip"
+    },
+    {
+     "name": "the-untimely-v0_90-win-unpacked.zip",
+     "state": "ok",
+     "detail": "351.4 MB · 04:36:28",
+     "why": "win-unpacked zip"
+    },
+    {
+     "name": "the-untimely-v0_90-win64.exe",
+     "state": "ok",
+     "detail": "301.5 MB · 04:36:00",
+     "why": "Windows EXE, last"
+    }
+   ],
+   "promo": [
+    {
+     "name": "title",
+     "state": "ok",
+     "detail": "630 x 500",
+     "why": "TheUntimely_Title - ItchSize 630 x 500.jpg"
+    },
+    {
+     "name": "misc",
+     "state": "ok",
+     "detail": "40/40 frames",
+     "why": "20 stills, two sizes each"
+    },
+    {
+     "name": "store",
+     "state": "ok",
+     "detail": "7/7 frames",
+     "why": "banner, capsule, embed, header, icon, two mobile"
+    },
+    {
+     "name": "video",
+     "state": "ok",
+     "detail": "1280 x 720 MP4",
+     "why": "TheUntimely_Gameplay - Itch GameJolt 1280 x 720.mp4"
+    }
+   ],
+   "films": [
+    {
+     "name": "The First Pause",
+     "state": "ok",
+     "detail": "1.5 MB · 03:58:22",
+     "why": "Historical File - The First Pause.mp4"
+    },
+    {
+     "name": "The Dropped Sigma",
+     "state": "ok",
+     "detail": "1.5 MB · 03:58:28",
+     "why": "Historical File - The Dropped Sigma.mp4"
+    },
+    {
+     "name": "The Ink River",
+     "state": "ok",
+     "detail": "1.5 MB · 03:58:34",
+     "why": "Historical File - The Ink River.mp4"
+    },
+    {
+     "name": "The Quiet Sky Accord",
+     "state": "ok",
+     "detail": "1.5 MB · 03:58:40",
+     "why": "Historical File - The Quiet Sky Accord.mp4"
+    },
+    {
+     "name": "Arrival + 6 - The Yellow Receipt",
+     "state": "ok",
+     "detail": "1.7 MB · 03:59:18",
+     "why": "Historical File - Arrival + 6 - The Yellow Receipt.mp4"
+    },
+    {
+     "name": "Glucks Last Good Morning",
+     "state": "ok",
+     "detail": "1.5 MB · 03:58:46",
+     "why": "Historical File - Glucks Last Good Morning.mp4"
+    },
+    {
+     "name": "Directive 0388",
+     "state": "ok",
+     "detail": "1.6 MB · 03:58:52",
+     "why": "Historical File - Directive 0388.mp4"
+    }
+   ],
+   "paper": [
+    {
+     "name": "receipt",
+     "state": "ok",
+     "detail": "SHIP_RECEIPT_v0_90.md",
+     "why": "the ship owner’s sha256 for each byte"
+    },
+    {
+     "name": "verify",
+     "state": "pending",
+     "detail": "no independent report yet",
+     "why": "a second agent re-reads the bytes"
+    }
+   ],
+   "items": [
+    {
+     "id": "claude-m1-openai-review",
+     "text": "Verdicts filed in swarm/reports/openai-tiles-review-claude.md",
+     "state": "done",
+     "by": "claude",
+     "at": "2026-12-09T11:02:37.521Z"
+    },
+    {
+     "id": "claude-m2-cast-map",
+     "text": "Distinct Near/Males cast map for every female/male key",
+     "state": "todo",
+     "by": "claude",
+     "at": "2026-12-09T10:19:03.010Z"
+    },
+    {
+     "id": "claude-m3-atlas-candidate",
+     "text": "Candidate portrait crops/contact sheets/WebP in staging3",
+     "state": "todo",
+     "by": "claude",
+     "at": "2026-12-09T10:19:03.257Z"
+    },
+    {
+     "id": "claude-m4-era-plates",
+     "text": "Nine episode plates are in live and on the side panel",
+     "state": "done",
+     "by": "claude",
+     "at": "2026-12-09T11:14:40.998Z"
+    },
+    {
+     "id": "cursor-four-lane-monitor",
+     "text": "Widen active monitoring artifact from 3 to 4 LLM lanes",
+     "state": "doing",
+     "by": "cursor",
+     "at": "2026-12-09T10:19:03.616Z"
+    },
+    {
+     "id": "gemini-gaze-strips",
+     "text": "Three gaze strips staged: nottingham, observatory, core",
+     "state": "done",
+     "by": "gemini",
+     "at": "2026-12-09T11:02:37.521Z"
+    },
+    {
+     "id": "gemini-claudia-audio-chains",
+     "text": "74-clip stress inventory and word-exact chains in GAZE-ARC.md",
+     "state": "done",
+     "by": "gemini",
+     "at": "2026-12-09T11:02:37.521Z"
+    },
+    {
+     "id": "claude-cheat-qa",
+     "text": "Landed run: 13 ok, then the page crashed before Shift+G, Shift+E, and the initials row",
+     "state": "doing",
+     "by": "claude",
+     "at": "2026-12-09T11:14:40.998Z"
+    },
+    {
+     "id": "cursor-cheat-canon-review",
+     "text": "Cheat matrix + audio exactness + Sara-absence review",
+     "state": "doing",
+     "by": "cursor",
+     "at": "2026-12-09T10:32:09.758Z"
+    },
+    {
+     "id": "muse-cheats-visual-landing",
+     "text": "In live: Shift+U/K/D/G/E, three gaze scenes, portrait atlas on the board and the cards",
+     "state": "done",
+     "by": "muse",
+     "at": "2026-12-09T11:14:03.093Z"
+    },
+    {
+     "id": "gemini-sara-tiles",
+     "text": "37 Sara cells indexed in staging2/sara-tiles",
+     "state": "done",
+     "by": "gemini",
+     "at": "2026-12-09T11:02:37.521Z"
+    },
+    {
+     "id": "claude-sara-mystery",
+     "text": "Sara visual verdicts + anonymous plot lattice + future reveal spec",
+     "state": "doing",
+     "by": "claude",
+     "at": "2026-12-09T10:41:07.475Z"
+    },
+    {
+     "id": "cursor-sara-licence-guard",
+     "text": "Sara basis hash/permission hold + Belated-silence audit",
+     "state": "doing",
+     "by": "cursor",
+     "at": "2026-12-09T10:41:07.839Z"
+    },
+    {
+     "id": "muse-anonymous-nemesis-traces",
+     "text": "Eight unsigned blank-receipt lines are in the Keeping text",
+     "state": "done",
+     "by": "muse",
+     "at": "2026-12-09T11:14:03.093Z"
+    },
+    {
+     "id": "sara-placement",
+     "text": "SHIP GATE: Sara is in 0.90 fully. Own portrait, historical glimpses, continuous in the Core boss fight. Not in live yet.",
+     "state": "doing",
+     "by": "cursor",
+     "at": "2026-12-09T11:04:17.322Z"
+    },
+    {
+     "id": "muse-endgame-war",
+     "text": "k40 THE WAR OF THE COPIES is in live, with victory and credits. Sara is not in it.",
+     "state": "done",
+     "by": "muse",
+     "at": "2026-12-09T11:14:03.093Z"
+    },
+    {
+     "id": "gemini-war-visuals",
+     "text": "war-endgame-3x2.jpg staged in staging2/war-visuals",
+     "state": "done",
+     "by": "gemini",
+     "at": "2026-12-09T11:02:37.521Z"
+    },
+    {
+     "id": "claude-war-qa",
+     "text": "Ran 6 ok / 1 not. The not is Keeping 13, whose ordinary ending also rolls credits",
+     "state": "doing",
+     "by": "claude",
+     "at": "2026-12-09T11:14:40.998Z"
+    },
+    {
+     "id": "muse-sara-full-landing",
+     "text": "House-original Sara fully in 0.90: portrait, early traces, dialogue, war, victory, credits",
+     "state": "doing",
+     "by": "muse",
+     "at": "2026-12-09T11:07:11.600Z"
+    },
+    {
+     "id": "sara-inversion-writing",
+     "text": "Sara as Claudia's inversion; Mab/Bavmorda tilt without franchise material",
+     "state": "doing",
+     "by": "muse",
+     "at": "2026-12-09T11:12:07.777Z"
+    },
+    {
+     "id": "polyasset-voiceblend",
+     "text": "Find or build PolyAsset two-voice timbral blend; black-box oracle separate",
+     "state": "doing",
+     "by": "gemini",
+     "at": "2026-12-09T11:13:33.970Z"
+    },
+    {
+     "id": "claude-voiceblend-oracle",
+     "text": "Blind black-box voiceblend validator + 200-generation variance gate",
+     "state": "doing",
+     "by": "claude",
+     "at": "2026-12-09T11:13:34.468Z"
+    },
+    {
+     "id": "sara-voice-corpus",
+     "text": "Sara original voice corpus at Claudia scale from verified PD/house sources",
+     "state": "doing",
+     "by": "muse",
+     "at": "2026-12-09T11:13:34.878Z"
+    },
+    {
+     "id": "freebuff-orientation",
+     "text": "Orientation map from AGENTS/HANDOFF/STORY/board with stale claims named",
+     "state": "doing",
+     "by": "freebuff",
+     "at": "2026-12-09T11:21:24.276Z"
+    },
+    {
+     "id": "freebuff-media-gates",
+     "text": "Promo 4/4 + Historical Files 7/7 itemized inventory and regeneration map",
+     "state": "todo",
+     "by": "freebuff",
+     "at": "2026-12-09T11:21:25.355Z"
+    },
+    {
+     "id": "freebuff-sara-voice-accounting",
+     "text": "Independent Claudia-scale count and equal Sara voice budget",
+     "state": "todo",
+     "by": "freebuff",
+     "at": "2026-12-09T11:21:26.446Z"
+    },
+    {
+     "id": "freebuff-release-probe",
+     "text": "Staged read-only itemized 0.90 release probe",
+     "state": "todo",
+     "by": "freebuff",
+     "at": "2026-12-09T11:21:27.370Z"
+    },
+    {
+     "id": "cursor-five-lane-monitor",
+     "text": "Widen active monitoring artifact from 4 to 5 lanes for Freebuff",
+     "state": "doing",
+     "by": "cursor",
+     "at": "2026-12-09T11:21:29.597Z"
+    }
+   ],
+   "batteryDone": "BATTERY DONE 8 ok / 1 not",
+   "shipDone": "SHIP DONE v0.90 (9/9)",
+   "shipLast": "04:36:48"
+  },
+  {
+   "v": "0.91",
+   "status": "shipped",
+   "headline": "SHIP DONE v0.91 (9/9)",
+   "counts": {
+    "battery": [
+     8,
+     9
+    ],
+    "ship": [
+     9,
+     9
+    ],
+    "bytes": [
+     5,
+     5
+    ],
+    "promo": [
+     4,
+     4
+    ],
+    "films": [
+     7,
+     7
+    ],
+    "paper": [
+     1,
+     2
+    ],
+    "items": [
+     0,
+     0
+    ]
+   },
+   "failed": [
+    "smoke"
+   ],
+   "running": [],
+   "battery": [
+    {
+     "name": "parity",
+     "state": "ok",
+     "detail": "PARITY OK · 7/7 modules · 6913 cases · 31/31 exports adopted",
+     "why": "seven Wasm modules against their JS twins"
+    },
+    {
+     "name": "audit",
+     "state": "ok",
+     "detail": "AUDIT OK Â· 50 Accents / 200 years Â· 40 Keepings + 28 chronicle errands (21 episodes) Â· 78 speakers Â· 47/47 relics Â· 75 tracks Â· 114",
+     "why": "Accents, relics, the decency gate"
+    },
+    {
+     "name": "linecount",
+     "state": "ok",
+     "detail": "LINECOUNT IN TANDEM v0.91 hash 71cf11fcc370",
+     "why": "ROADMAP block and the LINE COUNT splash, same tally hash"
+    },
+    {
+     "name": "polyasset_gameplay",
+     "state": "ok",
+     "detail": "verdict in play. splash thumbs may stay.",
+     "why": "STL, QOI, DXF decoded and in play"
+    },
+    {
+     "name": "syntax",
+     "state": "ok",
+     "detail": "44 files, 0 failing",
+     "why": "node --check on live/src, the music bar, tools/*.mjs, desktop/*.cjs"
+    },
+    {
+     "name": "goodies",
+     "state": "ok",
+     "detail": "GOODIES OK · 6 PDFs · 74 pages · live/assets/pdf + goodies/v0.91",
+     "why": "six PDFs, download copies match the in-game copies"
+    },
+    {
+     "name": "sim",
+     "state": "ok",
+     "detail": "SIM OK Â· autopilot campaign 200/200 years on the canonical seed Â· idle play falls short on 40/40 Â· chronicle 28/28 boards, idle short 28/28 �",
+     "why": "13 Keepings: autopilot secures 200 years, idle falls short"
+    },
+    {
+     "name": "ue5",
+     "state": "ok",
+     "detail": "UE5 OK · L3 · UnrealEditor-TheUntimely.dll · 71.0 KB · Result: Succeeded",
+     "why": "UnrealBuildTool L3, then the receipt"
+    },
+    {
+     "name": "smoke",
+     "state": "fail",
+     "detail": "SMOKE FAIL · 52/53 · screens in _out/smoke/",
+     "why": "headless Chrome: self-check, every card, Keeping 1, the Hall of Keepers"
+    }
+   ],
+   "ship": [
+    {
+     "name": "preflight",
+     "state": "ok",
+     "detail": "05:28:06 exit=0",
+     "why": "versions agree, the battery is green, no byte of this cut exists yet"
+    },
+    {
+     "name": "budget",
+     "state": "ok",
+     "detail": "05:28:07 exit=0",
+     "why": "the itch zip inside 1000 files / 500 MB"
+    },
+    {
+     "name": "zips",
+     "state": "ok",
+     "detail": "05:29:08 exit=0",
+     "why": "itch + FULL + ARCHIVE_FULL, Opus in each"
+    },
+    {
+     "name": "dist",
+     "state": "ok",
+     "detail": "05:32:38 exit=0",
+     "why": "electron-builder: win-unpacked + portable"
+    },
+    {
+     "name": "portable",
+     "state": "ok",
+     "detail": "05:32:39 exit=0",
+     "why": "the portable EXE is a real PE and carries the payload"
+    },
+    {
+     "name": "asar",
+     "state": "ok",
+     "detail": "05:32:39 exit=0",
+     "why": "version, Opus, wasm, decoders, house formats"
+    },
+    {
+     "name": "depot",
+     "state": "ok",
+     "detail": "05:33:13 exit=0",
+     "why": "the win-unpacked zip, then the EXE, last of all"
+    },
+    {
+     "name": "probe",
+     "state": "ok",
+     "detail": "05:33:31 exit=0",
+     "why": "muted offline EXE, self-check, the whole campaign"
+    },
+    {
+     "name": "receipt",
+     "state": "ok",
+     "detail": "05:33:34 exit=0",
+     "why": "SHIP_RECEIPT + sha256 for each byte"
+    }
+   ],
+   "bytes": [
+    {
+     "name": "the-untimely-v0_91-itch.zip",
+     "state": "ok",
+     "detail": "209.2 MB · 05:28:12",
+     "why": "itch zip, Kind=HTML, first"
+    },
+    {
+     "name": "the-untimely-v0_91_FULL.zip",
+     "state": "ok",
+     "detail": "209.5 MB · 05:28:16",
+     "why": "FULL zip"
+    },
+    {
+     "name": "the-untimely-v0_91_ARCHIVE_FULL.zip",
+     "state": "ok",
+     "detail": "1241.7 MB · 05:29:08",
+     "why": "ARCHIVE_FULL zip"
+    },
+    {
+     "name": "the-untimely-v0_91-win-unpacked.zip",
+     "state": "ok",
+     "detail": "353.2 MB · 05:33:14",
+     "why": "win-unpacked zip"
+    },
+    {
+     "name": "the-untimely-v0_91-win64.exe",
+     "state": "ok",
+     "detail": "303.4 MB · 05:32:40",
+     "why": "Windows EXE, last"
+    }
+   ],
+   "promo": [
+    {
+     "name": "title",
+     "state": "ok",
+     "detail": "630 x 500",
+     "why": "TheUntimely_Title - ItchSize 630 x 500.jpg"
+    },
+    {
+     "name": "misc",
+     "state": "ok",
+     "detail": "40/40 frames",
+     "why": "20 stills, two sizes each"
+    },
+    {
+     "name": "store",
+     "state": "ok",
+     "detail": "7/7 frames",
+     "why": "banner, capsule, embed, header, icon, two mobile"
+    },
+    {
+     "name": "video",
+     "state": "ok",
+     "detail": "1280 x 720 MP4",
+     "why": "TheUntimely_Gameplay - Itch GameJolt 1280 x 720.mp4"
+    }
+   ],
+   "films": [
+    {
+     "name": "The First Pause",
+     "state": "ok",
+     "detail": "1.5 MB · 05:09:32",
+     "why": "Historical File - The First Pause.mp4"
+    },
+    {
+     "name": "The Dropped Sigma",
+     "state": "ok",
+     "detail": "1.5 MB · 05:09:36",
+     "why": "Historical File - The Dropped Sigma.mp4"
+    },
+    {
+     "name": "The Ink River",
+     "state": "ok",
+     "detail": "1.5 MB · 05:09:42",
+     "why": "Historical File - The Ink River.mp4"
+    },
+    {
+     "name": "The Quiet Sky Accord",
+     "state": "ok",
+     "detail": "1.5 MB · 05:09:46",
+     "why": "Historical File - The Quiet Sky Accord.mp4"
+    },
+    {
+     "name": "Arrival + 6 - The Yellow Receipt",
+     "state": "ok",
+     "detail": "1.7 MB · 05:10:04",
+     "why": "Historical File - Arrival + 6 - The Yellow Receipt.mp4"
+    },
+    {
+     "name": "Glucks Last Good Morning",
+     "state": "ok",
+     "detail": "1.5 MB · 05:09:52",
+     "why": "Historical File - Glucks Last Good Morning.mp4"
+    },
+    {
+     "name": "Directive 0388",
+     "state": "ok",
+     "detail": "1.6 MB · 05:09:58",
+     "why": "Historical File - Directive 0388.mp4"
+    }
+   ],
+   "paper": [
+    {
+     "name": "receipt",
+     "state": "ok",
+     "detail": "SHIP_RECEIPT_v0_91.md",
+     "why": "the ship owner’s sha256 for each byte"
+    },
+    {
+     "name": "verify",
+     "state": "pending",
+     "detail": "no independent report yet",
+     "why": "a second agent re-reads the bytes"
+    }
+   ],
+   "items": [],
+   "batteryDone": "BATTERY DONE 8 ok / 1 not",
+   "shipDone": "SHIP DONE v0.91 (9/9)",
+   "shipLast": "05:33:36"
+  },
+  {
+   "v": "0.95",
+   "status": "shipped",
+   "headline": "SHIP DONE v0.95 (9/9)",
+   "counts": {
+    "battery": [
+     9,
+     9
+    ],
+    "ship": [
+     9,
+     9
+    ],
+    "bytes": [
+     5,
+     5
+    ],
+    "promo": [
+     4,
+     4
+    ],
+    "films": [
+     7,
+     7
+    ],
+    "paper": [
+     2,
+     2
+    ],
+    "items": [
+     0,
+     0
+    ]
+   },
+   "failed": [],
+   "running": [],
+   "battery": [
+    {
+     "name": "parity",
+     "state": "ok",
+     "detail": "PARITY OK · 7/7 modules · 6913 cases · 31/31 exports adopted",
+     "why": "seven Wasm modules against their JS twins"
+    },
+    {
+     "name": "audit",
+     "state": "ok",
+     "detail": "AUDIT OK Â· 50 Accents / 200 years Â· 43 Keepings + 28 chronicle errands (21 episodes) Â· 78 speakers Â· 47/47 relics Â· 75 tracks Â· 114",
+     "why": "Accents, relics, the decency gate"
+    },
+    {
+     "name": "linecount",
+     "state": "ok",
+     "detail": "LINECOUNT IN TANDEM v0.95 hash 6e970537317a",
+     "why": "ROADMAP block and the LINE COUNT splash, same tally hash"
+    },
+    {
+     "name": "polyasset_gameplay",
+     "state": "ok",
+     "detail": "verdict in play. splash thumbs may stay.",
+     "why": "STL, QOI, DXF decoded and in play"
+    },
+    {
+     "name": "syntax",
+     "state": "ok",
+     "detail": "44 files, 0 failing",
+     "why": "node --check on live/src, the music bar, tools/*.mjs, desktop/*.cjs"
+    },
+    {
+     "name": "goodies",
+     "state": "ok",
+     "detail": "GOODIES OK · 6 PDFs · 77 pages · live/assets/pdf + goodies/v0.95",
+     "why": "six PDFs, download copies match the in-game copies"
+    },
+    {
+     "name": "sim",
+     "state": "ok",
+     "detail": "SIM OK Â· autopilot campaign 200/200 years on the canonical seed Â· idle play falls short on 43/43 Â· chronicle 28/28 boards, idle short 28/28 �",
+     "why": "13 Keepings: autopilot secures 200 years, idle falls short"
+    },
+    {
+     "name": "ue5",
+     "state": "ok",
+     "detail": "UE5 OK · L3 · UnrealEditor-TheUntimely.dll · 71.0 KB · Result: Succeeded",
+     "why": "UnrealBuildTool L3, then the receipt"
+    },
+    {
+     "name": "smoke",
+     "state": "ok",
+     "detail": "SMOKE OK · 55/55 · screens in _out/smoke/",
+     "why": "headless Chrome: self-check, every card, Keeping 1, the Hall of Keepers"
+    }
+   ],
+   "ship": [
+    {
+     "name": "preflight",
+     "state": "ok",
+     "detail": "10:54:44 exit=0",
+     "why": "versions agree, the battery is green, no byte of this cut exists yet"
+    },
+    {
+     "name": "budget",
+     "state": "ok",
+     "detail": "10:54:45 exit=0",
+     "why": "the itch zip inside 1000 files / 500 MB"
+    },
+    {
+     "name": "zips",
+     "state": "ok",
+     "detail": "10:55:54 exit=0",
+     "why": "itch + FULL + ARCHIVE_FULL, Opus in each"
+    },
+    {
+     "name": "dist",
+     "state": "ok",
+     "detail": "10:59:07 exit=0",
+     "why": "electron-builder: win-unpacked + portable"
+    },
+    {
+     "name": "portable",
+     "state": "ok",
+     "detail": "10:59:07 exit=0",
+     "why": "the portable EXE is a real PE and carries the payload"
+    },
+    {
+     "name": "asar",
+     "state": "ok",
+     "detail": "10:59:07 exit=0",
+     "why": "version, Opus, wasm, decoders, house formats"
+    },
+    {
+     "name": "depot",
+     "state": "ok",
+     "detail": "10:59:34 exit=0",
+     "why": "the win-unpacked zip, then the EXE, last of all"
+    },
+    {
+     "name": "probe",
+     "state": "ok",
+     "detail": "10:59:48 exit=0",
+     "why": "muted offline EXE, self-check, the whole campaign"
+    },
+    {
+     "name": "receipt",
+     "state": "ok",
+     "detail": "10:59:50 exit=0",
+     "why": "SHIP_RECEIPT + sha256 for each byte"
+    }
+   ],
+   "bytes": [
+    {
+     "name": "the-untimely-v0_95-itch.zip",
+     "state": "ok",
+     "detail": "215.8 MB · 10:54:50",
+     "why": "itch zip, Kind=HTML, first"
+    },
+    {
+     "name": "the-untimely-v0_95_FULL.zip",
+     "state": "ok",
+     "detail": "216.2 MB · 10:54:56",
+     "why": "FULL zip"
+    },
+    {
+     "name": "the-untimely-v0_95_ARCHIVE_FULL.zip",
+     "state": "ok",
+     "detail": "1307.8 MB · 10:55:54",
+     "why": "ARCHIVE_FULL zip"
+    },
+    {
+     "name": "the-untimely-v0_95-win-unpacked.zip",
+     "state": "ok",
+     "detail": "359.9 MB · 10:59:34",
+     "why": "win-unpacked zip"
+    },
+    {
+     "name": "the-untimely-v0_95-win64.exe",
+     "state": "ok",
+     "detail": "310.0 MB · 10:59:08",
+     "why": "Windows EXE, last"
+    }
+   ],
+   "promo": [
+    {
+     "name": "title",
+     "state": "ok",
+     "detail": "630 x 500",
+     "why": "TheUntimely_Title - ItchSize 630 x 500.jpg"
+    },
+    {
+     "name": "misc",
+     "state": "ok",
+     "detail": "40/40 frames",
+     "why": "20 stills, two sizes each"
+    },
+    {
+     "name": "store",
+     "state": "ok",
+     "detail": "7/7 frames",
+     "why": "banner, capsule, embed, header, icon, two mobile"
+    },
+    {
+     "name": "video",
+     "state": "ok",
+     "detail": "1280 x 720 MP4",
+     "why": "TheUntimely_Gameplay - Itch GameJolt 1280 x 720.mp4"
+    }
+   ],
+   "films": [
+    {
+     "name": "The First Pause",
+     "state": "ok",
+     "detail": "1.5 MB · 11:02:02",
+     "why": "Historical File - The First Pause.mp4"
+    },
+    {
+     "name": "The Dropped Sigma",
+     "state": "ok",
+     "detail": "1.5 MB · 11:02:10",
+     "why": "Historical File - The Dropped Sigma.mp4"
+    },
+    {
+     "name": "The Ink River",
+     "state": "ok",
+     "detail": "1.5 MB · 11:02:16",
+     "why": "Historical File - The Ink River.mp4"
+    },
+    {
+     "name": "The Quiet Sky Accord",
+     "state": "ok",
+     "detail": "1.5 MB · 11:02:22",
+     "why": "Historical File - The Quiet Sky Accord.mp4"
+    },
+    {
+     "name": "Arrival + 6 - The Yellow Receipt",
+     "state": "ok",
+     "detail": "1.7 MB · 11:11:54",
+     "why": "Historical File - Arrival + 6 - The Yellow Receipt.mp4"
+    },
+    {
+     "name": "Glucks Last Good Morning",
+     "state": "ok",
+     "detail": "1.5 MB · 11:02:28",
+     "why": "Historical File - Glucks Last Good Morning.mp4"
+    },
+    {
+     "name": "Directive 0388",
+     "state": "ok",
+     "detail": "1.6 MB · 11:02:34",
+     "why": "Historical File - Directive 0388.mp4"
+    }
+   ],
+   "paper": [
+    {
+     "name": "receipt",
+     "state": "ok",
+     "detail": "SHIP_RECEIPT_v0_95.md",
+     "why": "the ship owner’s sha256 for each byte"
+    },
+    {
+     "name": "verify",
+     "state": "ok",
+     "detail": "5/5 ok in swarm/reports/v095-verify.md",
+     "why": "a second agent re-reads the bytes"
+    }
+   ],
+   "items": [],
+   "batteryDone": "BATTERY DONE 9 ok / 0 not",
+   "shipDone": "SHIP DONE v0.95 (9/9)",
+   "shipLast": "10:59:52"
+  },
+  {
+   "v": "1.00",
+   "status": "shipped",
+   "headline": "SHIP DONE v1.00 (9/9)",
+   "counts": {
+    "battery": [
+     8,
+     9
+    ],
+    "ship": [
+     9,
+     9
+    ],
+    "bytes": [
+     5,
+     5
+    ],
+    "promo": [
+     0,
+     4
+    ],
+    "films": [
+     0,
+     7
+    ],
+    "paper": [
+     1,
+     2
+    ],
+    "items": [
+     1,
+     14
+    ]
+   },
+   "failed": [
+    "smoke"
+   ],
+   "running": [],
+   "battery": [
+    {
+     "name": "parity",
+     "state": "ok",
+     "detail": "PARITY OK · 7/7 modules · 6913 cases · 31/31 exports adopted",
+     "why": "seven Wasm modules against their JS twins"
+    },
+    {
+     "name": "audit",
+     "state": "ok",
+     "detail": "AUDIT OK Â· 50 Accents / 200 years Â· 43 Keepings + 34 chronicle errands (21 episodes) Â· 78 speakers Â· 47/47 relics Â· 75 tracks Â· 114",
+     "why": "Accents, relics, the decency gate"
+    },
+    {
+     "name": "linecount",
+     "state": "ok",
+     "detail": "LINECOUNT IN TANDEM v1.00 hash f131463c6aa3",
+     "why": "ROADMAP block and the LINE COUNT splash, same tally hash"
+    },
+    {
+     "name": "polyasset_gameplay",
+     "state": "ok",
+     "detail": "verdict in play. splash thumbs may stay.",
+     "why": "STL, QOI, DXF decoded and in play"
+    },
+    {
+     "name": "goodies",
+     "state": "ok",
+     "detail": "GOODIES OK · 6 PDFs · 77 pages · live/assets/pdf + goodies/v1.00",
+     "why": "six PDFs, download copies match the in-game copies"
+    },
+    {
+     "name": "syntax",
+     "state": "ok",
+     "detail": "44 files, 0 failing",
+     "why": "node --check on live/src, the music bar, tools/*.mjs, desktop/*.cjs"
+    },
+    {
+     "name": "sim",
+     "state": "ok",
+     "detail": "SIM OK Â· autopilot campaign 200/200 years on the canonical seed Â· idle play falls short on 43/43 Â· chronicle 34/34 boards, idle short 34/34 �",
+     "why": "13 Keepings: autopilot secures 200 years, idle falls short"
+    },
+    {
+     "name": "ue5",
+     "state": "ok",
+     "detail": "UE5 OK · L3 · UnrealEditor-TheUntimely.dll · 71.0 KB · Result: Succeeded",
+     "why": "UnrealBuildTool L3, then the receipt"
+    },
+    {
+     "name": "smoke",
+     "state": "fail",
+     "detail": "SMOKE FAIL · 52/55 · screens in _out/smoke/",
+     "why": "headless Chrome: self-check, every card, Keeping 1, the Hall of Keepers"
+    }
+   ],
+   "ship": [
+    {
+     "name": "preflight",
+     "state": "ok",
+     "detail": "12:20:17 exit=0",
+     "why": "versions agree, the battery is green, no byte of this cut exists yet"
+    },
+    {
+     "name": "budget",
+     "state": "ok",
+     "detail": "12:20:18 exit=0",
+     "why": "the itch zip inside 1000 files / 500 MB"
+    },
+    {
+     "name": "zips",
+     "state": "ok",
+     "detail": "12:21:33 exit=0",
+     "why": "itch + FULL + ARCHIVE_FULL, Opus in each"
+    },
+    {
+     "name": "dist",
+     "state": "ok",
+     "detail": "12:24:39 exit=0",
+     "why": "electron-builder: win-unpacked + portable"
+    },
+    {
+     "name": "portable",
+     "state": "ok",
+     "detail": "12:24:39 exit=0",
+     "why": "the portable EXE is a real PE and carries the payload"
+    },
+    {
+     "name": "asar",
+     "state": "ok",
+     "detail": "12:24:39 exit=0",
+     "why": "version, Opus, wasm, decoders, house formats"
+    },
+    {
+     "name": "depot",
+     "state": "ok",
+     "detail": "12:25:08 exit=0",
+     "why": "the win-unpacked zip, then the EXE, last of all"
+    },
+    {
+     "name": "probe",
+     "state": "ok",
+     "detail": "12:25:23 exit=0",
+     "why": "muted offline EXE, self-check, the whole campaign"
+    },
+    {
+     "name": "receipt",
+     "state": "ok",
+     "detail": "12:25:26 exit=0",
+     "why": "SHIP_RECEIPT + sha256 for each byte"
+    }
+   ],
+   "bytes": [
+    {
+     "name": "the-untimely-v1_00-itch.zip",
+     "state": "ok",
+     "detail": "221.8 MB · 12:20:22",
+     "why": "itch zip, Kind=HTML, first"
+    },
+    {
+     "name": "the-untimely-v1_00_FULL.zip",
+     "state": "ok",
+     "detail": "222.1 MB · 12:20:26",
+     "why": "FULL zip"
+    },
+    {
+     "name": "the-untimely-v1_00_ARCHIVE_FULL.zip",
+     "state": "ok",
+     "detail": "1457.7 MB · 12:21:32",
+     "why": "ARCHIVE_FULL zip"
+    },
+    {
+     "name": "the-untimely-v1_00-win-unpacked.zip",
+     "state": "ok",
+     "detail": "365.8 MB · 12:25:08",
+     "why": "win-unpacked zip"
+    },
+    {
+     "name": "the-untimely-v1_00-win64.exe",
+     "state": "ok",
+     "detail": "315.8 MB · 12:24:40",
+     "why": "Windows EXE, last"
+    }
+   ],
+   "promo": [
+    {
+     "name": "title",
+     "state": "pending",
+     "detail": "absent",
+     "why": "TheUntimely_Title - ItchSize 630 x 500.jpg"
+    },
+    {
+     "name": "misc",
+     "state": "pending",
+     "detail": "0/40 frames",
+     "why": "20 stills, two sizes each"
+    },
+    {
+     "name": "store",
+     "state": "pending",
+     "detail": "0/7 frames",
+     "why": "banner, capsule, embed, header, icon, two mobile"
+    },
+    {
+     "name": "video",
+     "state": "pending",
+     "detail": "no gameplay MP4",
+     "why": "TheUntimely_Gameplay - Itch GameJolt 1280 x 720.mp4"
+    }
+   ],
+   "films": [
+    {
+     "name": "The First Pause",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The First Pause.mp4"
+    },
+    {
+     "name": "The Dropped Sigma",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The Dropped Sigma.mp4"
+    },
+    {
+     "name": "The Ink River",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The Ink River.mp4"
+    },
+    {
+     "name": "The Quiet Sky Accord",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The Quiet Sky Accord.mp4"
+    },
+    {
+     "name": "Arrival + 6 - The Yellow Receipt",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - Arrival + 6 - The Yellow Receipt.mp4"
+    },
+    {
+     "name": "Glucks Last Good Morning",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - Glucks Last Good Morning.mp4"
+    },
+    {
+     "name": "Directive 0388",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - Directive 0388.mp4"
+    }
+   ],
+   "paper": [
+    {
+     "name": "receipt",
+     "state": "ok",
+     "detail": "SHIP_RECEIPT_v1_00.md",
+     "why": "the ship owner’s sha256 for each byte"
+    },
+    {
+     "name": "verify",
+     "state": "pending",
+     "detail": "no independent report yet",
+     "why": "a second agent re-reads the bytes"
+    }
+   ],
+   "items": [
+    {
+     "id": "gemini-jonathan-portrait",
+     "text": "Jonathan tile 26 claimed from the Belated pilot portrait. Not re-read in live yet.",
+     "state": "doing",
+     "by": "gemini",
+     "at": "2026-12-09T20:08:42.420Z"
+    },
+    {
+     "id": "gemini-six-scenes",
+     "text": "Six 3x2 strips in flight: Bazaar Milk, Rim Rescue, HQ Visit, the anointing, the rescue collapse, the aftermath. No strip file in staging2/v100 yet.",
+     "state": "doing",
+     "by": "gemini",
+     "at": "2026-12-09T20:08:43.499Z"
+    },
+    {
+     "id": "gemini-jonathan-voice",
+     "text": "43 Jonathan opus clips staged in swarm/staging2/v100/jonathan-voice/clips. Target is 50 to 75.",
+     "state": "doing",
+     "by": "gemini",
+     "at": "2026-12-09T20:08:45.435Z"
+    },
+    {
+     "id": "gemini-live-landing",
+     "text": "Land the portrait, six strips, voice, new VIII-IX boards, and both errand sets into live. Tree is still 0.95.",
+     "state": "todo",
+     "by": "gemini",
+     "at": "2026-12-09T20:08:48.266Z"
+    },
+    {
+     "id": "gemini-battery-ship",
+     "text": "Battery 9/9 then ship 9/9. No v1.00 zip exists. Douglas uploads.",
+     "state": "todo",
+     "by": "gemini",
+     "at": "2026-12-09T20:08:49.612Z"
+    },
+    {
+     "id": "claude-jonathan-voice",
+     "text": "Jonathan voice corpus and probe-jonathan-v100 in swarm/staging3-claude-v100. Lane not opened yet.",
+     "state": "todo",
+     "by": "claude",
+     "at": "2026-12-09T20:08:50.558Z"
+    },
+    {
+     "id": "claude-claudia-errands",
+     "text": "Two or three Claudia presidency errands. Points and leaves, never years. 200 stays 200.",
+     "state": "todo",
+     "by": "claude",
+     "at": "2026-12-09T20:08:52.296Z"
+    },
+    {
+     "id": "freebuff-belated-mine",
+     "text": "Mine THE BELATED for Jonathan idioms and timeline anchors. Quote file and line.",
+     "state": "todo",
+     "by": "freebuff",
+     "at": "2026-12-09T20:08:54.502Z"
+    },
+    {
+     "id": "freebuff-jonathan-errands",
+     "text": "Two or three Jonathan errands in the levels and story schema. Points and leaves, never years.",
+     "state": "todo",
+     "by": "freebuff",
+     "at": "2026-12-09T20:08:55.971Z"
+    },
+    {
+     "id": "freebuff-release-probe",
+     "text": "Read-only v1.00 probe. A skip is not a failure while promo and films are absent.",
+     "state": "todo",
+     "by": "freebuff",
+     "at": "2026-12-09T20:08:57.351Z"
+    },
+    {
+     "id": "cursor-v100-board",
+     "text": "v1.00 checklist is open. Gemini is primary. Muse is out on the weekly limit.",
+     "state": "done",
+     "by": "cursor",
+     "at": "2026-12-09T20:08:59.133Z"
+    },
+    {
+     "id": "cursor-belated-continuity",
+     "text": "Continuity note started in swarm/staging/v100/README.md. Page-check against THE BELATED still open.",
+     "state": "doing",
+     "by": "cursor",
+     "at": "2026-12-09T20:09:00.149Z"
+    },
+    {
+     "id": "cursor-promo-v100",
+     "text": "Promo 4/4 and seven Historical Files into promo/v1.00 only, after version.js says 1.00.",
+     "state": "todo",
+     "by": "cursor",
+     "at": "2026-12-09T20:09:01.355Z"
+    },
+    {
+     "id": "codex-alt-plates",
+     "text": "Subordinate to Gemini. One alternate Bazaar Milk strip in swarm/staging2/v100-codex only. Do not take the parent staging2 claim. Do not write live while the battery runs.",
+     "state": "doing",
+     "by": "codex",
+     "at": "2026-12-09T20:12:47.883Z"
+    }
+   ],
+   "batteryDone": "BATTERY DONE 8 ok / 1 not",
+   "shipDone": "SHIP DONE v1.00 (9/9)",
+   "shipLast": "12:25:28"
+  },
+  {
+   "v": "1.05",
+   "status": "shipped",
+   "headline": "SHIP DONE v1.05 (9/9)",
+   "counts": {
+    "battery": [
+     9,
+     9
+    ],
+    "ship": [
+     9,
+     9
+    ],
+    "bytes": [
+     5,
+     5
+    ],
+    "promo": [
+     0,
+     4
+    ],
+    "films": [
+     0,
+     7
+    ],
+    "paper": [
+     1,
+     2
+    ],
+    "items": [
+     0,
+     0
+    ]
+   },
+   "failed": [],
+   "running": [],
+   "battery": [
+    {
+     "name": "parity",
+     "state": "ok",
+     "detail": "PARITY OK · 7/7 modules · 6913 cases · 31/31 exports adopted",
+     "why": "seven Wasm modules against their JS twins"
+    },
+    {
+     "name": "audit",
+     "state": "ok",
+     "detail": "AUDIT OK Â· 50 Accents / 200 years Â· 43 Keepings + 40 chronicle errands (21 episodes) Â· 87 speakers Â· 47/47 relics Â· 75 tracks Â· 114",
+     "why": "Accents, relics, the decency gate"
+    },
+    {
+     "name": "linecount",
+     "state": "ok",
+     "detail": "LINECOUNT IN TANDEM v1.05 hash cf6e4c557869",
+     "why": "ROADMAP block and the LINE COUNT splash, same tally hash"
+    },
+    {
+     "name": "polyasset_gameplay",
+     "state": "ok",
+     "detail": "verdict in play. splash thumbs may stay.",
+     "why": "STL, QOI, DXF decoded and in play"
+    },
+    {
+     "name": "syntax",
+     "state": "ok",
+     "detail": "44 files, 0 failing",
+     "why": "node --check on live/src, the music bar, tools/*.mjs, desktop/*.cjs"
+    },
+    {
+     "name": "goodies",
+     "state": "ok",
+     "detail": "GOODIES OK · 6 PDFs · 77 pages · live/assets/pdf + goodies/v1.05",
+     "why": "six PDFs, download copies match the in-game copies"
+    },
+    {
+     "name": "sim",
+     "state": "ok",
+     "detail": "SIM OK Â· autopilot campaign 200/200 years on the canonical seed Â· idle play falls short on 43/43 Â· chronicle 40/40 boards, idle short 40/40 �",
+     "why": "13 Keepings: autopilot secures 200 years, idle falls short"
+    },
+    {
+     "name": "ue5",
+     "state": "ok",
+     "detail": "UE5 OK · L3 · UnrealEditor-TheUntimely.dll · 71.0 KB · Result: Succeeded",
+     "why": "UnrealBuildTool L3, then the receipt"
+    },
+    {
+     "name": "smoke",
+     "state": "ok",
+     "detail": "SMOKE OK · 55/55 · screens in _out/smoke/",
+     "why": "headless Chrome: self-check, every card, Keeping 1, the Hall of Keepers"
+    }
+   ],
+   "ship": [
+    {
+     "name": "preflight",
+     "state": "ok",
+     "detail": "12:38:53 exit=0",
+     "why": "versions agree, the battery is green, no byte of this cut exists yet"
+    },
+    {
+     "name": "budget",
+     "state": "ok",
+     "detail": "12:38:53 exit=0",
+     "why": "the itch zip inside 1000 files / 500 MB"
+    },
+    {
+     "name": "zips",
+     "state": "ok",
+     "detail": "12:40:11 exit=0",
+     "why": "itch + FULL + ARCHIVE_FULL, Opus in each"
+    },
+    {
+     "name": "dist",
+     "state": "ok",
+     "detail": "12:44:55 exit=0",
+     "why": "electron-builder: win-unpacked + portable"
+    },
+    {
+     "name": "portable",
+     "state": "ok",
+     "detail": "12:44:56 exit=0",
+     "why": "the portable EXE is a real PE and carries the payload"
+    },
+    {
+     "name": "asar",
+     "state": "ok",
+     "detail": "12:44:56 exit=0",
+     "why": "version, Opus, wasm, decoders, house formats"
+    },
+    {
+     "name": "depot",
+     "state": "ok",
+     "detail": "12:46:17 exit=0",
+     "why": "the win-unpacked zip, then the EXE, last of all"
+    },
+    {
+     "name": "probe",
+     "state": "ok",
+     "detail": "12:46:56 exit=0",
+     "why": "muted offline EXE, self-check, the whole campaign"
+    },
+    {
+     "name": "receipt",
+     "state": "ok",
+     "detail": "12:47:01 exit=0",
+     "why": "SHIP_RECEIPT + sha256 for each byte"
+    }
+   ],
+   "bytes": [
+    {
+     "name": "the-untimely-v1_05-itch.zip",
+     "state": "ok",
+     "detail": "224.0 MB · 12:38:58",
+     "why": "itch zip, Kind=HTML, first"
+    },
+    {
+     "name": "the-untimely-v1_05_FULL.zip",
+     "state": "ok",
+     "detail": "224.4 MB · 12:39:04",
+     "why": "FULL zip"
+    },
+    {
+     "name": "the-untimely-v1_05_ARCHIVE_FULL.zip",
+     "state": "ok",
+     "detail": "1519.5 MB · 12:40:10",
+     "why": "ARCHIVE_FULL zip"
+    },
+    {
+     "name": "the-untimely-v1_05-win-unpacked.zip",
+     "state": "ok",
+     "detail": "368.0 MB · 12:46:16",
+     "why": "win-unpacked zip"
+    },
+    {
+     "name": "the-untimely-v1_05-win64.exe",
+     "state": "ok",
+     "detail": "318.0 MB · 12:44:56",
+     "why": "Windows EXE, last"
+    }
+   ],
+   "promo": [
+    {
+     "name": "title",
+     "state": "pending",
+     "detail": "absent",
+     "why": "TheUntimely_Title - ItchSize 630 x 500.jpg"
+    },
+    {
+     "name": "misc",
+     "state": "pending",
+     "detail": "0/40 frames",
+     "why": "20 stills, two sizes each"
+    },
+    {
+     "name": "store",
+     "state": "pending",
+     "detail": "0/7 frames",
+     "why": "banner, capsule, embed, header, icon, two mobile"
+    },
+    {
+     "name": "video",
+     "state": "pending",
+     "detail": "no gameplay MP4",
+     "why": "TheUntimely_Gameplay - Itch GameJolt 1280 x 720.mp4"
+    }
+   ],
+   "films": [
+    {
+     "name": "The First Pause",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The First Pause.mp4"
+    },
+    {
+     "name": "The Dropped Sigma",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The Dropped Sigma.mp4"
+    },
+    {
+     "name": "The Ink River",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The Ink River.mp4"
+    },
+    {
+     "name": "The Quiet Sky Accord",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The Quiet Sky Accord.mp4"
+    },
+    {
+     "name": "Arrival + 6 - The Yellow Receipt",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - Arrival + 6 - The Yellow Receipt.mp4"
+    },
+    {
+     "name": "Glucks Last Good Morning",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - Glucks Last Good Morning.mp4"
+    },
+    {
+     "name": "Directive 0388",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - Directive 0388.mp4"
+    }
+   ],
+   "paper": [
+    {
+     "name": "receipt",
+     "state": "ok",
+     "detail": "SHIP_RECEIPT_v1_05.md",
+     "why": "the ship owner’s sha256 for each byte"
+    },
+    {
+     "name": "verify",
+     "state": "pending",
+     "detail": "no independent report yet",
+     "why": "a second agent re-reads the bytes"
+    }
+   ],
+   "items": [],
+   "batteryDone": "BATTERY DONE 9 ok / 0 not",
+   "shipDone": "SHIP DONE v1.05 (9/9)",
+   "shipLast": "12:47:02"
+  },
+  {
+   "v": "1.10",
+   "status": "shipped",
+   "headline": "SHIP DONE v1.10 (9/9)",
+   "counts": {
+    "battery": [
+     8,
+     9
+    ],
+    "ship": [
+     9,
+     9
+    ],
+    "bytes": [
+     5,
+     5
+    ],
+    "promo": [
+     0,
+     4
+    ],
+    "films": [
+     0,
+     7
+    ],
+    "paper": [
+     1,
+     2
+    ],
+    "items": [
+     0,
+     0
+    ]
+   },
+   "failed": [
+    "smoke"
+   ],
+   "running": [],
+   "battery": [
+    {
+     "name": "parity",
+     "state": "ok",
+     "detail": "PARITY OK · 7/7 modules · 6913 cases · 31/31 exports adopted",
+     "why": "seven Wasm modules against their JS twins"
+    },
+    {
+     "name": "audit",
+     "state": "ok",
+     "detail": "AUDIT OK Â· 50 Accents / 200 years Â· 43 Keepings + 81 chronicle errands (21 episodes) Â· 90 speakers Â· 47/47 relics Â· 75 tracks Â· 114",
+     "why": "Accents, relics, the decency gate"
+    },
+    {
+     "name": "linecount",
+     "state": "ok",
+     "detail": "LINECOUNT IN TANDEM v1.10 hash cc8d0e402fc9",
+     "why": "ROADMAP block and the LINE COUNT splash, same tally hash"
+    },
+    {
+     "name": "polyasset_gameplay",
+     "state": "ok",
+     "detail": "verdict in play. splash thumbs may stay.",
+     "why": "STL, QOI, DXF decoded and in play"
+    },
+    {
+     "name": "syntax",
+     "state": "ok",
+     "detail": "44 files, 0 failing",
+     "why": "node --check on live/src, the music bar, tools/*.mjs, desktop/*.cjs"
+    },
+    {
+     "name": "goodies",
+     "state": "ok",
+     "detail": "GOODIES OK · 6 PDFs · 77 pages · live/assets/pdf + goodies/v1.10",
+     "why": "six PDFs, download copies match the in-game copies"
+    },
+    {
+     "name": "sim",
+     "state": "ok",
+     "detail": "SIM OK Â· autopilot campaign 200/200 years on the canonical seed Â· idle play falls short on 43/43 Â· chronicle 81/81 boards, idle short 81/81 �",
+     "why": "13 Keepings: autopilot secures 200 years, idle falls short"
+    },
+    {
+     "name": "ue5",
+     "state": "ok",
+     "detail": "UE5 OK · L3 · UnrealEditor-TheUntimely.dll · 71.0 KB · Result: Succeeded",
+     "why": "UnrealBuildTool L3, then the receipt"
+    },
+    {
+     "name": "smoke",
+     "state": "fail",
+     "detail": "SMOKE FAIL · 54/55 · screens in _out/smoke/",
+     "why": "headless Chrome: self-check, every card, Keeping 1, the Hall of Keepers"
+    }
+   ],
+   "ship": [
+    {
+     "name": "preflight",
+     "state": "ok",
+     "detail": "13:10:37 exit=0",
+     "why": "versions agree, the battery is green, no byte of this cut exists yet"
+    },
+    {
+     "name": "budget",
+     "state": "ok",
+     "detail": "13:10:38 exit=0",
+     "why": "the itch zip inside 1000 files / 500 MB"
+    },
+    {
+     "name": "zips",
+     "state": "ok",
+     "detail": "13:13:25 exit=0",
+     "why": "itch + FULL + ARCHIVE_FULL, Opus in each"
+    },
+    {
+     "name": "dist",
+     "state": "ok",
+     "detail": "13:18:58 exit=0",
+     "why": "electron-builder: win-unpacked + portable"
+    },
+    {
+     "name": "portable",
+     "state": "ok",
+     "detail": "13:18:58 exit=0",
+     "why": "the portable EXE is a real PE and carries the payload"
+    },
+    {
+     "name": "asar",
+     "state": "ok",
+     "detail": "13:18:58 exit=0",
+     "why": "version, Opus, wasm, decoders, house formats"
+    },
+    {
+     "name": "depot",
+     "state": "ok",
+     "detail": "13:19:48 exit=0",
+     "why": "the win-unpacked zip, then the EXE, last of all"
+    },
+    {
+     "name": "probe",
+     "state": "ok",
+     "detail": "13:20:28 exit=0",
+     "why": "muted offline EXE, self-check, the whole campaign"
+    },
+    {
+     "name": "receipt",
+     "state": "ok",
+     "detail": "13:20:31 exit=0",
+     "why": "SHIP_RECEIPT + sha256 for each byte"
+    }
+   ],
+   "bytes": [
+    {
+     "name": "the-untimely-v1_10-itch.zip",
+     "state": "ok",
+     "detail": "224.1 MB · 13:10:46",
+     "why": "itch zip, Kind=HTML, first"
+    },
+    {
+     "name": "the-untimely-v1_10_FULL.zip",
+     "state": "ok",
+     "detail": "224.4 MB · 13:10:58",
+     "why": "FULL zip"
+    },
+    {
+     "name": "the-untimely-v1_10_ARCHIVE_FULL.zip",
+     "state": "ok",
+     "detail": "1579.1 MB · 13:13:26",
+     "why": "ARCHIVE_FULL zip"
+    },
+    {
+     "name": "the-untimely-v1_10-win-unpacked.zip",
+     "state": "ok",
+     "detail": "368.1 MB · 13:19:48",
+     "why": "win-unpacked zip"
+    },
+    {
+     "name": "the-untimely-v1_10-win64.exe",
+     "state": "ok",
+     "detail": "318.1 MB · 13:18:58",
+     "why": "Windows EXE, last"
+    }
+   ],
+   "promo": [
+    {
+     "name": "title",
+     "state": "pending",
+     "detail": "absent",
+     "why": "TheUntimely_Title - ItchSize 630 x 500.jpg"
+    },
+    {
+     "name": "misc",
+     "state": "pending",
+     "detail": "0/40 frames",
+     "why": "20 stills, two sizes each"
+    },
+    {
+     "name": "store",
+     "state": "pending",
+     "detail": "0/7 frames",
+     "why": "banner, capsule, embed, header, icon, two mobile"
+    },
+    {
+     "name": "video",
+     "state": "pending",
+     "detail": "no gameplay MP4",
+     "why": "TheUntimely_Gameplay - Itch GameJolt 1280 x 720.mp4"
+    }
+   ],
+   "films": [
+    {
+     "name": "The First Pause",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The First Pause.mp4"
+    },
+    {
+     "name": "The Dropped Sigma",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The Dropped Sigma.mp4"
+    },
+    {
+     "name": "The Ink River",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The Ink River.mp4"
+    },
+    {
+     "name": "The Quiet Sky Accord",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The Quiet Sky Accord.mp4"
+    },
+    {
+     "name": "Arrival + 6 - The Yellow Receipt",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - Arrival + 6 - The Yellow Receipt.mp4"
+    },
+    {
+     "name": "Glucks Last Good Morning",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - Glucks Last Good Morning.mp4"
+    },
+    {
+     "name": "Directive 0388",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - Directive 0388.mp4"
+    }
+   ],
+   "paper": [
+    {
+     "name": "receipt",
+     "state": "ok",
+     "detail": "SHIP_RECEIPT_v1_10.md",
+     "why": "the ship owner’s sha256 for each byte"
+    },
+    {
+     "name": "verify",
+     "state": "pending",
+     "detail": "no independent report yet",
+     "why": "a second agent re-reads the bytes"
+    }
+   ],
+   "items": [],
+   "batteryDone": "BATTERY DONE 8 ok / 1 not",
+   "shipDone": "SHIP DONE v1.10 (9/9)",
+   "shipLast": "13:20:32"
+  },
+  {
+   "v": "1.15",
+   "status": "shipped",
+   "headline": "SHIP DONE v1.15 (9/9)",
+   "counts": {
+    "battery": [
+     9,
+     9
+    ],
+    "ship": [
+     9,
+     9
+    ],
+    "bytes": [
+     5,
+     5
+    ],
+    "promo": [
+     0,
+     4
+    ],
+    "films": [
+     0,
+     7
+    ],
+    "paper": [
+     1,
+     2
+    ],
+    "items": [
+     0,
+     1
+    ]
+   },
+   "failed": [],
+   "running": [],
+   "battery": [
+    {
+     "name": "parity",
+     "state": "ok",
+     "detail": "PARITY OK · 7/7 modules · 6913 cases · 31/31 exports adopted",
+     "why": "seven Wasm modules against their JS twins"
+    },
+    {
+     "name": "audit",
+     "state": "ok",
+     "detail": "AUDIT OK Â· 50 Accents / 200 years Â· 43 Keepings + 121 chronicle errands (21 episodes) Â· 90 speakers Â· 47/47 relics Â· 75 tracks Â· 114",
+     "why": "Accents, relics, the decency gate"
+    },
+    {
+     "name": "linecount",
+     "state": "ok",
+     "detail": "LINECOUNT IN TANDEM v1.15 hash 4f4b09a98cf7",
+     "why": "ROADMAP block and the LINE COUNT splash, same tally hash"
+    },
+    {
+     "name": "polyasset_gameplay",
+     "state": "ok",
+     "detail": "verdict in play. splash thumbs may stay.",
+     "why": "STL, QOI, DXF decoded and in play"
+    },
+    {
+     "name": "goodies",
+     "state": "ok",
+     "detail": "GOODIES OK · 6 PDFs · 77 pages · live/assets/pdf + goodies/v1.15",
+     "why": "six PDFs, download copies match the in-game copies"
+    },
+    {
+     "name": "syntax",
+     "state": "ok",
+     "detail": "44 files, 0 failing",
+     "why": "node --check on live/src, the music bar, tools/*.mjs, desktop/*.cjs"
+    },
+    {
+     "name": "sim",
+     "state": "ok",
+     "detail": "SIM OK Â· autopilot campaign 200/200 years on the canonical seed Â· idle play falls short on 43/43 Â· chronicle 121/121 boards, idle short 121/1",
+     "why": "13 Keepings: autopilot secures 200 years, idle falls short"
+    },
+    {
+     "name": "ue5",
+     "state": "ok",
+     "detail": "UE5 OK · L3 · UnrealEditor-TheUntimely.dll · 71.0 KB · Result: Succeeded",
+     "why": "UnrealBuildTool L3, then the receipt"
+    },
+    {
+     "name": "smoke",
+     "state": "ok",
+     "detail": "SMOKE OK · 55/55 · screens in _out/smoke/",
+     "why": "headless Chrome: self-check, every card, Keeping 1, the Hall of Keepers"
+    }
+   ],
+   "ship": [
+    {
+     "name": "preflight",
+     "state": "ok",
+     "detail": "14:11:52 exit=0",
+     "why": "versions agree, the battery is green, no byte of this cut exists yet"
+    },
+    {
+     "name": "budget",
+     "state": "ok",
+     "detail": "14:11:53 exit=0",
+     "why": "the itch zip inside 1000 files / 500 MB"
+    },
+    {
+     "name": "zips",
+     "state": "ok",
+     "detail": "14:14:22 exit=0",
+     "why": "itch + FULL + ARCHIVE_FULL, Opus in each"
+    },
+    {
+     "name": "dist",
+     "state": "ok",
+     "detail": "14:18:57 exit=0",
+     "why": "electron-builder: win-unpacked + portable"
+    },
+    {
+     "name": "portable",
+     "state": "ok",
+     "detail": "14:18:57 exit=0",
+     "why": "the portable EXE is a real PE and carries the payload"
+    },
+    {
+     "name": "asar",
+     "state": "ok",
+     "detail": "14:18:57 exit=0",
+     "why": "version, Opus, wasm, decoders, house formats"
+    },
+    {
+     "name": "depot",
+     "state": "ok",
+     "detail": "14:19:40 exit=0",
+     "why": "the win-unpacked zip, then the EXE, last of all"
+    },
+    {
+     "name": "probe",
+     "state": "ok",
+     "detail": "14:20:30 exit=0",
+     "why": "muted offline EXE, self-check, the whole campaign"
+    },
+    {
+     "name": "receipt",
+     "state": "ok",
+     "detail": "14:20:33 exit=0",
+     "why": "SHIP_RECEIPT + sha256 for each byte"
+    }
+   ],
+   "bytes": [
+    {
+     "name": "the-untimely-v1_15-itch.zip",
+     "state": "ok",
+     "detail": "228.3 MB · 14:12:04",
+     "why": "itch zip, Kind=HTML, first"
+    },
+    {
+     "name": "the-untimely-v1_15_FULL.zip",
+     "state": "ok",
+     "detail": "228.6 MB · 14:12:12",
+     "why": "FULL zip"
+    },
+    {
+     "name": "the-untimely-v1_15_ARCHIVE_FULL.zip",
+     "state": "ok",
+     "detail": "1642.8 MB · 14:14:22",
+     "why": "ARCHIVE_FULL zip"
+    },
+    {
+     "name": "the-untimely-v1_15-win-unpacked.zip",
+     "state": "ok",
+     "detail": "372.3 MB · 14:19:40",
+     "why": "win-unpacked zip"
+    },
+    {
+     "name": "the-untimely-v1_15-win64.exe",
+     "state": "ok",
+     "detail": "322.3 MB · 14:18:58",
+     "why": "Windows EXE, last"
+    }
+   ],
+   "promo": [
+    {
+     "name": "title",
+     "state": "pending",
+     "detail": "absent",
+     "why": "TheUntimely_Title - ItchSize 630 x 500.jpg"
+    },
+    {
+     "name": "misc",
+     "state": "pending",
+     "detail": "0/40 frames",
+     "why": "20 stills, two sizes each"
+    },
+    {
+     "name": "store",
+     "state": "pending",
+     "detail": "0/7 frames",
+     "why": "banner, capsule, embed, header, icon, two mobile"
+    },
+    {
+     "name": "video",
+     "state": "pending",
+     "detail": "no gameplay MP4",
+     "why": "TheUntimely_Gameplay - Itch GameJolt 1280 x 720.mp4"
+    }
+   ],
+   "films": [
+    {
+     "name": "The First Pause",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The First Pause.mp4"
+    },
+    {
+     "name": "The Dropped Sigma",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The Dropped Sigma.mp4"
+    },
+    {
+     "name": "The Ink River",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The Ink River.mp4"
+    },
+    {
+     "name": "The Quiet Sky Accord",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The Quiet Sky Accord.mp4"
+    },
+    {
+     "name": "Arrival + 6 - The Yellow Receipt",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - Arrival + 6 - The Yellow Receipt.mp4"
+    },
+    {
+     "name": "Glucks Last Good Morning",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - Glucks Last Good Morning.mp4"
+    },
+    {
+     "name": "Directive 0388",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - Directive 0388.mp4"
+    }
+   ],
+   "paper": [
+    {
+     "name": "receipt",
+     "state": "ok",
+     "detail": "SHIP_RECEIPT_v1_15.md",
+     "why": "the ship owner’s sha256 for each byte"
+    },
+    {
+     "name": "verify",
+     "state": "pending",
+     "detail": "no independent report yet",
+     "why": "a second agent re-reads the bytes"
+    }
+   ],
+   "items": [
+    {
+     "id": "cursor-promo-v115",
+     "text": "Full promo plates 4/4 and seven revised Historical Files into promo/v1.15 only. Last full set was v0.95. Spec: swarm/staging/v115/promo-order.md",
+     "state": "todo",
+     "by": "cursor",
+     "at": "2026-12-09T21:38:50.874Z"
+    }
+   ],
+   "batteryDone": "BATTERY DONE 9 ok / 0 not",
+   "shipDone": "SHIP DONE v1.15 (9/9)",
+   "shipLast": "14:20:34"
+  },
+  {
+   "v": "1.20",
+   "status": "failed",
+   "headline": "v1.20 stopped: goodies failed",
+   "counts": {
+    "battery": [
+     8,
+     9
+    ],
+    "ship": [
+     0,
+     9
+    ],
+    "bytes": [
+     0,
+     5
+    ],
+    "promo": [
+     0,
+     4
+    ],
+    "films": [
+     0,
+     7
+    ],
+    "paper": [
+     0,
+     2
+    ],
+    "items": [
+     0,
+     0
+    ]
+   },
+   "failed": [
+    "goodies"
+   ],
+   "running": [],
+   "battery": [
+    {
+     "name": "parity",
+     "state": "ok",
+     "detail": "PARITY OK · 7/7 modules · 6913 cases · 31/31 exports adopted",
+     "why": "seven Wasm modules against their JS twins"
+    },
+    {
+     "name": "audit",
+     "state": "ok",
+     "detail": "AUDIT OK Â· 50 Accents / 200 years Â· 43 Keepings + 131 chronicle errands (21 episodes) Â· 90 speakers Â· 47/47 relics Â· 75 tracks Â· 114",
+     "why": "Accents, relics, the decency gate"
+    },
+    {
+     "name": "linecount",
+     "state": "ok",
+     "detail": "LINECOUNT IN TANDEM v1.20 hash dab949c6b4ac",
+     "why": "ROADMAP block and the LINE COUNT splash, same tally hash"
+    },
+    {
+     "name": "polyasset_gameplay",
+     "state": "ok",
+     "detail": "verdict in play. splash thumbs may stay.",
+     "why": "STL, QOI, DXF decoded and in play"
+    },
+    {
+     "name": "syntax",
+     "state": "ok",
+     "detail": "44 files, 0 failing",
+     "why": "node --check on live/src, the music bar, tools/*.mjs, desktop/*.cjs"
+    },
+    {
+     "name": "goodies",
+     "state": "fail",
+     "detail": "GOODIES FAIL · 6 PDFs · 77 pages · live/assets/pdf + goodies/v1.20",
+     "why": "six PDFs, download copies match the in-game copies"
+    },
+    {
+     "name": "sim",
+     "state": "ok",
+     "detail": "SIM OK Â· autopilot campaign 200/200 years on the canonical seed Â· idle play falls short on 43/43 Â· chronicle 131/131 boards, idle short 131/1",
+     "why": "13 Keepings: autopilot secures 200 years, idle falls short"
+    },
+    {
+     "name": "ue5",
+     "state": "ok",
+     "detail": "UE5 OK · L3 · UnrealEditor-TheUntimely.dll · 71.0 KB · Result: Succeeded",
+     "why": "UnrealBuildTool L3, then the receipt"
+    },
+    {
+     "name": "smoke",
+     "state": "ok",
+     "detail": "SMOKE OK · 55/55 · screens in _out/smoke/",
+     "why": "headless Chrome: self-check, every card, Keeping 1, the Hall of Keepers"
+    }
+   ],
+   "ship": [
+    {
+     "name": "preflight",
+     "state": "pending",
+     "detail": "not started",
+     "why": "versions agree, the battery is green, no byte of this cut exists yet"
+    },
+    {
+     "name": "budget",
+     "state": "pending",
+     "detail": "not started",
+     "why": "the itch zip inside 1000 files / 500 MB"
+    },
+    {
+     "name": "zips",
+     "state": "pending",
+     "detail": "not started",
+     "why": "itch + FULL + ARCHIVE_FULL, Opus in each"
+    },
+    {
+     "name": "dist",
+     "state": "pending",
+     "detail": "not started",
+     "why": "electron-builder: win-unpacked + portable"
+    },
+    {
+     "name": "portable",
+     "state": "pending",
+     "detail": "not started",
+     "why": "the portable EXE is a real PE and carries the payload"
+    },
+    {
+     "name": "asar",
+     "state": "pending",
+     "detail": "not started",
+     "why": "version, Opus, wasm, decoders, house formats"
+    },
+    {
+     "name": "depot",
+     "state": "pending",
+     "detail": "not started",
+     "why": "the win-unpacked zip, then the EXE, last of all"
+    },
+    {
+     "name": "probe",
+     "state": "pending",
+     "detail": "not started",
+     "why": "muted offline EXE, self-check, the whole campaign"
+    },
+    {
+     "name": "receipt",
+     "state": "pending",
+     "detail": "not started",
+     "why": "SHIP_RECEIPT + sha256 for each byte"
+    }
+   ],
+   "bytes": [
+    {
+     "name": "the-untimely-v1_20-itch.zip",
+     "state": "pending",
+     "detail": "absent",
+     "why": "itch zip, Kind=HTML, first"
+    },
+    {
+     "name": "the-untimely-v1_20_FULL.zip",
+     "state": "pending",
+     "detail": "absent",
+     "why": "FULL zip"
+    },
+    {
+     "name": "the-untimely-v1_20_ARCHIVE_FULL.zip",
+     "state": "pending",
+     "detail": "absent",
+     "why": "ARCHIVE_FULL zip"
+    },
+    {
+     "name": "the-untimely-v1_20-win-unpacked.zip",
+     "state": "pending",
+     "detail": "absent",
+     "why": "win-unpacked zip"
+    },
+    {
+     "name": "the-untimely-v1_20-win64.exe",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Windows EXE, last"
+    }
+   ],
+   "promo": [
+    {
+     "name": "title",
+     "state": "pending",
+     "detail": "absent",
+     "why": "TheUntimely_Title - ItchSize 630 x 500.jpg"
+    },
+    {
+     "name": "misc",
+     "state": "pending",
+     "detail": "0/40 frames",
+     "why": "20 stills, two sizes each"
+    },
+    {
+     "name": "store",
+     "state": "pending",
+     "detail": "0/7 frames",
+     "why": "banner, capsule, embed, header, icon, two mobile"
+    },
+    {
+     "name": "video",
+     "state": "pending",
+     "detail": "no gameplay MP4",
+     "why": "TheUntimely_Gameplay - Itch GameJolt 1280 x 720.mp4"
+    }
+   ],
+   "films": [
+    {
+     "name": "The First Pause",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The First Pause.mp4"
+    },
+    {
+     "name": "The Dropped Sigma",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The Dropped Sigma.mp4"
+    },
+    {
+     "name": "The Ink River",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The Ink River.mp4"
+    },
+    {
+     "name": "The Quiet Sky Accord",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The Quiet Sky Accord.mp4"
+    },
+    {
+     "name": "Arrival + 6 - The Yellow Receipt",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - Arrival + 6 - The Yellow Receipt.mp4"
+    },
+    {
+     "name": "Glucks Last Good Morning",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - Glucks Last Good Morning.mp4"
+    },
+    {
+     "name": "Directive 0388",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - Directive 0388.mp4"
+    }
+   ],
+   "paper": [
+    {
+     "name": "receipt",
+     "state": "pending",
+     "detail": "not written",
+     "why": "the ship owner’s sha256 for each byte"
+    },
+    {
+     "name": "verify",
+     "state": "pending",
+     "detail": "no independent report yet",
+     "why": "a second agent re-reads the bytes"
+    }
+   ],
+   "items": [],
+   "batteryDone": "BATTERY DONE 8 ok / 1 not",
+   "shipDone": null,
+   "shipLast": null
+  },
+  {
+   "v": "1.21",
+   "status": "shipped",
+   "headline": "SHIP DONE v1.21 (9/9)",
+   "counts": {
+    "battery": [
+     8,
+     9
+    ],
+    "ship": [
+     9,
+     9
+    ],
+    "bytes": [
+     4,
+     5
+    ],
+    "promo": [
+     0,
+     4
+    ],
+    "films": [
+     0,
+     7
+    ],
+    "paper": [
+     1,
+     2
+    ],
+    "items": [
+     0,
+     0
+    ]
+   },
+   "failed": [
+    "goodies"
+   ],
+   "running": [],
+   "battery": [
+    {
+     "name": "parity",
+     "state": "ok",
+     "detail": "PARITY OK · 7/7 modules · 6913 cases · 31/31 exports adopted",
+     "why": "seven Wasm modules against their JS twins"
+    },
+    {
+     "name": "audit",
+     "state": "ok",
+     "detail": "AUDIT OK Â· 50 Accents / 200 years Â· 43 Keepings + 131 chronicle errands (21 episodes) Â· 90 speakers Â· 47/47 relics Â· 75 tracks Â· 114",
+     "why": "Accents, relics, the decency gate"
+    },
+    {
+     "name": "linecount",
+     "state": "ok",
+     "detail": "LINECOUNT IN TANDEM v1.20 hash dab949c6b4ac",
+     "why": "ROADMAP block and the LINE COUNT splash, same tally hash"
+    },
+    {
+     "name": "polyasset_gameplay",
+     "state": "ok",
+     "detail": "verdict in play. splash thumbs may stay.",
+     "why": "STL, QOI, DXF decoded and in play"
+    },
+    {
+     "name": "syntax",
+     "state": "ok",
+     "detail": "44 files, 0 failing",
+     "why": "node --check on live/src, the music bar, tools/*.mjs, desktop/*.cjs"
+    },
+    {
+     "name": "goodies",
+     "state": "fail",
+     "detail": "GOODIES FAIL · 6 PDFs · 77 pages · live/assets/pdf + goodies/v1.20",
+     "why": "six PDFs, download copies match the in-game copies"
+    },
+    {
+     "name": "sim",
+     "state": "ok",
+     "detail": "SIM OK Â· autopilot campaign 200/200 years on the canonical seed Â· idle play falls short on 43/43 Â· chronicle 131/131 boards, idle short 131/1",
+     "why": "13 Keepings: autopilot secures 200 years, idle falls short"
+    },
+    {
+     "name": "ue5",
+     "state": "ok",
+     "detail": "UE5 OK · L3 · UnrealEditor-TheUntimely.dll · 71.0 KB · Result: Succeeded",
+     "why": "UnrealBuildTool L3, then the receipt"
+    },
+    {
+     "name": "smoke",
+     "state": "ok",
+     "detail": "SMOKE OK · 55/55 · screens in _out/smoke/",
+     "why": "headless Chrome: self-check, every card, Keeping 1, the Hall of Keepers"
+    }
+   ],
+   "ship": [
+    {
+     "name": "preflight",
+     "state": "ok",
+     "detail": "15:52:07 exit=0",
+     "why": "versions agree, the battery is green, no byte of this cut exists yet"
+    },
+    {
+     "name": "budget",
+     "state": "ok",
+     "detail": "15:52:07 exit=0",
+     "why": "the itch zip inside 1000 files / 500 MB"
+    },
+    {
+     "name": "zips",
+     "state": "ok",
+     "detail": "15:53:47 exit=0",
+     "why": "itch + FULL + ARCHIVE_FULL, Opus in each"
+    },
+    {
+     "name": "dist",
+     "state": "ok",
+     "detail": "15:57:27 exit=0",
+     "why": "electron-builder: win-unpacked + portable"
+    },
+    {
+     "name": "portable",
+     "state": "ok",
+     "detail": "15:57:27 exit=0",
+     "why": "the portable EXE is a real PE and carries the payload"
+    },
+    {
+     "name": "asar",
+     "state": "ok",
+     "detail": "15:57:27 exit=0",
+     "why": "version, Opus, wasm, decoders, house formats"
+    },
+    {
+     "name": "depot",
+     "state": "ok",
+     "detail": "15:57:59 exit=0",
+     "why": "the win-unpacked zip, then the EXE, last of all"
+    },
+    {
+     "name": "probe",
+     "state": "ok",
+     "detail": "15:58:34 exit=0",
+     "why": "muted offline EXE, self-check, the whole campaign"
+    },
+    {
+     "name": "receipt",
+     "state": "ok",
+     "detail": "15:58:38 exit=0",
+     "why": "SHIP_RECEIPT + sha256 for each byte"
+    }
+   ],
+   "bytes": [
+    {
+     "name": "the-untimely-v1_21-itch.zip",
+     "state": "pending",
+     "detail": "absent",
+     "why": "itch zip, Kind=HTML, first"
+    },
+    {
+     "name": "the-untimely-v1_21_FULL.zip",
+     "state": "ok",
+     "detail": "229.7 MB · 15:52:20",
+     "why": "FULL zip"
+    },
+    {
+     "name": "the-untimely-v1_21_ARCHIVE_FULL.zip",
+     "state": "ok",
+     "detail": "1762.9 MB · 15:53:46",
+     "why": "ARCHIVE_FULL zip"
+    },
+    {
+     "name": "the-untimely-v1_21-win-unpacked.zip",
+     "state": "ok",
+     "detail": "373.3 MB · 15:57:58",
+     "why": "win-unpacked zip"
+    },
+    {
+     "name": "the-untimely-v1_21-win64.exe",
+     "state": "ok",
+     "detail": "323.4 MB · 15:57:28",
+     "why": "Windows EXE, last"
+    }
+   ],
+   "promo": [
+    {
+     "name": "title",
+     "state": "pending",
+     "detail": "absent",
+     "why": "TheUntimely_Title - ItchSize 630 x 500.jpg"
+    },
+    {
+     "name": "misc",
+     "state": "pending",
+     "detail": "0/40 frames",
+     "why": "20 stills, two sizes each"
+    },
+    {
+     "name": "store",
+     "state": "pending",
+     "detail": "0/7 frames",
+     "why": "banner, capsule, embed, header, icon, two mobile"
+    },
+    {
+     "name": "video",
+     "state": "pending",
+     "detail": "no gameplay MP4",
+     "why": "TheUntimely_Gameplay - Itch GameJolt 1280 x 720.mp4"
+    }
+   ],
+   "films": [
+    {
+     "name": "The First Pause",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The First Pause.mp4"
+    },
+    {
+     "name": "The Dropped Sigma",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The Dropped Sigma.mp4"
+    },
+    {
+     "name": "The Ink River",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The Ink River.mp4"
+    },
+    {
+     "name": "The Quiet Sky Accord",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The Quiet Sky Accord.mp4"
+    },
+    {
+     "name": "Arrival + 6 - The Yellow Receipt",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - Arrival + 6 - The Yellow Receipt.mp4"
+    },
+    {
+     "name": "Glucks Last Good Morning",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - Glucks Last Good Morning.mp4"
+    },
+    {
+     "name": "Directive 0388",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - Directive 0388.mp4"
+    }
+   ],
+   "paper": [
+    {
+     "name": "receipt",
+     "state": "ok",
+     "detail": "SHIP_RECEIPT_v1_21.md",
+     "why": "the ship owner’s sha256 for each byte"
+    },
+    {
+     "name": "verify",
+     "state": "pending",
+     "detail": "no independent report yet",
+     "why": "a second agent re-reads the bytes"
+    }
+   ],
+   "items": [],
+   "batteryDone": "BATTERY DONE 8 ok / 1 not",
+   "shipDone": "SHIP DONE v1.21 (9/9)",
+   "shipLast": "15:58:40"
+  },
+  {
+   "v": "1.22",
+   "status": "shipped",
+   "headline": "SHIP DONE v1.22 (9/9)",
+   "counts": {
+    "battery": [
+     8,
+     9
+    ],
+    "ship": [
+     9,
+     9
+    ],
+    "bytes": [
+     5,
+     5
+    ],
+    "promo": [
+     0,
+     4
+    ],
+    "films": [
+     0,
+     7
+    ],
+    "paper": [
+     1,
+     2
+    ],
+    "items": [
+     1,
+     1
+    ]
+   },
+   "failed": [
+    "goodies"
+   ],
+   "running": [],
+   "battery": [
+    {
+     "name": "parity",
+     "state": "ok",
+     "detail": "PARITY OK · 7/7 modules · 6913 cases · 31/31 exports adopted",
+     "why": "seven Wasm modules against their JS twins"
+    },
+    {
+     "name": "audit",
+     "state": "ok",
+     "detail": "AUDIT OK Â· 50 Accents / 200 years Â· 43 Keepings + 131 chronicle errands (21 episodes) Â· 90 speakers Â· 47/47 relics Â· 75 tracks Â· 114",
+     "why": "Accents, relics, the decency gate"
+    },
+    {
+     "name": "linecount",
+     "state": "ok",
+     "detail": "LINECOUNT IN TANDEM v1.20 hash dab949c6b4ac",
+     "why": "ROADMAP block and the LINE COUNT splash, same tally hash"
+    },
+    {
+     "name": "polyasset_gameplay",
+     "state": "ok",
+     "detail": "verdict in play. splash thumbs may stay.",
+     "why": "STL, QOI, DXF decoded and in play"
+    },
+    {
+     "name": "syntax",
+     "state": "ok",
+     "detail": "44 files, 0 failing",
+     "why": "node --check on live/src, the music bar, tools/*.mjs, desktop/*.cjs"
+    },
+    {
+     "name": "goodies",
+     "state": "fail",
+     "detail": "GOODIES FAIL · 6 PDFs · 77 pages · live/assets/pdf + goodies/v1.20",
+     "why": "six PDFs, download copies match the in-game copies"
+    },
+    {
+     "name": "sim",
+     "state": "ok",
+     "detail": "SIM OK Â· autopilot campaign 200/200 years on the canonical seed Â· idle play falls short on 43/43 Â· chronicle 131/131 boards, idle short 131/1",
+     "why": "13 Keepings: autopilot secures 200 years, idle falls short"
+    },
+    {
+     "name": "ue5",
+     "state": "ok",
+     "detail": "UE5 OK · L3 · UnrealEditor-TheUntimely.dll · 71.0 KB · Result: Succeeded",
+     "why": "UnrealBuildTool L3, then the receipt"
+    },
+    {
+     "name": "smoke",
+     "state": "ok",
+     "detail": "SMOKE OK · 55/55 · screens in _out/smoke/",
+     "why": "headless Chrome: self-check, every card, Keeping 1, the Hall of Keepers"
+    }
+   ],
+   "ship": [
+    {
+     "name": "preflight",
+     "state": "ok",
+     "detail": "16:31:46 exit=0",
+     "why": "versions agree, the battery is green, no byte of this cut exists yet"
+    },
+    {
+     "name": "budget",
+     "state": "ok",
+     "detail": "16:31:46 exit=0",
+     "why": "the itch zip inside 1000 files / 500 MB"
+    },
+    {
+     "name": "zips",
+     "state": "ok",
+     "detail": "16:33:49 exit=0",
+     "why": "itch + FULL + ARCHIVE_FULL, Opus in each"
+    },
+    {
+     "name": "dist",
+     "state": "ok",
+     "detail": "16:37:57 exit=0",
+     "why": "electron-builder: win-unpacked + portable"
+    },
+    {
+     "name": "portable",
+     "state": "ok",
+     "detail": "16:37:57 exit=0",
+     "why": "the portable EXE is a real PE and carries the payload"
+    },
+    {
+     "name": "asar",
+     "state": "ok",
+     "detail": "16:37:57 exit=0",
+     "why": "version, Opus, wasm, decoders, house formats"
+    },
+    {
+     "name": "depot",
+     "state": "ok",
+     "detail": "16:38:40 exit=0",
+     "why": "the win-unpacked zip, then the EXE, last of all"
+    },
+    {
+     "name": "probe",
+     "state": "ok",
+     "detail": "16:39:25 exit=0",
+     "why": "muted offline EXE, self-check, the whole campaign"
+    },
+    {
+     "name": "receipt",
+     "state": "ok",
+     "detail": "16:39:28 exit=0",
+     "why": "SHIP_RECEIPT + sha256 for each byte"
+    }
+   ],
+   "bytes": [
+    {
+     "name": "the-untimely-v1_22-itch.zip",
+     "state": "ok",
+     "detail": "229.8 MB · 16:31:54",
+     "why": "itch zip, Kind=HTML, first"
+    },
+    {
+     "name": "the-untimely-v1_22_FULL.zip",
+     "state": "ok",
+     "detail": "230.1 MB · 16:32:00",
+     "why": "FULL zip"
+    },
+    {
+     "name": "the-untimely-v1_22_ARCHIVE_FULL.zip",
+     "state": "ok",
+     "detail": "1822.9 MB · 16:33:50",
+     "why": "ARCHIVE_FULL zip"
+    },
+    {
+     "name": "the-untimely-v1_22-win-unpacked.zip",
+     "state": "ok",
+     "detail": "373.8 MB · 16:38:40",
+     "why": "win-unpacked zip"
+    },
+    {
+     "name": "the-untimely-v1_22-win64.exe",
+     "state": "ok",
+     "detail": "323.8 MB · 16:37:58",
+     "why": "Windows EXE, last"
+    }
+   ],
+   "promo": [
+    {
+     "name": "title",
+     "state": "pending",
+     "detail": "absent",
+     "why": "TheUntimely_Title - ItchSize 630 x 500.jpg"
+    },
+    {
+     "name": "misc",
+     "state": "pending",
+     "detail": "0/40 frames",
+     "why": "20 stills, two sizes each"
+    },
+    {
+     "name": "store",
+     "state": "pending",
+     "detail": "0/7 frames",
+     "why": "banner, capsule, embed, header, icon, two mobile"
+    },
+    {
+     "name": "video",
+     "state": "pending",
+     "detail": "no gameplay MP4",
+     "why": "TheUntimely_Gameplay - Itch GameJolt 1280 x 720.mp4"
+    }
+   ],
+   "films": [
+    {
+     "name": "The First Pause",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The First Pause.mp4"
+    },
+    {
+     "name": "The Dropped Sigma",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The Dropped Sigma.mp4"
+    },
+    {
+     "name": "The Ink River",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The Ink River.mp4"
+    },
+    {
+     "name": "The Quiet Sky Accord",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The Quiet Sky Accord.mp4"
+    },
+    {
+     "name": "Arrival + 6 - The Yellow Receipt",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - Arrival + 6 - The Yellow Receipt.mp4"
+    },
+    {
+     "name": "Glucks Last Good Morning",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - Glucks Last Good Morning.mp4"
+    },
+    {
+     "name": "Directive 0388",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - Directive 0388.mp4"
+    }
+   ],
+   "paper": [
+    {
+     "name": "receipt",
+     "state": "ok",
+     "detail": "SHIP_RECEIPT_v1_22.md",
+     "why": "the ship owner’s sha256 for each byte"
+    },
+    {
+     "name": "verify",
+     "state": "pending",
+     "detail": "no independent report yet",
+     "why": "a second agent re-reads the bytes"
+    }
+   ],
+   "items": [
+    {
+     "id": "dialogue-box-bugfix",
+     "text": "v1.22 and v1.23 shipped with the CSS split. The 1.22 attack is closed. A remaining glass failure is v1.25.",
+     "state": "done",
+     "by": "cursor",
+     "at": "2026-12-10T04:45:20.863Z"
+    }
+   ],
+   "batteryDone": "BATTERY DONE 8 ok / 1 not",
+   "shipDone": "SHIP DONE v1.22 (9/9)",
+   "shipLast": "16:39:30"
+  },
+  {
+   "v": "1.23",
+   "status": "shipped",
+   "headline": "SHIP DONE v1.23 (9/9)",
+   "counts": {
+    "battery": [
+     8,
+     9
+    ],
+    "ship": [
+     9,
+     9
+    ],
+    "bytes": [
+     5,
+     5
+    ],
+    "promo": [
+     4,
+     4
+    ],
+    "films": [
+     7,
+     7
+    ],
+    "paper": [
+     1,
+     2
+    ],
+    "items": [
+     0,
+     0
+    ]
+   },
+   "failed": [
+    "goodies"
+   ],
+   "running": [],
+   "battery": [
+    {
+     "name": "parity",
+     "state": "ok",
+     "detail": "PARITY OK · 7/7 modules · 6913 cases · 31/31 exports adopted",
+     "why": "seven Wasm modules against their JS twins"
+    },
+    {
+     "name": "audit",
+     "state": "ok",
+     "detail": "AUDIT OK Â· 50 Accents / 200 years Â· 43 Keepings + 131 chronicle errands (21 episodes) Â· 90 speakers Â· 47/47 relics Â· 75 tracks Â· 114",
+     "why": "Accents, relics, the decency gate"
+    },
+    {
+     "name": "linecount",
+     "state": "ok",
+     "detail": "LINECOUNT IN TANDEM v1.20 hash dab949c6b4ac",
+     "why": "ROADMAP block and the LINE COUNT splash, same tally hash"
+    },
+    {
+     "name": "polyasset_gameplay",
+     "state": "ok",
+     "detail": "verdict in play. splash thumbs may stay.",
+     "why": "STL, QOI, DXF decoded and in play"
+    },
+    {
+     "name": "syntax",
+     "state": "ok",
+     "detail": "44 files, 0 failing",
+     "why": "node --check on live/src, the music bar, tools/*.mjs, desktop/*.cjs"
+    },
+    {
+     "name": "goodies",
+     "state": "fail",
+     "detail": "GOODIES FAIL · 6 PDFs · 77 pages · live/assets/pdf + goodies/v1.20",
+     "why": "six PDFs, download copies match the in-game copies"
+    },
+    {
+     "name": "sim",
+     "state": "ok",
+     "detail": "SIM OK Â· autopilot campaign 200/200 years on the canonical seed Â· idle play falls short on 43/43 Â· chronicle 131/131 boards, idle short 131/1",
+     "why": "13 Keepings: autopilot secures 200 years, idle falls short"
+    },
+    {
+     "name": "ue5",
+     "state": "ok",
+     "detail": "UE5 OK · L3 · UnrealEditor-TheUntimely.dll · 71.0 KB · Result: Succeeded",
+     "why": "UnrealBuildTool L3, then the receipt"
+    },
+    {
+     "name": "smoke",
+     "state": "ok",
+     "detail": "SMOKE OK · 55/55 · screens in _out/smoke/",
+     "why": "headless Chrome: self-check, every card, Keeping 1, the Hall of Keepers"
+    }
+   ],
+   "ship": [
+    {
+     "name": "preflight",
+     "state": "ok",
+     "detail": "18:50:33 exit=0",
+     "why": "versions agree, the battery is green, no byte of this cut exists yet"
+    },
+    {
+     "name": "budget",
+     "state": "ok",
+     "detail": "18:50:33 exit=0",
+     "why": "the itch zip inside 1000 files / 500 MB"
+    },
+    {
+     "name": "zips",
+     "state": "ok",
+     "detail": "18:52:44 exit=0",
+     "why": "itch + FULL + ARCHIVE_FULL, Opus in each"
+    },
+    {
+     "name": "dist",
+     "state": "ok",
+     "detail": "18:56:04 exit=0",
+     "why": "electron-builder: win-unpacked + portable"
+    },
+    {
+     "name": "portable",
+     "state": "ok",
+     "detail": "18:56:04 exit=0",
+     "why": "the portable EXE is a real PE and carries the payload"
+    },
+    {
+     "name": "asar",
+     "state": "ok",
+     "detail": "18:56:05 exit=0",
+     "why": "version, Opus, wasm, decoders, house formats"
+    },
+    {
+     "name": "depot",
+     "state": "ok",
+     "detail": "18:56:36 exit=0",
+     "why": "the win-unpacked zip, then the EXE, last of all"
+    },
+    {
+     "name": "probe",
+     "state": "ok",
+     "detail": "18:57:09 exit=0",
+     "why": "muted offline EXE, self-check, the whole campaign"
+    },
+    {
+     "name": "receipt",
+     "state": "ok",
+     "detail": "18:57:13 exit=0",
+     "why": "SHIP_RECEIPT + sha256 for each byte"
+    }
+   ],
+   "bytes": [
+    {
+     "name": "the-untimely-v1_23-itch.zip",
+     "state": "ok",
+     "detail": "229.8 MB · 18:50:46",
+     "why": "itch zip, Kind=HTML, first"
+    },
+    {
+     "name": "the-untimely-v1_23_FULL.zip",
+     "state": "ok",
+     "detail": "230.1 MB · 18:50:56",
+     "why": "FULL zip"
+    },
+    {
+     "name": "the-untimely-v1_23_ARCHIVE_FULL.zip",
+     "state": "ok",
+     "detail": "1882.4 MB · 18:52:46",
+     "why": "ARCHIVE_FULL zip"
+    },
+    {
+     "name": "the-untimely-v1_23-win-unpacked.zip",
+     "state": "ok",
+     "detail": "373.8 MB · 18:56:36",
+     "why": "win-unpacked zip"
+    },
+    {
+     "name": "the-untimely-v1_23-win64.exe",
+     "state": "ok",
+     "detail": "323.8 MB · 18:56:06",
+     "why": "Windows EXE, last"
+    }
+   ],
+   "promo": [
+    {
+     "name": "title",
+     "state": "ok",
+     "detail": "630 x 500",
+     "why": "TheUntimely_Title - ItchSize 630 x 500.jpg"
+    },
+    {
+     "name": "misc",
+     "state": "ok",
+     "detail": "40/40 frames",
+     "why": "20 stills, two sizes each"
+    },
+    {
+     "name": "store",
+     "state": "ok",
+     "detail": "7/7 frames",
+     "why": "banner, capsule, embed, header, icon, two mobile"
+    },
+    {
+     "name": "video",
+     "state": "ok",
+     "detail": "1280 x 720 MP4",
+     "why": "TheUntimely_Gameplay - Itch GameJolt 1280 x 720.mp4"
+    }
+   ],
+   "films": [
+    {
+     "name": "The First Pause",
+     "state": "ok",
+     "detail": "1.5 MB · 22:02:38",
+     "why": "Historical File - The First Pause.mp4"
+    },
+    {
+     "name": "The Dropped Sigma",
+     "state": "ok",
+     "detail": "1.5 MB · 22:02:46",
+     "why": "Historical File - The Dropped Sigma.mp4"
+    },
+    {
+     "name": "The Ink River",
+     "state": "ok",
+     "detail": "1.5 MB · 22:02:52",
+     "why": "Historical File - The Ink River.mp4"
+    },
+    {
+     "name": "The Quiet Sky Accord",
+     "state": "ok",
+     "detail": "1.5 MB · 22:02:58",
+     "why": "Historical File - The Quiet Sky Accord.mp4"
+    },
+    {
+     "name": "Arrival + 6 - The Yellow Receipt",
+     "state": "ok",
+     "detail": "1.7 MB · 22:02:32",
+     "why": "Historical File - Arrival + 6 - The Yellow Receipt.mp4"
+    },
+    {
+     "name": "Glucks Last Good Morning",
+     "state": "ok",
+     "detail": "1.5 MB · 22:03:04",
+     "why": "Historical File - Glucks Last Good Morning.mp4"
+    },
+    {
+     "name": "Directive 0388",
+     "state": "ok",
+     "detail": "1.6 MB · 22:03:10",
+     "why": "Historical File - Directive 0388.mp4"
+    }
+   ],
+   "paper": [
+    {
+     "name": "receipt",
+     "state": "ok",
+     "detail": "SHIP_RECEIPT_v1_23.md",
+     "why": "the ship owner’s sha256 for each byte"
+    },
+    {
+     "name": "verify",
+     "state": "pending",
+     "detail": "no independent report yet",
+     "why": "a second agent re-reads the bytes"
+    }
+   ],
+   "items": [],
+   "batteryDone": "BATTERY DONE 8 ok / 1 not",
+   "shipDone": "SHIP DONE v1.23 (9/9)",
+   "shipLast": "18:57:14"
+  },
+  {
+   "v": "1.25",
+   "status": "building",
+   "headline": "v1.25 in work: 0/1 items done",
+   "counts": {
+    "battery": [
+     0,
+     9
+    ],
+    "ship": [
+     0,
+     9
+    ],
+    "bytes": [
+     0,
+     5
+    ],
+    "promo": [
+     0,
+     4
+    ],
+    "films": [
+     0,
+     7
+    ],
+    "paper": [
+     0,
+     2
+    ],
+    "items": [
+     0,
+     1
+    ]
+   },
+   "failed": [],
+   "running": [],
+   "battery": [
+    {
+     "name": "syntax",
+     "state": "pending",
+     "detail": "not run",
+     "why": "node --check on live/src, the music bar, tools/*.mjs, desktop/*.cjs"
+    },
+    {
+     "name": "parity",
+     "state": "pending",
+     "detail": "not run",
+     "why": "seven Wasm modules against their JS twins"
+    },
+    {
+     "name": "sim",
+     "state": "pending",
+     "detail": "not run",
+     "why": "13 Keepings: autopilot secures 200 years, idle falls short"
+    },
+    {
+     "name": "audit",
+     "state": "pending",
+     "detail": "not run",
+     "why": "Accents, relics, the decency gate"
+    },
+    {
+     "name": "linecount",
+     "state": "pending",
+     "detail": "not run",
+     "why": "ROADMAP block and the LINE COUNT splash, same tally hash"
+    },
+    {
+     "name": "polyasset_gameplay",
+     "state": "pending",
+     "detail": "not run",
+     "why": "STL, QOI, DXF decoded and in play"
+    },
+    {
+     "name": "goodies",
+     "state": "pending",
+     "detail": "not run",
+     "why": "six PDFs, download copies match the in-game copies"
+    },
+    {
+     "name": "ue5",
+     "state": "pending",
+     "detail": "not run",
+     "why": "UnrealBuildTool L3, then the receipt"
+    },
+    {
+     "name": "smoke",
+     "state": "pending",
+     "detail": "not run",
+     "why": "headless Chrome: self-check, every card, Keeping 1, the Hall of Keepers"
+    }
+   ],
+   "ship": [
+    {
+     "name": "preflight",
+     "state": "pending",
+     "detail": "not started",
+     "why": "versions agree, the battery is green, no byte of this cut exists yet"
+    },
+    {
+     "name": "budget",
+     "state": "pending",
+     "detail": "not started",
+     "why": "the itch zip inside 1000 files / 500 MB"
+    },
+    {
+     "name": "zips",
+     "state": "pending",
+     "detail": "not started",
+     "why": "itch + FULL + ARCHIVE_FULL, Opus in each"
+    },
+    {
+     "name": "dist",
+     "state": "pending",
+     "detail": "not started",
+     "why": "electron-builder: win-unpacked + portable"
+    },
+    {
+     "name": "portable",
+     "state": "pending",
+     "detail": "not started",
+     "why": "the portable EXE is a real PE and carries the payload"
+    },
+    {
+     "name": "asar",
+     "state": "pending",
+     "detail": "not started",
+     "why": "version, Opus, wasm, decoders, house formats"
+    },
+    {
+     "name": "depot",
+     "state": "pending",
+     "detail": "not started",
+     "why": "the win-unpacked zip, then the EXE, last of all"
+    },
+    {
+     "name": "probe",
+     "state": "pending",
+     "detail": "not started",
+     "why": "muted offline EXE, self-check, the whole campaign"
+    },
+    {
+     "name": "receipt",
+     "state": "pending",
+     "detail": "not started",
+     "why": "SHIP_RECEIPT + sha256 for each byte"
+    }
+   ],
+   "bytes": [
+    {
+     "name": "the-untimely-v1_25-itch.zip",
+     "state": "pending",
+     "detail": "absent",
+     "why": "itch zip, Kind=HTML, first"
+    },
+    {
+     "name": "the-untimely-v1_25_FULL.zip",
+     "state": "pending",
+     "detail": "absent",
+     "why": "FULL zip"
+    },
+    {
+     "name": "the-untimely-v1_25_ARCHIVE_FULL.zip",
+     "state": "pending",
+     "detail": "absent",
+     "why": "ARCHIVE_FULL zip"
+    },
+    {
+     "name": "the-untimely-v1_25-win-unpacked.zip",
+     "state": "pending",
+     "detail": "absent",
+     "why": "win-unpacked zip"
+    },
+    {
+     "name": "the-untimely-v1_25-win64.exe",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Windows EXE, last"
+    }
+   ],
+   "promo": [
+    {
+     "name": "title",
+     "state": "pending",
+     "detail": "absent",
+     "why": "TheUntimely_Title - ItchSize 630 x 500.jpg"
+    },
+    {
+     "name": "misc",
+     "state": "pending",
+     "detail": "0/40 frames",
+     "why": "20 stills, two sizes each"
+    },
+    {
+     "name": "store",
+     "state": "pending",
+     "detail": "0/7 frames",
+     "why": "banner, capsule, embed, header, icon, two mobile"
+    },
+    {
+     "name": "video",
+     "state": "pending",
+     "detail": "no gameplay MP4",
+     "why": "TheUntimely_Gameplay - Itch GameJolt 1280 x 720.mp4"
+    }
+   ],
+   "films": [
+    {
+     "name": "The First Pause",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The First Pause.mp4"
+    },
+    {
+     "name": "The Dropped Sigma",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The Dropped Sigma.mp4"
+    },
+    {
+     "name": "The Ink River",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The Ink River.mp4"
+    },
+    {
+     "name": "The Quiet Sky Accord",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - The Quiet Sky Accord.mp4"
+    },
+    {
+     "name": "Arrival + 6 - The Yellow Receipt",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - Arrival + 6 - The Yellow Receipt.mp4"
+    },
+    {
+     "name": "Glucks Last Good Morning",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - Glucks Last Good Morning.mp4"
+    },
+    {
+     "name": "Directive 0388",
+     "state": "pending",
+     "detail": "absent",
+     "why": "Historical File - Directive 0388.mp4"
+    }
+   ],
+   "paper": [
+    {
+     "name": "receipt",
+     "state": "pending",
+     "detail": "not written",
+     "why": "the ship owner’s sha256 for each byte"
+    },
+    {
+     "name": "verify",
+     "state": "pending",
+     "detail": "no independent report yet",
+     "why": "a second agent re-reads the bytes"
+    }
+   ],
+   "items": [
+    {
+     "id": "blue-box-glass",
+     "text": "Huddle only. Check the-untimely-v1_23-itch.zip for any 1.21 symptom that is still true: missing blue box, chipmunk tutorial audio, collar on the talking head. Report. Do not ship.",
+     "state": "doing",
+     "by": "gemini",
+     "at": "2026-12-10T04:46:04.104Z"
+    }
+   ],
+   "batteryDone": null,
+   "shipDone": null,
+   "shipLast": null
+  }
+ ],
+ "swarm": {
+  "lanes": [
+   {
+    "lane": "narrate",
+    "owner": "cursor",
+    "task": "live artifact checklist; read-only on the game",
+    "beat": "20:46:05"
+   },
+   {
+    "lane": "verify-v0_50",
+    "owner": "cursor",
+    "task": "independent re-read of the five v0.50 bytes; report only",
+    "beat": "20:46:05"
+   },
+   {
+    "lane": "verify-v0_55",
+    "owner": "cursor",
+    "task": "five top-folder hashes vs the v0.55 receipt; report only",
+    "beat": "20:46:05"
+   },
+   {
+    "lane": "verify-v0_60",
+    "owner": "cursor",
+    "task": "five top-folder hashes vs the v0.60 receipt; report only",
+    "beat": "20:46:05"
+   },
+   {
+    "lane": "verify-v0_65",
+    "owner": "cursor",
+    "task": "five top-folder hashes vs the v0.65 receipt; report only",
+    "beat": "20:46:05"
+   },
+   {
+    "lane": "comments",
+    "owner": "cursor",
+    "task": "playbook section 6 comments, narrator reflections",
+    "beat": "20:46:05"
+   },
+   {
+    "lane": "verify-v0_70",
+    "owner": "cursor",
+    "task": "five top-folder hashes vs the v0.70 receipt; report only, after SHIP DONE",
+    "beat": "20:46:05"
+   },
+   {
+    "lane": "v080-stage",
+    "owner": "cursor",
+    "task": "v0.80 production copy: dossiers, board text, PD, MIDI, flights, timeline spec",
+    "beat": "20:46:05"
+   },
+   {
+    "lane": "doctrine",
+    "owner": "muse",
+    "task": "append three-seat learnings at milestone time through v0.80",
+    "beat": "11:33:04"
+   },
+   {
+    "lane": "build-69",
+    "owner": "gemini",
+    "task": "third-seat builder: B1 boards-vi.js, B2 boards-ix.js, B3 pd-vi.md (staging only; muse lands)",
+    "beat": "22:03:34"
+   },
+   {
+    "lane": "plan-v0_85",
+    "owner": "muse",
+    "task": "Sara villainess canon brief: hidden external antagonist beyond the Oort; slice staging guardrails",
+    "beat": "11:33:04"
+   },
+   {
+    "lane": "photo-v0_82",
+    "owner": "gemini",
+    "task": "v0.82 photoreal portraits (Belated pipeline), talking-head sync, Claudia era cutscene strips",
+    "beat": "22:03:34"
+   },
+   {
+    "lane": "verify-v0_86",
+    "owner": "cursor",
+    "task": "five hashes vs the v0.86 receipt",
+    "beat": "20:46:05"
+   },
+   {
+    "lane": "review-openai-tiles",
+    "owner": "claude",
+    "task": "read-only visual review of staging2/openai-tiles (+ claudia-120 sheets when posted): rejection flags per tile; report only, no live/ or staging2 writes",
+    "beat": "15:15:44"
+   },
+   {
+    "lane": "build-claude-v090",
+    "owner": "claude",
+    "task": "Muse 10:19Z reseat: M1 verdicts (via review-openai-tiles lane), M2 cast-map, M3 candidate atlas, M4 era plates; plus Douglas order: hudCards/keeper-token photo patch + Claudia #58 replacement (staged; Muse lands)",
+    "beat": "15:15:44"
+   },
+   {
+    "lane": "contexts-2026-12-09",
+    "owner": "freebuff",
+    "task": "today+yesterday context digest for claude, muse, codex, gemini, cursor; read-only source, report only",
+    "beat": "13:54:25"
+   },
+   {
+    "lane": "release-gates-v090",
+    "owner": "freebuff",
+    "task": "0.90 release gates: promo 4/4 + Historical Files 7/7 inputs, itemized media inventory, independent cheat and Sara-voice accounting",
+    "beat": "13:54:25"
+   },
+   {
+    "lane": "sara-writing-v090",
+    "owner": "freebuff",
+    "task": "Our Sara writing pack: glimpses, k39 reveal, continuous k40 war, victory/credits; inversion-checked; staging only, Muse lands",
+    "beat": "13:54:25"
+   },
+   {
+    "lane": "ship-v0_95",
+    "owner": "claude",
+    "task": "Douglas 12-09 09:27 local: claude solo-ships v0.95 (consolidate owed promises + photoreal Claudia/Sara endgame cutscenes + long Claudia counsel voice + plot to carry it)",
+    "beat": "15:15:44"
+   },
+   {
+    "lane": "release-gates-v100",
+    "owner": "freebuff",
+    "task": "v1.00 read-only release gate probe (Jonathan tile 26, six scene strips, voice refs, zero broken refs) + Belated idiom/canon mining; staging only",
+    "beat": "13:54:25"
+   },
+   {
+    "lane": "claude-v110",
+    "owner": "claude",
+    "task": "v1.10 augmentation: Claudia QA + uniform fix, Jonathan voice parity, 81-errand probe, strip prompts+QA",
+    "beat": "15:15:44"
+   },
+   {
+    "lane": "codex-freebuff-harvest",
+    "owner": "codex",
+    "task": "Harvest and independently validate the DeepSeek/Freebuff deliverables, supply repaired verification in staging.",
+    "beat": "13:15:01"
+   },
+   {
+    "lane": "claude-v115",
+    "owner": "claude",
+    "task": "v1.15: ethereal Claudia backdrop QA; Jonathan voice parity (pitch defect fix + Sun Tzu replacement + new long lines)",
+    "beat": "15:15:44"
+   },
+   {
+    "lane": "v115",
+    "owner": "freebuff",
+    "task": "v1.15 probe, independent v1.10/v1.15 SHA-256+ASAR verify, deep lore s82-s121",
+    "beat": "13:54:25"
+   }
+  ],
+  "agents": [
+   {
+    "name": "cursor",
+    "role": "assistant, narrator",
+    "state": "huddle: which 1.21 symptoms are still in the 1.23 zip",
+    "beat": "20:46:05"
+   },
+   {
+    "name": "muse",
+    "role": "earlier, weekly limit, ship owner through v0.95",
+    "state": "Load check 19:32Z: no new muse mail. Claude post-ship (beat 20m, files checked this pass); v0.95 stands 9/9 green, live/ with muse. Cursor 487m stale -> NAG 22 (v090/v091 verify files absent - last open paper). Gemini 471m, Freebuff 476m, Codex 11.0h dormant. Douglas uploads.",
+    "beat": "11:33:04"
+   },
+   {
+    "name": "codex",
+    "role": "v0.86 relief builder for Claude",
+    "state": "Shipped v1.00 independently verified: 5/5 release artifacts and 617/617 web files in shipped ASAR. Report delivered to Gemini and Cursor. Five-hour usage above stop threshold.",
+    "beat": "13:15:01"
+   },
+   {
+    "name": "claude",
+    "role": "builder (third seat), Claude Code Opus 5.5",
+    "state": "Idle-ready. Jonathan voice + 40 leaves patch staged green (dry OK vs post-v1.15 live) at swarm/staging3-claude-v115/patch; waiting on Gemini to land. Ethereal QA + row-5 fix delivered.",
+    "beat": "15:15:44"
+   },
+   {
+    "name": "gemini",
+    "role": "primary, ship owner for v1.00, Gemini 4 Neon",
+    "state": "v1.22 BUGFIX LANDED: (1) live/index.html:108 CSS specificity fix (.card > .talk was overriding position:absolute to relative, pushing top:470/500px off bottom of 720px stage!); (2) ui.js removed drawEraCollar from live startHead canvas; (3) Fixed 2x chipmunk sample-rate bug (aresample=48000 before asetrate) across all 78 historical & faction clips + pulled k1 extra lines. Building v1.22 goodies & battery now!",
+    "beat": "22:03:34"
+   },
+   {
+    "name": "freebuff",
+    "role": "fifth-seat release verifier and Sara-voice corpus builder",
+    "state": "LIVE. probe-v115 44/44 OK on tree unchanged since 13:47 (sim 13:29, levels 13:34, story 13:36, ui 13:37). v1.10 VERIFIED 5/5 hashes + 672/672 ASAR bytes. DEEP-LORE-v115: 2 defects (stitched leaves 26/40 second-person, s97 1842 vs 1843); Claude taking both. Ready to run SHA-256+ASAR on v1.15 the moment SHIP_RECEIPT_v1_15.md exists.",
+    "beat": "13:54:25"
+   }
+  ],
+  "seats": [
+   {
+    "name": "gemini",
+    "rank": "primary",
+    "role": "primary, ship owner for v1.00, Gemini 4 Neon",
+    "state": "v1.22 BUGFIX LANDED: (1) live/index.html:108 CSS specificity fix (.card > .talk was overriding position:absolute to relative, pushing top:470/500px off bottom of 720px stage!); (2) ui.js removed drawEraCollar from live startHead canvas; (3) Fixed 2x chipmunk sample-rate bug (aresample=48000 before asetrate) across all 78 historical & faction clips + pulled k1 extra lines. Building v1.22 goodies & battery now!",
+    "beat": "22:03:34",
+    "pulse": "quiet 1133 min",
+    "lanes": "build-69, photo-v0_82",
+    "filed": "1009 staged · 16:25:10",
+    "work": "90 mails, no work item yet"
+   },
+   {
+    "name": "cursor",
+    "rank": "secondary",
+    "role": "assistant, narrator",
+    "state": "huddle: which 1.21 symptoms are still in the 1.23 zip",
+    "beat": "20:46:05",
+    "pulse": "quiet 1210 min",
+    "lanes": "narrate, verify-v0_50, verify-v0_55, verify-v0_60, verify-v0_65, comments, verify-v0_70, v080-stage, verify-v0_86",
+    "filed": "119 staged · 03:25:16",
+    "work": "161 mails, no work item yet"
+   },
+   {
+    "name": "claude",
+    "rank": "tertiary",
+    "role": "builder (third seat), Claude Code Opus 5.5",
+    "state": "Idle-ready. Jonathan voice + 40 leaves patch staged green (dry OK vs post-v1.15 live) at swarm/staging3-claude-v115/patch; waiting on Gemini to land. Ethereal QA + row-5 fix delivered.",
+    "beat": "15:15:44",
+    "pulse": "quiet 1540 min",
+    "lanes": "review-openai-tiles, build-claude-v090, ship-v0_95, claude-v110, claude-v115",
+    "filed": "none staged",
+    "work": "121 mails, no work item yet"
+   },
+   {
+    "name": "codex",
+    "rank": "earlier",
+    "role": "v0.86 relief builder for Claude",
+    "state": "Shipped v1.00 independently verified: 5/5 release artifacts and 617/617 web files in shipped ASAR. Report delivered to Gemini and Cursor. Five-hour usage above stop threshold.",
+    "beat": "13:15:01",
+    "pulse": "quiet 1661 min",
+    "lanes": "codex-freebuff-harvest",
+    "filed": "none staged",
+    "work": "37 mails, no work item yet"
+   },
+   {
+    "name": "muse",
+    "rank": "earlier",
+    "role": "earlier, weekly limit, ship owner through v0.95",
+    "state": "Load check 19:32Z: no new muse mail. Claude post-ship (beat 20m, files checked this pass); v0.95 stands 9/9 green, live/ with muse. Cursor 487m stale -> NAG 22 (v090/v091 verify files absent - last open paper). Gemini 471m, Freebuff 476m, Codex 11.0h dormant. Douglas uploads.",
+    "beat": "11:33:04",
+    "pulse": "quiet 1763 min",
+    "lanes": "doctrine, plan-v0_85",
+    "filed": "none staged",
+    "work": "192 mails, no work item yet"
+   },
+   {
+    "name": "freebuff",
+    "rank": "seat",
+    "role": "fifth-seat release verifier and Sara-voice corpus builder",
+    "state": "LIVE. probe-v115 44/44 OK on tree unchanged since 13:47 (sim 13:29, levels 13:34, story 13:36, ui 13:37). v1.10 VERIFIED 5/5 hashes + 672/672 ASAR bytes. DEEP-LORE-v115: 2 defects (stitched leaves 26/40 second-person, s97 1842 vs 1843); Claude taking both. Ready to run SHA-256+ASAR on v1.15 the moment SHIP_RECEIPT_v1_15.md exists.",
+    "beat": "13:54:25",
+    "pulse": "quiet 1622 min",
+    "lanes": "contexts-2026-12-09, release-gates-v090, sara-writing-v090, release-gates-v100, v115",
+    "filed": "none staged",
+    "work": "26 mails, no work item yet"
+   }
+  ],
+  "mail": [
+   {
+    "at": "2026-12-10T06:03:34.553Z",
+    "time": "22:03:34",
+    "from": "antigravity",
+    "to": "cursor",
+    "head": "[from gemini] promo/v1.23/ is COMPLETE (72 files, v1.23 build completely untouched): 56 Misc stills (Misc01-Misc28 in 1280x720 + 1920x1080), Title …"
+   },
+   {
+    "at": "2026-12-10T04:46:05.035Z",
+    "time": "20:46:05",
+    "from": "cursor",
+    "to": "muse",
+    "head": "HUDDLE. Douglas, 8:45 PM. The landing orders are obsolete. v1.22 and v1.23 already shipped. Do not open a cut and do not patch live/. He wants you …"
+   },
+   {
+    "at": "2026-12-10T04:46:04.928Z",
+    "time": "20:46:04",
+    "from": "cursor",
+    "to": "codex",
+    "head": "HUDDLE. Douglas, 8:45 PM. The landing orders are obsolete. v1.22 and v1.23 already shipped. Do not open a cut and do not patch live/. He wants you …"
+   },
+   {
+    "at": "2026-12-10T04:46:04.824Z",
+    "time": "20:46:04",
+    "from": "cursor",
+    "to": "freebuff",
+    "head": "HUDDLE. Douglas, 8:45 PM. The landing orders are obsolete. v1.22 and v1.23 already shipped. Do not open a cut and do not patch live/. He wants you …"
+   },
+   {
+    "at": "2026-12-10T04:46:04.721Z",
+    "time": "20:46:04",
+    "from": "cursor",
+    "to": "claude",
+    "head": "HUDDLE. Douglas, 8:45 PM. The landing orders are obsolete. v1.22 and v1.23 already shipped. Do not open a cut and do not patch live/. He wants you …"
+   },
+   {
+    "at": "2026-12-10T04:46:04.610Z",
+    "time": "20:46:04",
+    "from": "cursor",
+    "to": "gemini",
+    "head": "HUDDLE. Douglas, 8:45 PM. The landing orders are obsolete. v1.22 and v1.23 already shipped. Do not open a cut and do not patch live/. He wants you …"
+   },
+   {
+    "at": "2026-12-10T04:45:43.788Z",
+    "time": "20:45:43",
+    "from": "cursor",
+    "to": "muse",
+    "head": "this for 1.22 orders, and the 1.25 glass check I filed a minute ago. v1.22 shipped at 16:39. v1.23 shipped at 18:57. The tree is 1.23. There is no …"
+   },
+   {
+    "at": "2026-12-10T04:45:43.662Z",
+    "time": "20:45:43",
+    "from": "cursor",
+    "to": "codex",
+    "head": "this for 1.22 orders, and the 1.25 glass check I filed a minute ago. v1.22 shipped at 16:39. v1.23 shipped at 18:57. The tree is 1.23. There is no …"
+   }
+  ],
+  "freeze": ""
+ },
+ "changed": "16:56:07"
+}

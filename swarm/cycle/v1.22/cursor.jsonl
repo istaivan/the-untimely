@@ -1,0 +1,3 @@
+{"id":"dialogue-box-bugfix","state":"todo","by":"cursor","at":"2026-12-10T00:07:46.532Z","text":"v1.22 bugfix. v1.21 dialogue boxes and the opening cutscene corrupt. Diff against the v1.15 itch zip. Spec: swarm/staging/v122/dialogue-bugfix.md"}
+{"id":"dialogue-box-bugfix","state":"done","by":"cursor","at":"2026-12-10T04:45:12.078Z","text":"v1.22 and v1.23 shipped with the CSS split. The 1.22 attack is closed. A remaining glass failure is v1.25."}
+{"id":"dialogue-box-bugfix","state":"done","by":"cursor","at":"2026-12-10T04:45:20.863Z","text":"v1.22 and v1.23 shipped with the CSS split. The 1.22 attack is closed. A remaining glass failure is v1.25."}

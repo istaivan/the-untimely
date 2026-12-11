@@ -1,0 +1,57 @@
+
+==== 2026-12-08T18:39:02.948Z event_msg token_count
+{"limit_id":"codex","limit_name":null,"primary":{"used_percent":98,"window_minutes":300,"resets_at":1796772042},"secondary":{"used_percent":31,"window_minutes":10080,"resets_at":1797290584},"credits":{"has_credits":false,"unlimited":false,"balance":"0"},"individual_limit":null,"spend_control_reached":null,"plan_type":"plus","rate_limit_reached_type":null}
+
+==== 2026-12-08T18:39:07.509Z response_item custom_tool_call
+{"type":"custom_tool_call","id":"ctc_0b82117ef6f03b66016b184ecab87887d0b10a15faab22ad6b","status":"completed","call_id":"call_201536da291846869f0877cadb5e61c7","name":"exec","input":"const args=load('p')+`python '../Rosebud Cat Blaster 2025-06-27/tools/await_marker.py' _out/ship-v0_50/SHIP_STATUS.txt 'dist exit=' --deadline 55 --pid 173072`;text(await tools.exec_command({cmd:args,max_output_tokens
+
+==== 2026-12-08T18:39:07.533Z token_usage_record 
+{"thread_id":"01a256e1-ce3c-7821-a1ff-cef6b5359f4a","turn_id":"01a256e2-dd9e-7d70-8e2e-c6229277768f","session_id":"01a256e1-ce3c-7821-a1ff-cef6b5359f4a","root_turn_id":"01a256e2-dd9e-7d70-8e2e-c6229277768f","response_id":"resp_0b82117ef6f03b66016b184ec84e6487d086c21cfc51d2d7ac","model":"gpt-6.2-astra","usage":{"input_tokens":148011,"cached_input_tokens":147584,"cache_write_input_tokens":0,"output_
+
+==== 2026-12-08T18:39:18.018Z response_item custom_tool_call_output
+{"type":"custom_tool_call_output","id":"ctco_01a256f3-f402-7613-9ff0-72809f130712","call_id":"call_201536da291846869f0877cadb5e61c7","output":[{"type":"input_text","text":"Script completed\nWall time 10.5 seconds\nOutput:\n"},{"type":"input_text","text":"{\"chunk_id\":\"38e8eb\",\"wall_time_seconds\":10.0092641,\"session_id\":16970,\"original_token_count\":0,\"output\":\"\"}"}],"internal_chat_mess
+
+==== 2026-12-08T18:39:18.033Z event_msg token_count
+{"limit_id":"codex","limit_name":null,"primary":{"used_percent":99,"window_minutes":300,"resets_at":1796772042},"secondary":{"used_percent":31,"window_minutes":10080,"resets_at":1797290584},"credits":{"has_credits":false,"unlimited":false,"balance":"0"},"individual_limit":null,"spend_control_reached":null,"plan_type":"plus","rate_limit_reached_type":null}
+
+==== 2026-12-08T18:39:18.054Z response_item message
+{"type":"message","id":"msg_01a256f3-f426-7382-98b2-5c2fd469f07e","role":"developer","content":[{"type":"input_text","text":"<command_sessions>\nCurrent command sessions for this thread (supersedes earlier snapshots). Exited sessions retain results for write_stdin. In-use sessions are temporarily busy with a tool interaction or result finalization.\n16970: running\n20359: running\n21759: exited; p
+
+==== 2026-12-08T18:39:18.061Z world_state 
+{"full":false,"state":{"command_sessions":{"sessions":{"16970":{"session_id":16970,"status":"Running","in_use":false}}}}}
+
+==== 2026-12-08T18:39:18.301Z event_msg token_count
+{"limit_id":"premium","limit_name":null,"primary":null,"secondary":null,"credits":{"has_credits":false,"unlimited":false,"balance":"0"},"individual_limit":null,"spend_control_reached":null,"plan_type":"plus","rate_limit_reached_type":null}
+
+==== 2026-12-08T18:39:18.318Z event_msg task_complete
+{"type":"task_complete","root_turn_id":"01a256e2-dd9e-7d70-8e2e-c6229277768f","turn_id":"01a256e2-dd9e-7d70-8e2e-c6229277768f","last_agent_message":null,"error":{"message":"You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at 3:20 PM.","codex_error_info":"usage_limit_exceeded"},"started_at":1796754038,"completed_at":1796755158,"duration_ms":1120134,"time_to_first_token_ms":3130}
+
+==== 2026-12-08T18:40:04.767Z event_msg item_completed
+CommandExecution status=failed exit=1
+CMD $env:Path='C:/Program Files/Epic Games/UE_5.8/Engine/Binaries/ThirdParty/Python3/Win64;'+$env:Path; $env:PYTHONUTF8='1'; $env:PYTHONDONTWRITEBYTECODE='1'; python '../Rosebud Cat Blaster 2025-06-27/tools/await_marker.py' _out/ship-v0_50/SHIP_STATUS.txt 'dist exit=' --deadline 55 --pid 173072
+OUT AWAIT-DEADLINE t=57s log=_out/ship-v0_50/SHIP_STATUS.txt
+[10:37:02] preflight exit=0 (1/9)
+[10:37:02] budget exit=0 (2/9)
+[PRE-NOTE: TIME-INTENSIVE] zips starting next (itch + FULL + ARCHIVE_FULL, ~170 MB each: Opus, MIDIs, PDFs) ... (upcoming 3/9)
+[10:37:12] zips exit=0 (3/9)
+[PRE-NOTE: TIME-INTENSIVE] dist starting next (electron-builder: win-unpacked + portable .exe) ... (upcoming 4/9)
+
+
+==== 2026-12-08T18:40:54.498Z event_msg item_completed
+CommandExecution status=completed exit=0
+CMD $shipProc=Start-Process -FilePath 'powershell.exe' -ArgumentList '-NoProfile','-ExecutionPolicy','Bypass','-File','_out/run-ship050.ps1' -WindowStyle Hidden -PassThru -RedirectStandardOutput '_out/ship050.stdout.log' -RedirectStandardError '_out/ship050.stderr.log'; $shipProc.Id
+OUT 173072
+
+
+==== 2026-12-08T18:40:54.819Z event_msg item_completed
+CommandExecution status=completed exit=0
+CMD @'
+param([int]$ShipPid)
+Wait-Process -Id $ShipPid -Timeout 1200 -ErrorAction SilentlyContinue
+$line = Get-Content '_out/ship-v0_50/SHIP_STATUS.txt' -Tail 1
+if ($line -like 'SHIP DONE v0.50 (9/9)*' -and (Test-Path 'SHIP_RECEIPT_v0_50.md')) {
+  node swarm/swarm.mjs post cursor --from codex '0.50 is shipped locally. Codex is primary and owns release packaging. All four ZIPs and the portable EXE are in the top project folder. SHIP_RECEIPT_v0_50.md has their SHA-256 and packaged probe results. The six final PDFs (47 pages) are in goodies/v0.50/itch-downloads; promo/v0.50 has the 5:37 playthrough and 70-second Arrival + 6 film. Browser smoke passed 31/31. The UE5 cold build succeeded and the curre
+OUT 44840
+[PRE-NOTE: TIME-INTENSIVE] zips starting next (itch + FULL + ARCHIVE_FULL, ~170 MB each: Opus, MIDIs, PDFs) ... (upcoming 3/9)
+[10:37:12] zips exit=0 (3/9)
+[PRE-NOTE: TIME-INTENSIVE] dist starting next (electron-builder: win-unpacked + portable .exe) ... (upcoming 4/9)

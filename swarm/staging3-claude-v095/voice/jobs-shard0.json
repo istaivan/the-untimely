@@ -1,0 +1,56 @@
+[
+ {
+  "carrier": "fogarty",
+  "file": "fogarty_03-04.mp3",
+  "a": 57,
+  "b": 57,
+  "id": "pres-know-neither"
+ },
+ {
+  "carrier": "fogarty",
+  "file": "fogarty_03-04.mp3",
+  "a": 18,
+  "b": 18,
+  "id": "pres-subdues-without-fighting"
+ },
+ {
+  "carrier": "fogarty",
+  "file": "fogarty_03-04.mp3",
+  "a": 12,
+  "b": 12,
+  "id": "pres-not-besiege"
+ },
+ {
+  "carrier": "fogarty",
+  "file": "fogarty_03-04.mp3",
+  "a": 107,
+  "b": 108,
+  "id": "pres-pound-against-grain"
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_06.mp3",
+  "id": "counsel-modus-operandi",
+  "find": "it is a modus operandi of soul-discipline."
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_07.mp3",
+  "id": "counsel-stigma",
+  "find": "Put a stigma on a calling, and its followers adjust their morals to it."
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_04.mp3",
+  "id": "counsel-right-to-live",
+  "find": "it is true courage to live when it is right to live, and to die only when it is right to die.",
+  "lead": 0.22
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_11.mp3",
+  "id": "counsel-calmness",
+  "find": "Calmness of behaviour, composure of mind, should not be disturbed by passion of any kind.",
+  "lead": 0.22
+ }
+]

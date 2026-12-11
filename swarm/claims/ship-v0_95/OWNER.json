@@ -1,0 +1,12 @@
+{
+  "lane": "ship-v0_95",
+  "owner": "claude",
+  "pid": null,
+  "writes": [
+    "swarm/staging3-claude-v095"
+  ],
+  "task": "Douglas 12-09 09:27 local: claude solo-ships v0.95 (consolidate owed promises + photoreal Claudia/Sara endgame cutscenes + long Claudia counsel voice + plot to carry it)",
+  "claimedAt": 1796837421404,
+  "heartbeat": 1796837421404,
+  "status": "working"
+}

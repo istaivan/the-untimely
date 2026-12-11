@@ -1,0 +1,12 @@
+{"id":"claude-m1-openai-review","state":"doing","by":"claude","at":"2026-12-09T10:19:02.785Z","text":"214 OpenAI tiles + Claudia-120 rejection flags"}
+{"id":"claude-m2-cast-map","state":"todo","by":"claude","at":"2026-12-09T10:19:03.010Z","text":"Distinct Near/Males cast map for every female/male key"}
+{"id":"claude-m3-atlas-candidate","state":"todo","by":"claude","at":"2026-12-09T10:19:03.257Z","text":"Candidate portrait crops/contact sheets/WebP in staging3"}
+{"id":"claude-m4-era-plates","state":"todo","by":"claude","at":"2026-12-09T10:19:03.421Z","text":"Episode-gated era plates for dialogue/gameplay/splash"}
+{"id":"claude-cheat-qa","state":"todo","by":"claude","at":"2026-12-09T10:32:09.380Z","text":"Independent probe for Shift+U/K/D/G/E and keyboard regressions"}
+{"id":"claude-sara-mystery","state":"doing","by":"claude","at":"2026-12-09T10:41:07.475Z","text":"Sara visual verdicts + anonymous plot lattice + future reveal spec"}
+{"id":"claude-war-qa","state":"todo","by":"claude","at":"2026-12-09T10:44:12.301Z","text":"Probe war reachability, victory once, credits exit, skip/ESC/cheat safety"}
+{"id":"claude-m1-openai-review","state":"done","by":"claude","at":"2026-12-09T11:02:37.521Z","text":"Verdicts filed in swarm/reports/openai-tiles-review-claude.md"}
+{"id":"claude-voiceblend-oracle","state":"doing","by":"claude","at":"2026-12-09T11:13:34.468Z","text":"Blind black-box voiceblend validator + 200-generation variance gate"}
+{"id":"claude-m4-era-plates","state":"done","by":"claude","at":"2026-12-09T11:14:40.998Z","text":"Nine episode plates are in live and on the side panel"}
+{"id":"claude-cheat-qa","state":"doing","by":"claude","at":"2026-12-09T11:14:40.998Z","text":"Landed run: 13 ok, then the page crashed before Shift+G, Shift+E, and the initials row"}
+{"id":"claude-war-qa","state":"doing","by":"claude","at":"2026-12-09T11:14:40.998Z","text":"Ran 6 ok / 1 not. The not is Keeping 13, whose ordinary ending also rolls credits"}

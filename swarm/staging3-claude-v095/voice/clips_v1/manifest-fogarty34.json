@@ -1,0 +1,1250 @@
+[
+ {
+  "output": "pres-supreme-excellence.opus",
+  "output_sha256": "22a588efccfbcb793742c3adc685a57250a035673e9ee7fcb556f0b15523d44c",
+  "bytes": 19194,
+  "seconds": 4.512,
+  "weights": {
+   "carrier_A": 0.45,
+   "timbre_B": 0.55
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.03,
+   "tempo_scale": 0.97,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "fogarty_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     50.21,
+     54.589999999999996
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.53,
+   "peak_db": -2.75,
+   "mel_cosine_to_A": 0.0323,
+   "mel_cosine_to_B": 0.8938,
+   "mel_l2_shift_from_A": 7.1349
+  },
+  "whisper_heard": "Supreme excellence consists in breaking the enemy's resistance without fighting.",
+  "expected_text": "Supreme excellence consists in breaking the enemy's resistance without fighting.",
+  "false_friend_pass": true,
+  "id": "pres-supreme-excellence",
+  "text": "Supreme excellence consists in breaking the enemy's resistance without fighting.",
+  "carrier": "fogarty",
+  "seg": [
+   "fogarty_03-04.mp3",
+   7,
+   7
+  ]
+ },
+ {
+  "output": "pres-balk-plans.opus",
+  "output_sha256": "6c16e8a9a2197077e82fb5b1935ed04dac5d7ae0dd53eeb52ddbc4ef413b858e",
+  "bytes": 15153,
+  "seconds": 3.599,
+  "weights": {
+   "carrier_A": 0.45,
+   "timbre_B": 0.55
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.03,
+   "tempo_scale": 0.97,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "fogarty_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     55.690000000000005,
+     59.19
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.89,
+   "peak_db": -3.15,
+   "mel_cosine_to_A": 0.5358,
+   "mel_cosine_to_B": 0.8061,
+   "mel_l2_shift_from_A": 5.7034
+  },
+  "whisper_heard": "Thus, the highest form of generalship is to balk the enemy's plans.",
+  "expected_text": "Thus, the highest form of generalship is to balk the enemy's plans.",
+  "false_friend_pass": true,
+  "id": "pres-balk-plans",
+  "text": "Thus, the highest form of generalship is to balk the enemy's plans.",
+  "carrier": "fogarty",
+  "seg": [
+   "fogarty_03-04.mp3",
+   8,
+   8
+  ]
+ },
+ {
+  "output": "pres-whole-and-intact.opus",
+  "output_sha256": "42fe95a45dff017ca49bd641544b2e15d5d37f52e203a4d26e125c765a00b1e9",
+  "bytes": 22534,
+  "seconds": 5.297,
+  "weights": {
+   "carrier_A": 0.45,
+   "timbre_B": 0.55
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.03,
+   "tempo_scale": 0.97,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "fogarty_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     27.189999999999998,
+     32.33
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -18.59,
+   "peak_db": -2.99,
+   "mel_cosine_to_A": 0.4756,
+   "mel_cosine_to_B": 0.788,
+   "mel_l2_shift_from_A": 6.6869
+  },
+  "whisper_heard": "In the practical art of war, the best thing of all is to take the enemy's country whole and intact.",
+  "expected_text": "In the practical art of war, the best thing of all is to take the enemy's country whole and intact.",
+  "false_friend_pass": true,
+  "id": "pres-whole-and-intact",
+  "text": "In the practical art of war, the best thing of all is to take the enemy's country whole and intact.",
+  "carrier": "fogarty",
+  "seg": [
+   "fogarty_03-04.mp3",
+   2,
+   2
+  ]
+ },
+ {
+  "output": "pres-shatter-not-so-good.opus",
+  "output_sha256": "72110a17647eb3b61d2764ed5322cbb098c3da0c37022d8f368254cf27b6911f",
+  "bytes": 11142,
+  "seconds": 2.657,
+  "weights": {
+   "carrier_A": 0.45,
+   "timbre_B": 0.55
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.03,
+   "tempo_scale": 0.97,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "fogarty_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     32.75,
+     35.33
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.94,
+   "peak_db": -2.05,
+   "mel_cosine_to_A": 0.4735,
+   "mel_cosine_to_B": 0.8299,
+   "mel_l2_shift_from_A": 4.7968
+  },
+  "whisper_heard": "To shatter and destroy it is not so good.",
+  "expected_text": "To shatter and destroy it is not so good.",
+  "false_friend_pass": true,
+  "id": "pres-shatter-not-so-good",
+  "text": "To shatter and destroy it is not so good.",
+  "carrier": "fogarty",
+  "seg": [
+   "fogarty_03-04.mp3",
+   3,
+   3
+  ]
+ },
+ {
+  "output": "pres-know-enemy-know-yourself.opus",
+  "output_sha256": "70b784f44014075073ec8253581e1230508f0ee854b9651a8a7b5ada27642849",
+  "bytes": 26247,
+  "seconds": 6.199,
+  "weights": {
+   "carrier_A": 0.45,
+   "timbre_B": 0.55
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.03,
+   "tempo_scale": 0.97,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "fogarty_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     246.58999999999997,
+     252.61
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.48,
+   "peak_db": -2.49,
+   "mel_cosine_to_A": 0.4485,
+   "mel_cosine_to_B": 0.8251,
+   "mel_l2_shift_from_A": 5.8578
+  },
+  "whisper_heard": "It's the saying, if you know the enemy and know yourself, you need not fear the result of a hundred battles.",
+  "expected_text": "Hence the saying, if you know the enemy and know yourself, you need not fear the result of a hundred battles.",
+  "false_friend_pass": false,
+  "id": "pres-know-enemy-know-yourself",
+  "text": "Hence the saying, if you know the enemy and know yourself, you need not fear the result of a hundred battles.",
+  "carrier": "fogarty",
+  "seg": [
+   "fogarty_03-04.mp3",
+   53,
+   54
+  ]
+ },
+ {
+  "output": "pres-know-neither.opus",
+  "output_sha256": "fd26ca16dca7783fa059c426cb7fcf52dac6dfa647fbfc527a14fdd72efd4bb9",
+  "bytes": 20567,
+  "seconds": 4.841,
+  "weights": {
+   "carrier_A": 0.45,
+   "timbre_B": 0.55
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.03,
+   "tempo_scale": 0.97,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "fogarty_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     259.17,
+     263.87
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.2,
+   "peak_db": -2.38,
+   "mel_cosine_to_A": 0.2497,
+   "mel_cosine_to_B": 0.7691,
+   "mel_l2_shift_from_A": 6.7521
+  },
+  "whisper_heard": "If you know neither the enemy nor yourself, you will succumb in every battle.",
+  "expected_text": "If you know neither the enemy nor yourself, you will succumb in every battle.",
+  "false_friend_pass": true,
+  "id": "pres-know-neither",
+  "text": "If you know neither the enemy nor yourself, you will succumb in every battle.",
+  "carrier": "fogarty",
+  "seg": [
+   "fogarty_03-04.mp3",
+   57,
+   57
+  ]
+ },
+ {
+  "output": "pres-beyond-possibility-defeat.opus",
+  "output_sha256": "50592526b0f3bebcdc0c3cc0c8972437cc246015c15efb933f79d31d7d67eba5",
+  "bytes": 37289,
+  "seconds": 8.822,
+  "weights": {
+   "carrier_A": 0.45,
+   "timbre_B": 0.55
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.03,
+   "tempo_scale": 0.97,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "fogarty_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     272.13,
+     280.69
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.72,
+   "peak_db": -2.18,
+   "mel_cosine_to_A": 0.2654,
+   "mel_cosine_to_B": 0.8383,
+   "mel_l2_shift_from_A": 6.7062
+  },
+  "whisper_heard": "Sun Tzu said, the good fighters of old first put themselves beyond the possibility of defeat, and then waited for an opportunity of defeating the enemy.",
+  "expected_text": "Sun Tzu said, the good fighters of old first put themselves beyond the possibility of defeat and then waited for an opportunity of defeating the enemy.",
+  "false_friend_pass": true,
+  "id": "pres-beyond-possibility-defeat",
+  "text": "Sun Tzu said, the good fighters of old first put themselves beyond the possibility of defeat and then waited for an opportunity of defeating the enemy.",
+  "carrier": "fogarty",
+  "seg": [
+   "fogarty_03-04.mp3",
+   59,
+   60
+  ]
+ },
+ {
+  "output": "pres-provided-by-enemy.opus",
+  "output_sha256": "617eb682ee3f83d18c58b00f63d794f3fb4f3521f76b1d456139b1fae8e91078",
+  "bytes": 35171,
+  "seconds": 8.203,
+  "weights": {
+   "carrier_A": 0.45,
+   "timbre_B": 0.55
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.03,
+   "tempo_scale": 0.97,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "fogarty_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     281.19,
+     289.15
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.34,
+   "peak_db": -3.36,
+   "mel_cosine_to_A": 0.0157,
+   "mel_cosine_to_B": 0.8751,
+   "mel_l2_shift_from_A": 7.8764
+  },
+  "whisper_heard": "To secure ourselves against defeat lies in our own hands, but the opportunity of defeating the enemy is provided by the enemy himself.",
+  "expected_text": "To secure ourselves against defeat lies in our own hands, but the opportunity of defeating the enemy is provided by the enemy himself.",
+  "false_friend_pass": true,
+  "id": "pres-provided-by-enemy",
+  "text": "To secure ourselves against defeat lies in our own hands, but the opportunity of defeating the enemy is provided by the enemy himself.",
+  "carrier": "fogarty",
+  "seg": [
+   "fogarty_03-04.mp3",
+   61,
+   62
+  ]
+ },
+ {
+  "output": "pres-seeks-battle-after.opus",
+  "output_sha256": "7bebd34c49333dcd832ef7b883c7250a2fc3fcc731b70fd3d3da5efc828886fb",
+  "bytes": 45656,
+  "seconds": 10.801,
+  "weights": {
+   "carrier_A": 0.45,
+   "timbre_B": 0.55
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.03,
+   "tempo_scale": 0.97,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "fogarty_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     390.25,
+     400.72999999999996
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.15,
+   "peak_db": -2.31,
+   "mel_cosine_to_A": 0.141,
+   "mel_cosine_to_B": 0.8521,
+   "mel_l2_shift_from_A": 6.8875
+  },
+  "whisper_heard": "Thus it is that in war, the victorious strategist only seeks battle after the victory has been won. Whereas he who is destined to defeat first, fights and afterwards looks for victory.",
+  "expected_text": "Thus it is that in war the victorious strategist only seeks battle after the victory has been won, whereas he who is destined to defeat first fights and afterwards looks for victory.",
+  "false_friend_pass": true,
+  "id": "pres-seeks-battle-after",
+  "text": "Thus it is that in war the victorious strategist only seeks battle after the victory has been won, whereas he who is destined to defeat first fights and afterwards looks for victory.",
+  "carrier": "fogarty",
+  "seg": [
+   "fogarty_03-04.mp3",
+   91,
+   93
+  ]
+ },
+ {
+  "output": "pres-clever-fighter.opus",
+  "output_sha256": "5fb5b6b6da7dbd6eabf63f7ee8bf46df2dbe315af12c0048067b6b23d755a95f",
+  "bytes": 26698,
+  "seconds": 6.241,
+  "weights": {
+   "carrier_A": 0.45,
+   "timbre_B": 0.55
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.03,
+   "tempo_scale": 0.97,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "fogarty_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     358.15,
+     364.21
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -18.73,
+   "peak_db": -2.65,
+   "mel_cosine_to_A": 0.2328,
+   "mel_cosine_to_B": 0.769,
+   "mel_l2_shift_from_A": 6.9776
+  },
+  "whisper_heard": "What the ancients called a clever fighter is one who not only wins, but excels in winning with ease.",
+  "expected_text": "What the ancients called a clever fighter is one who not only wins, but excels in winning with ease.",
+  "false_friend_pass": true,
+  "id": "pres-clever-fighter",
+  "text": "What the ancients called a clever fighter is one who not only wins, but excels in winning with ease.",
+  "carrier": "fogarty",
+  "seg": [
+   "fogarty_03-04.mp3",
+   81,
+   82
+  ]
+ },
+ {
+  "output": "pres-irritation-swarming-ants.opus",
+  "output_sha256": "e9272d7ec8dc66c7db4c8ee34ac3b71139d16b00aa26c1c518424b4fd98db266",
+  "bytes": 50137,
+  "seconds": 11.955,
+  "weights": {
+   "carrier_A": 0.45,
+   "timbre_B": 0.55
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.03,
+   "tempo_scale": 0.97,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "fogarty_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     87.27,
+     98.87
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.4,
+   "peak_db": -2.78,
+   "mel_cosine_to_A": 0.8264,
+   "mel_cosine_to_B": 0.8132,
+   "mel_l2_shift_from_A": 3.8809
+  },
+  "whisper_heard": "The General, unable to control his irritation, will launch his men to the assault like swarming ants, with the result that one-third of his men are slain, while the town still remains untaken.",
+  "expected_text": "The general, unable to control his irritation, will launch his men to the assault like swarming ants, with the result that one-third of his men are slain, while the town still remains untaken.",
+  "false_friend_pass": true,
+  "id": "pres-irritation-swarming-ants",
+  "text": "The general, unable to control his irritation, will launch his men to the assault like swarming ants, with the result that one-third of his men are slain, while the town still remains untaken.",
+  "carrier": "fogarty",
+  "seg": [
+   "fogarty_03-04.mp3",
+   15,
+   16
+  ]
+ },
+ {
+  "output": "pres-subdues-without-fighting.opus",
+  "output_sha256": "193f11e8dc8a798056a8a7259563ae6085072dbc41c69a8f6d8d1a78e79317fd",
+  "bytes": 18381,
+  "seconds": 4.239,
+  "weights": {
+   "carrier_A": 0.45,
+   "timbre_B": 0.55
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.03,
+   "tempo_scale": 0.97,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "fogarty_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     102.61,
+     106.73
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.28,
+   "peak_db": -2.55,
+   "mel_cosine_to_A": 0.2305,
+   "mel_cosine_to_B": 0.8581,
+   "mel_l2_shift_from_A": 6.9971
+  },
+  "whisper_heard": "Therefore, the skillful leader subdues the enemy's troops without any fighting.",
+  "expected_text": "Therefore, the skillful leader subdues the enemy's troops without any fighting.",
+  "false_friend_pass": true,
+  "id": "pres-subdues-without-fighting",
+  "text": "Therefore, the skillful leader subdues the enemy's troops without any fighting.",
+  "carrier": "fogarty",
+  "seg": [
+   "fogarty_03-04.mp3",
+   18,
+   18
+  ]
+ },
+ {
+  "output": "pres-attacking-by-stratagem.opus",
+  "output_sha256": "049528f9220d7ab71bf3ccb80b0801737ead79dd440e6bfb39c0dff27b29d421",
+  "bytes": 11147,
+  "seconds": 2.595,
+  "weights": {
+   "carrier_A": 0.45,
+   "timbre_B": 0.55
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.03,
+   "tempo_scale": 0.97,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "fogarty_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     122.55,
+     125.07000000000001
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -22.21,
+   "peak_db": -3.19,
+   "mel_cosine_to_A": -0.0741,
+   "mel_cosine_to_B": 0.7989,
+   "mel_l2_shift_from_A": 7.1666
+  },
+  "whisper_heard": "This is the method of attacking by stratagem.",
+  "expected_text": "This is the method of attacking by stratagem.",
+  "false_friend_pass": true,
+  "id": "pres-attacking-by-stratagem",
+  "text": "This is the method of attacking by stratagem.",
+  "carrier": "fogarty",
+  "seg": [
+   "fogarty_03-04.mp3",
+   23,
+   23
+  ]
+ },
+ {
+  "output": "pres-no-mistakes-certainty.opus",
+  "output_sha256": "8458c517055a0a98d20718c00a0e8cae1ebb11e2f922cccbd8c6cecd50f4d89c",
+  "bytes": 28789,
+  "seconds": 6.759,
+  "weights": {
+   "carrier_A": 0.45,
+   "timbre_B": 0.55
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.03,
+   "tempo_scale": 0.97,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "fogarty_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     374.21,
+     380.77
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.92,
+   "peak_db": -2.68,
+   "mel_cosine_to_A": 0.2208,
+   "mel_cosine_to_B": 0.8386,
+   "mel_l2_shift_from_A": 6.8196
+  },
+  "whisper_heard": "Making no mistakes is what establishes the certainty of victory, for it means conquering an enemy that is already defeated.",
+  "expected_text": "Making no mistakes is what establishes the certainty of victory, for it means conquering an enemy that is already defeated.",
+  "false_friend_pass": true,
+  "id": "pres-no-mistakes-certainty",
+  "text": "Making no mistakes is what establishes the certainty of victory, for it means conquering an enemy that is already defeated.",
+  "carrier": "fogarty",
+  "seg": [
+   "fogarty_03-04.mp3",
+   86,
+   87
+  ]
+ },
+ {
+  "output": "pres-bulwark-of-state.opus",
+  "output_sha256": "822682be7b29aca2c32941a8f31b19a7b2f4c8447d4d1832303974192a8e8774",
+  "bytes": 27103,
+  "seconds": 6.449,
+  "weights": {
+   "carrier_A": 0.45,
+   "timbre_B": 0.55
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.03,
+   "tempo_scale": 0.97,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "fogarty_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     154.91,
+     161.17000000000002
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.01,
+   "peak_db": -3.0,
+   "mel_cosine_to_A": -0.1271,
+   "mel_cosine_to_B": 0.8316,
+   "mel_l2_shift_from_A": 8.1823
+  },
+  "whisper_heard": "Now the general is the bulwark of the state. If a bulwark is complete at all points, the state will be strong.",
+  "expected_text": "Now the general is the bulwark of the state. If the bulwark is complete at all points, the state will be strong.",
+  "false_friend_pass": false,
+  "id": "pres-bulwark-of-state",
+  "text": "Now the general is the bulwark of the state. If the bulwark is complete at all points, the state will be strong.",
+  "carrier": "fogarty",
+  "seg": [
+   "fogarty_03-04.mp3",
+   31,
+   32
+  ]
+ },
+ {
+  "output": "pres-know-how-to-conquer.opus",
+  "output_sha256": "806ab63f99e0a4d919ddc7c29e28c0840ab2b03fdae83cb0edb5f63016269175",
+  "bytes": 23417,
+  "seconds": 5.669,
+  "weights": {
+   "carrier_A": 0.45,
+   "timbre_B": 0.55
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.03,
+   "tempo_scale": 0.97,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "fogarty_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     295.57,
+     301.07
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.1,
+   "peak_db": -2.4,
+   "mel_cosine_to_A": -0.1365,
+   "mel_cosine_to_B": 0.7895,
+   "mel_l2_shift_from_A": 9.9339
+  },
+  "whisper_heard": "Hence the saying, one may know how to conquer without being able to do it.",
+  "expected_text": "Hence the saying, one may know how to conquer without being able to do it.",
+  "false_friend_pass": true,
+  "id": "pres-know-how-to-conquer",
+  "text": "Hence the saying, one may know how to conquer without being able to do it.",
+  "carrier": "fogarty",
+  "seg": [
+   "fogarty_03-04.mp3",
+   65,
+   65
+  ]
+ },
+ {
+  "output": "pres-neither-reputation.opus",
+  "output_sha256": "d9c0e1d72c7180cc4b8ed7c84eecdb55a981aee9189f10e538a1950eba429684",
+  "bytes": 20344,
+  "seconds": 4.798,
+  "weights": {
+   "carrier_A": 0.45,
+   "timbre_B": 0.55
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.03,
+   "tempo_scale": 0.97,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "fogarty_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     365.17,
+     369.83
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.3,
+   "peak_db": -2.53,
+   "mel_cosine_to_A": 0.3902,
+   "mel_cosine_to_B": 0.7725,
+   "mel_l2_shift_from_A": 6.2551
+  },
+  "whisper_heard": "Hence, his victories bring him neither reputation for wisdom nor credit for courage.",
+  "expected_text": "Hence his victories bring him neither reputation for wisdom, nor credit for courage.",
+  "false_friend_pass": true,
+  "id": "pres-neither-reputation",
+  "text": "Hence his victories bring him neither reputation for wisdom, nor credit for courage.",
+  "carrier": "fogarty",
+  "seg": [
+   "fogarty_03-04.mp3",
+   83,
+   84
+  ]
+ },
+ {
+  "output": "pres-not-besiege.opus",
+  "output_sha256": "2f8796c40e64e79846eaf8381256123502b003fb4caca52d680c5f07fae3c73e",
+  "bytes": 18955,
+  "seconds": 4.489,
+  "weights": {
+   "carrier_A": 0.45,
+   "timbre_B": 0.55
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.03,
+   "tempo_scale": 0.97,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "fogarty_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     71.59,
+     75.95
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -18.66,
+   "peak_db": -3.29,
+   "mel_cosine_to_A": 0.4172,
+   "mel_cosine_to_B": 0.8126,
+   "mel_l2_shift_from_A": 6.0624
+  },
+  "whisper_heard": "The rule is not to besiege walled cities if it can possibly be avoided.",
+  "expected_text": "The rule is not to besiege walled cities if it can possibly be avoided.",
+  "false_friend_pass": true,
+  "id": "pres-not-besiege",
+  "text": "The rule is not to besiege walled cities if it can possibly be avoided.",
+  "carrier": "fogarty",
+  "seg": [
+   "fogarty_03-04.mp3",
+   12,
+   12
+  ]
+ },
+ {
+  "output": "pres-disastrous-siege.opus",
+  "output_sha256": "84f20a043c4af0b5aa385eccbf127b9c9ec53e2865d49d4915c3785ef48bcb40",
+  "bytes": 10393,
+  "seconds": 2.424,
+  "weights": {
+   "carrier_A": 0.45,
+   "timbre_B": 0.55
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.03,
+   "tempo_scale": 0.97,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "fogarty_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     99.47,
+     101.83000000000001
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -22.36,
+   "peak_db": -2.75,
+   "mel_cosine_to_A": 0.2029,
+   "mel_cosine_to_B": 0.8824,
+   "mel_l2_shift_from_A": 5.1241
+  },
+  "whisper_heard": "Such are the disastrous effects of a siege.",
+  "expected_text": "Such are the disastrous effects of a siege.",
+  "false_friend_pass": true,
+  "id": "pres-disastrous-siege",
+  "text": "Such are the disastrous effects of a siege.",
+  "carrier": "fogarty",
+  "seg": [
+   "fogarty_03-04.mp3",
+   17,
+   17
+  ]
+ },
+ {
+  "output": "pres-consummate-leader.opus",
+  "output_sha256": "1e6a794ba6c506b491d6e389dac3dd682d38969fe96f68e00a4c10734dfb6645",
+  "bytes": 38144,
+  "seconds": 8.942,
+  "weights": {
+   "carrier_A": 0.45,
+   "timbre_B": 0.55
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.03,
+   "tempo_scale": 0.97,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "fogarty_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     402.07,
+     410.75
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.52,
+   "peak_db": -2.92,
+   "mel_cosine_to_A": -0.2883,
+   "mel_cosine_to_B": 0.8591,
+   "mel_l2_shift_from_A": 8.8571
+  },
+  "whisper_heard": "The consummate leader cultivates the moral law and strictly adheres to method and discipline. Thus it is in his power to control success.",
+  "expected_text": "The consummate leader cultivates the moral law and strictly adheres to method and discipline. Thus it is in his power to control success.",
+  "false_friend_pass": true,
+  "id": "pres-consummate-leader",
+  "text": "The consummate leader cultivates the moral law and strictly adheres to method and discipline. Thus it is in his power to control success.",
+  "carrier": "fogarty",
+  "seg": [
+   "fogarty_03-04.mp3",
+   94,
+   96
+  ]
+ },
+ {
+  "output": "pres-security-against-defeat.opus",
+  "output_sha256": "5d3204c9d1f8465b1d7d69b2dfd38d4b45672088007efafb1611985396c5cc0b",
+  "bytes": 26131,
+  "seconds": 6.179,
+  "weights": {
+   "carrier_A": 0.45,
+   "timbre_B": 0.55
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.03,
+   "tempo_scale": 0.97,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "fogarty_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     302.34999999999997,
+     308.34999999999997
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -18.91,
+   "peak_db": -2.69,
+   "mel_cosine_to_A": 0.5802,
+   "mel_cosine_to_B": 0.8593,
+   "mel_l2_shift_from_A": 5.6045
+  },
+  "whisper_heard": "Purity against defeat implies defensive tactics. Ability to defeat the enemy means taking the offensive.",
+  "expected_text": "Security against defeat implies defensive tactics. Ability to defeat the enemy means taking the offensive.",
+  "false_friend_pass": false,
+  "id": "pres-security-against-defeat",
+  "text": "Security against defeat implies defensive tactics. Ability to defeat the enemy means taking the offensive.",
+  "carrier": "fogarty",
+  "seg": [
+   "fogarty_03-04.mp3",
+   66,
+   67
+  ]
+ },
+ {
+  "output": "pres-secret-recesses.opus",
+  "output_sha256": "9f85f3fab4482dd09bc5154dea3138bca710d70929ba97ad1f02d2415c905304",
+  "bytes": 40323,
+  "seconds": 9.586,
+  "weights": {
+   "carrier_A": 0.45,
+   "timbre_B": 0.55
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.03,
+   "tempo_scale": 0.97,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "fogarty_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     316.33,
+     325.63
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.67,
+   "peak_db": -1.15,
+   "mel_cosine_to_A": 0.2862,
+   "mel_cosine_to_B": 0.8477,
+   "mel_l2_shift_from_A": 6.1151
+  },
+  "whisper_heard": "The general who is skilled in defense hides in the most secret recesses of the earth. He who is skilled in attack flashes forth from the topmost heights of heaven.",
+  "expected_text": "The general who is skilled in defense hides in the most secret recesses of the earth. He who is skilled in attack flashes forth from the topmost heights of heaven.",
+  "false_friend_pass": true,
+  "id": "pres-secret-recesses",
+  "text": "The general who is skilled in defense hides in the most secret recesses of the earth. He who is skilled in attack flashes forth from the topmost heights of heaven.",
+  "carrier": "fogarty",
+  "seg": [
+   "fogarty_03-04.mp3",
+   70,
+   71
+  ]
+ },
+ {
+  "output": "pres-ken-of-common-herd.opus",
+  "output_sha256": "3c6a000270d049b21a96192f0ee88b1137bbbc12b5248a936485a5f2ed26328c",
+  "bytes": 23366,
+  "seconds": 5.518,
+  "weights": {
+   "carrier_A": 0.45,
+   "timbre_B": 0.55
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.03,
+   "tempo_scale": 0.97,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "fogarty_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     333.25,
+     338.60999999999996
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.23,
+   "peak_db": -2.08,
+   "mel_cosine_to_A": 0.1571,
+   "mel_cosine_to_B": 0.7813,
+   "mel_l2_shift_from_A": 7.6795
+  },
+  "whisper_heard": "To see victory only when it is within the ken of the common herd is not the acme of excellence.",
+  "expected_text": "To see victory only when it is within the ken of the common herd is not the acme of excellence.",
+  "false_friend_pass": true,
+  "id": "pres-ken-of-common-herd",
+  "text": "To see victory only when it is within the ken of the common herd is not the acme of excellence.",
+  "carrier": "fogarty",
+  "seg": [
+   "fogarty_03-04.mp3",
+   74,
+   75
+  ]
+ },
+ {
+  "output": "pres-pound-against-grain.opus",
+  "output_sha256": "24cff8fd4827e04bec96fb20e47913682c29819e3c950a3b0130736d7f856f26",
+  "bytes": 27918,
+  "seconds": 6.594,
+  "weights": {
+   "carrier_A": 0.45,
+   "timbre_B": 0.55
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.03,
+   "tempo_scale": 0.97,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "fogarty_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     437.39,
+     443.78999999999996
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -18.95,
+   "peak_db": -3.16,
+   "mel_cosine_to_A": -0.0215,
+   "mel_cosine_to_B": 0.797,
+   "mel_l2_shift_from_A": 8.104
+  },
+  "whisper_heard": "A victorious army opposed to a routed one is as a pound's weight placed in the scale against a single grain.",
+  "expected_text": "A victorious army opposed to a routed one is as a pound's weight placed in the scale against a single grain.",
+  "false_friend_pass": true,
+  "id": "pres-pound-against-grain",
+  "text": "A victorious army opposed to a routed one is as a pound's weight placed in the scale against a single grain.",
+  "carrier": "fogarty",
+  "seg": [
+   "fogarty_03-04.mp3",
+   107,
+   108
+  ]
+ }
+]

@@ -1,0 +1,26 @@
+{
+  "lane": "photo-v0_82",
+  "owner": "gemini",
+  "pid": null,
+  "writes": [
+    "live",
+    "tools",
+    "docs",
+    "promo",
+    "goodies",
+    "_out",
+    "VERSION",
+    "package.json",
+    "ROADMAP.md",
+    "HANDOFF.md",
+    "README.md",
+    "CHECKLIST.md",
+    "itch_description.txt",
+    "OTHER-JAM-ELEMENTS.txt"
+  ],
+  "task": "v0.82 photoreal portraits (Belated pipeline), talking-head sync, Claudia era cutscene strips",
+  "claimedAt": 1796846104000,
+  "heartbeat": 1796846104000,
+  "status": "working",
+  "note": "Douglas authorized Gemini 4 Neon (seat gemini) to take PRIMARY & SHIP OWNER for v1.00 after Muse-Wonder hit its weekly limit. v0.95 is shipped and green (9/9)."
+}

@@ -1,0 +1,12 @@
+{
+  "lane": "verify-v0_70",
+  "owner": "cursor",
+  "pid": null,
+  "writes": [
+    "swarm/reports/v070-verify.md"
+  ],
+  "task": "five top-folder hashes vs the v0.70 receipt; report only, after SHIP DONE",
+  "claimedAt": 1796769983458,
+  "heartbeat": 1796769983458,
+  "status": "working"
+}

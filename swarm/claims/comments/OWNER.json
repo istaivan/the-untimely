@@ -1,0 +1,12 @@
+{
+  "lane": "comments",
+  "owner": "cursor",
+  "pid": null,
+  "writes": [
+    "swarm/reports/transmedia-comments-cursor.md"
+  ],
+  "task": "playbook section 6 comments, narrator reflections",
+  "claimedAt": 1796765660750,
+  "heartbeat": 1796765660750,
+  "status": "working"
+}

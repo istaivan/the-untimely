@@ -1,0 +1,86 @@
+{
+ "rows": [
+  {
+   "name": "plain:select-1-4",
+   "verdict": "ok",
+   "detail": "pressed 2 -> K1 (want K1), 1 -> K0 (want K0)"
+  },
+  {
+   "name": "plain:undo-u",
+   "verdict": "ok",
+   "detail": "moved=true undo 1->0 back=2,3 vs 2,3"
+  },
+  {
+   "name": "plain:autopilot-t",
+   "verdict": "ok",
+   "detail": "round 1 -> 2"
+  },
+  {
+   "name": "plain:esc-pause",
+   "verdict": "ok",
+   "detail": "pause opened=true after ESC cards=0 hud=true"
+  },
+  {
+   "name": "plain:help-esc",
+   "verdict": "ok",
+   "detail": "help opened=true after ESC cards=0 keys alive=true"
+  },
+  {
+   "name": "plain:music-m",
+   "verdict": "ok",
+   "detail": "M twice: playing false->true->false enabled true->true->false"
+  },
+  {
+   "name": "plain:lost-retry-enter-esc",
+   "verdict": "ok",
+   "detail": "click=retry/0 enter=retry/0 esc=ok/0"
+  },
+  {
+   "name": "cheat:help-lists-five",
+   "verdict": "ok",
+   "detail": "Shift+U/K/D/G/E listed"
+  },
+  {
+   "name": "cheat:shift-u-unlocks-invents-nothing",
+   "verdict": "ok",
+   "detail": "still locked [] years 27->27 relics 0->0 results unchanged"
+  },
+  {
+   "name": "cheat:shift-u-on-board-is-not-undo",
+   "verdict": "ok",
+   "detail": "keeper at 3,3 (moved to 3,3) undo=1"
+  },
+  {
+   "name": "cheat:shift-k-inert-off-board",
+   "verdict": "NOT",
+   "detail": "row crashed: page.evaluate: TypeError: Cannot convert undefined or null to object\n    at Object.values (<anonymous>)\n    at Module.ca"
+  },
+  {
+   "name": "cheat:shift-k-wins-active-board",
+   "verdict": "ok",
+   "detail": "done={\"won\":true,\"years\":27} card="
+  },
+  {
+   "name": "cheat:shift-d-one-line",
+   "verdict": "ok",
+   "detail": "1/3 -> 2/3 true · closed after last, no stuck onKey true"
+  },
+  {
+   "name": "cheat:shift-g-skips-scenes",
+   "verdict": "ok",
+   "detail": "talk=true photoScene=true flight=true"
+  },
+  {
+   "name": "cheat:shift-e-next-episode",
+   "verdict": "ok",
+   "detail": "k1 board=true · Shift+E -> k14 (want k14) · Shift+E -> k18 (want k18)"
+  },
+  {
+   "name": "cheat:inert-during-initials",
+   "verdict": "ok",
+   "detail": "rotary still open=true results unchanged board unchanged keep k1->k1"
+  }
+ ],
+ "errors": [],
+ "overlay": null
+}

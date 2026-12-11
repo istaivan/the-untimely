@@ -1,0 +1,132 @@
+[
+  {
+    "sonnet": 18,
+    "id": "sonnet-18",
+    "file": "live/assets/voice/claudia/sonnet-18.opus",
+    "donor": "sonnets_etk_librivox (Elizabeth Klett, CC0 1.0 Public Domain)",
+    "chapter": "sonnets_02_shakespeare_64kb.mp3",
+    "span": [
+      412.67,
+      421.83
+    ],
+    "text": "Shall I compare thee to a summer's day? Thou art more lovely, and more temperate.",
+    "bytes": 37658
+  },
+  {
+    "sonnet": 19,
+    "id": "sonnet-19",
+    "file": "live/assets/voice/claudia/sonnet-19.opus",
+    "donor": "sonnets_etk_librivox (Elizabeth Klett, CC0 1.0 Public Domain)",
+    "chapter": "sonnets_02_shakespeare_64kb.mp3",
+    "span": [
+      471.23,
+      481.16
+    ],
+    "text": "Devouring time, blunt thou the lion's paws, And make the earth devour her own sweet brood.",
+    "bytes": 41493
+  },
+  {
+    "sonnet": 55,
+    "id": "sonnet-55",
+    "file": "live/assets/voice/claudia/sonnet-55.opus",
+    "donor": "sonnets_etk_librivox (Elizabeth Klett, CC0 1.0 Public Domain)",
+    "chapter": "sonnets_06_shakespeare_64kb.mp3",
+    "span": [
+      257.44,
+      264.29
+    ],
+    "text": "Not marble, nor the gilded monuments of princes, Shall outlive this powerful rhyme.",
+    "bytes": 28724
+  },
+  {
+    "sonnet": 60,
+    "id": "sonnet-60",
+    "file": "live/assets/voice/claudia/sonnet-60.opus",
+    "donor": "sonnets_etk_librivox (Elizabeth Klett, CC0 1.0 Public Domain)",
+    "chapter": "sonnets_06_shakespeare_64kb.mp3",
+    "span": [
+      533.69,
+      544.58
+    ],
+    "text": "Like as the waves make towards the pebbled shore, So do our minutes hasten to their end, Each changing place with that which goes before,",
+    "bytes": 45898
+  },
+  {
+    "sonnet": 63,
+    "id": "sonnet-63",
+    "file": "live/assets/voice/claudia/sonnet-63.opus",
+    "donor": "sonnets_etk_librivox (Elizabeth Klett, CC0 1.0 Public Domain)",
+    "chapter": "sonnets_07_shakespeare_64kb.mp3",
+    "span": [
+      174.06,
+      180.79
+    ],
+    "text": "His beauty shall in these black lines be seen, and they shall live, and he in them",
+    "bytes": 28628
+  },
+  {
+    "sonnet": 64,
+    "id": "sonnet-64",
+    "file": "live/assets/voice/claudia/sonnet-64.opus",
+    "donor": "sonnets_etk_librivox (Elizabeth Klett, CC0 1.0 Public Domain)",
+    "chapter": "sonnets_07_shakespeare_64kb.mp3",
+    "span": [
+      186.06,
+      193.91
+    ],
+    "text": "When I have seen by time's fell hand defaced the rich, proud cost of outworn buried age,",
+    "bytes": 33599
+  },
+  {
+    "sonnet": 65,
+    "id": "sonnet-65",
+    "file": "live/assets/voice/claudia/sonnet-65.opus",
+    "donor": "sonnets_etk_librivox (Elizabeth Klett, CC0 1.0 Public Domain)",
+    "chapter": "sonnets_07_shakespeare_64kb.mp3",
+    "span": [
+      239.18,
+      252.53
+    ],
+    "text": "Since brass nor stone, nor earth, nor boundless sea, but sad mortality o'er sways their power, how with this rage shall beauty hold a plea, whose action is no stronger than a",
+    "bytes": 56322
+  },
+  {
+    "sonnet": 81,
+    "id": "sonnet-81",
+    "file": "live/assets/voice/claudia/sonnet-81.opus",
+    "donor": "sonnets_etk_librivox (Elizabeth Klett, CC0 1.0 Public Domain)",
+    "chapter": "sonnets_09_shakespeare_64kb.mp3",
+    "span": [
+      39.33,
+      46.86
+    ],
+    "text": "Your name from hence immortal life shall have, Though I once gone to all the world must die.",
+    "bytes": 32761
+  },
+  {
+    "sonnet": 107,
+    "id": "sonnet-107",
+    "file": "live/assets/voice/claudia/sonnet-107.opus",
+    "donor": "sonnets_etk_librivox (Elizabeth Klett, CC0 1.0 Public Domain)",
+    "chapter": "sonnets_11_shakespeare_64kb.mp3",
+    "span": [
+      353.44,
+      360.17
+    ],
+    "text": "Not mine own fears, nor the prophetic soul Of the wide world dreaming on things to come,",
+    "bytes": 28631
+  },
+  {
+    "sonnet": 116,
+    "id": "sonnet-116",
+    "file": "live/assets/voice/claudia/sonnet-116.opus",
+    "donor": "sonnets_etk_librivox (Elizabeth Klett, CC0 1.0 Public Domain)",
+    "chapter": "sonnets_12_shakespeare_64kb.mp3",
+    "span": [
+      291.97,
+      301.3
+    ],
+    "text": "Let me not to the marriage of true minds admit impediments. Love is not love which alters when it alteration finds,",
+    "bytes": 39782
+  }
+]

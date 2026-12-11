@@ -1,0 +1,418 @@
+[
+ {
+  "output": "pres-know-neither.opus",
+  "output_sha256": "16ee95c0ecc51db3439f0a976b79a2d182fa6b6179ab4b0555791eca4b6f26c4",
+  "bytes": 20611,
+  "seconds": 4.841,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.03,
+   "tempo_scale": 0.97,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "fogarty_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     259.17,
+     263.87
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.98,
+   "peak_db": -2.84,
+   "mel_cosine_to_A": -0.0663,
+   "mel_cosine_to_B": 0.895,
+   "mel_l2_shift_from_A": 7.9812
+  },
+  "whisper_heard": "If you know neither the enemy nor yourself, you will succumb in every battle.",
+  "expected_text": "If you know neither the enemy nor yourself, you will succumb in every battle.",
+  "false_friend_pass": true,
+  "id": "pres-know-neither",
+  "text": "If you know neither the enemy nor yourself, you will succumb in every battle.",
+  "carrier": "fogarty",
+  "seg": [
+   "fogarty_03-04.mp3",
+   57,
+   57
+  ]
+ },
+ {
+  "output": "pres-subdues-without-fighting.opus",
+  "output_sha256": "ce43ee38682dfd53b2b20d2ad68acf5df605d533e7395a900554881bdf8bb23e",
+  "bytes": 18517,
+  "seconds": 4.239,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.03,
+   "tempo_scale": 0.97,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "fogarty_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     102.61,
+     106.73
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.98,
+   "peak_db": -2.57,
+   "mel_cosine_to_A": 0.0441,
+   "mel_cosine_to_B": 0.9125,
+   "mel_l2_shift_from_A": 7.8461
+  },
+  "whisper_heard": "Therefore, the skillful leader subdues the enemy's troops without any fighting.",
+  "expected_text": "Therefore, the skillful leader subdues the enemy's troops without any fighting.",
+  "false_friend_pass": true,
+  "id": "pres-subdues-without-fighting",
+  "text": "Therefore, the skillful leader subdues the enemy's troops without any fighting.",
+  "carrier": "fogarty",
+  "seg": [
+   "fogarty_03-04.mp3",
+   18,
+   18
+  ]
+ },
+ {
+  "output": "pres-not-besiege.opus",
+  "output_sha256": "9f7a01bd738c054a384301950d21a14a5ea8bdca169d369fde830c6f1fb24d19",
+  "bytes": 18984,
+  "seconds": 4.489,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.03,
+   "tempo_scale": 0.97,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "fogarty_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     71.59,
+     75.95
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.39,
+   "peak_db": -1.55,
+   "mel_cosine_to_A": 0.1071,
+   "mel_cosine_to_B": 0.9233,
+   "mel_l2_shift_from_A": 7.3849
+  },
+  "whisper_heard": "The rule is not to besiege walled cities if it can possibly be avoided.",
+  "expected_text": "The rule is not to besiege walled cities if it can possibly be avoided.",
+  "false_friend_pass": true,
+  "id": "pres-not-besiege",
+  "text": "The rule is not to besiege walled cities if it can possibly be avoided.",
+  "carrier": "fogarty",
+  "seg": [
+   "fogarty_03-04.mp3",
+   12,
+   12
+  ]
+ },
+ {
+  "output": "pres-pound-against-grain.opus",
+  "output_sha256": "dbc0aa7d74f8284e40c4b229f97d9890e8a84420a76845910286d9099be2cffd",
+  "bytes": 28009,
+  "seconds": 6.594,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.03,
+   "tempo_scale": 0.97,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "fogarty_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     437.39,
+     443.78999999999996
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.02,
+   "peak_db": -1.64,
+   "mel_cosine_to_A": -0.3298,
+   "mel_cosine_to_B": 0.9038,
+   "mel_l2_shift_from_A": 9.8218
+  },
+  "whisper_heard": "A victorious army opposed to a routed one is as a pound's weight placed in the scale against a single grain.",
+  "expected_text": "A victorious army opposed to a routed one is as a pound's weight placed in the scale against a single grain.",
+  "false_friend_pass": true,
+  "id": "pres-pound-against-grain",
+  "text": "A victorious army opposed to a routed one is as a pound's weight placed in the scale against a single grain.",
+  "carrier": "fogarty",
+  "seg": [
+   "fogarty_03-04.mp3",
+   107,
+   108
+  ]
+ },
+ {
+  "output": "counsel-modus-operandi.opus",
+  "output_sha256": "8de5982a1023206fb06154af6a04bcb8e24083d744873ebf6bc8f1b564dd5122",
+  "bytes": 14942,
+  "seconds": 3.548,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_06.mp3",
+    "sha256": "a6f7a342fe4608a7dee0dc41eefa9e9a0f46ed009ac1292e88c050779b0f472e",
+    "span": [
+     533.59,
+     536.93
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -21.5,
+   "peak_db": -0.77,
+   "mel_cosine_to_A": 0.6185,
+   "mel_cosine_to_B": 0.9032,
+   "mel_l2_shift_from_A": 4.4221
+  },
+  "whisper_heard": "It is a modus operandi of soul discipline.",
+  "expected_text": "it is a modus operandi of soul-discipline.",
+  "false_friend_pass": true,
+  "id": "counsel-modus-operandi",
+  "text": "it is a modus operandi of soul-discipline.",
+  "carrier": "availle",
+  "seg": [
+   "availle_06.mp3",
+   1332,
+   1339
+  ]
+ },
+ {
+  "output": "counsel-stigma.opus",
+  "output_sha256": "d57e1d44d49f6889111c4dea20f4b5e880abb11bc2f5db8c6f20f0be5d7c1253",
+  "bytes": 20414,
+  "seconds": 4.819,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_07.mp3",
+    "sha256": "f57f7ae75c7df73f617025fd48840f52f86d1ddc55d56e0c29901660d661cdbd",
+    "span": [
+     378.34999999999997,
+     382.89
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.73,
+   "peak_db": -1.74,
+   "mel_cosine_to_A": 0.7167,
+   "mel_cosine_to_B": 0.9529,
+   "mel_l2_shift_from_A": 3.9908
+  },
+  "whisper_heard": "Put a stigma on a calling and its followers adjust their morals to it",
+  "expected_text": "Put a stigma on a calling, and its followers adjust their morals to it.",
+  "false_friend_pass": true,
+  "id": "counsel-stigma",
+  "text": "Put a stigma on a calling, and its followers adjust their morals to it.",
+  "carrier": "availle",
+  "seg": [
+   "availle_07.mp3",
+   884,
+   897
+  ]
+ },
+ {
+  "output": "counsel-right-to-live.opus",
+  "output_sha256": "267dd435b49411f9b3582b364fd35a350a4c29a9dc9e61b31313733f6ed9a907",
+  "bytes": 28468,
+  "seconds": 6.552,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_04.mp3",
+    "sha256": "b83a8d429274382a0a6294b72d79ed80e3fcbf8d9db7f89c4c17bc46637cc0f5",
+    "span": [
+     88.14,
+     94.31
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -22.35,
+   "peak_db": -1.23,
+   "mel_cosine_to_A": 0.7283,
+   "mel_cosine_to_B": 0.9472,
+   "mel_l2_shift_from_A": 4.2793
+  },
+  "whisper_heard": "It is true courage to live when it is right to live and to die only when it is right to die.",
+  "expected_text": "it is true courage to live when it is right to live, and to die only when it is right to die.",
+  "false_friend_pass": true,
+  "id": "counsel-right-to-live",
+  "text": "it is true courage to live when it is right to live, and to die only when it is right to die.",
+  "carrier": "availle",
+  "seg": [
+   "availle_04.mp3",
+   171,
+   192
+  ]
+ },
+ {
+  "output": "counsel-calmness.opus",
+  "output_sha256": "bf3f5dfdda87af4959ff57ff702855e0e0996a948467ef75129a6b88c31d25ca",
+  "bytes": 25790,
+  "seconds": 6.1,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_11.mp3",
+    "sha256": "f63f0597542c182f0c92c2941d2dcc5306c243d7215cc573a48fc3fe04da1803",
+    "span": [
+     138.78,
+     144.53
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.1,
+   "peak_db": -0.34,
+   "mel_cosine_to_A": 0.7598,
+   "mel_cosine_to_B": 0.9255,
+   "mel_l2_shift_from_A": 4.4974
+  },
+  "whisper_heard": "Calmness of behavior, composer of mind, should not be disturbed by passion of any kind.",
+  "expected_text": "Calmness of behaviour, composure of mind, should not be disturbed by passion of any kind.",
+  "false_friend_pass": false,
+  "id": "counsel-calmness",
+  "text": "Calmness of behaviour, composure of mind, should not be disturbed by passion of any kind.",
+  "carrier": "availle",
+  "seg": [
+   "availle_11.mp3",
+   302,
+   316
+  ]
+ }
+]

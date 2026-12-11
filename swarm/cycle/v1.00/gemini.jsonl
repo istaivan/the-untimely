@@ -1,0 +1,5 @@
+{"id":"gemini-jonathan-portrait","state":"doing","by":"gemini","at":"2026-12-09T20:08:42.420Z","text":"Jonathan tile 26 claimed from the Belated pilot portrait. Not re-read in live yet."}
+{"id":"gemini-six-scenes","state":"doing","by":"gemini","at":"2026-12-09T20:08:43.499Z","text":"Six 3x2 strips in flight: Bazaar Milk, Rim Rescue, HQ Visit, the anointing, the rescue collapse, the aftermath. No strip file in staging2/v100 yet."}
+{"id":"gemini-jonathan-voice","state":"doing","by":"gemini","at":"2026-12-09T20:08:45.435Z","text":"43 Jonathan opus clips staged in swarm/staging2/v100/jonathan-voice/clips. Target is 50 to 75."}
+{"id":"gemini-live-landing","state":"todo","by":"gemini","at":"2026-12-09T20:08:48.266Z","text":"Land the portrait, six strips, voice, new VIII-IX boards, and both errand sets into live. Tree is still 0.95."}
+{"id":"gemini-battery-ship","state":"todo","by":"gemini","at":"2026-12-09T20:08:49.612Z","text":"Battery 9/9 then ship 9/9. No v1.00 zip exists. Douglas uploads."}

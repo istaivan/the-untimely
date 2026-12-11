@@ -1,0 +1,149 @@
+{
+  "claudia-ancient": {
+    "strip": "strips/claudia-ancient.jpg",
+    "size": "1344x896",
+    "bytes": 292929,
+    "frames": [
+      {
+        "slot": 1,
+        "source": "PROPER-CLAUDIA-raw-02.png",
+        "grid": "r1c1",
+        "visual_era": "Classical Greek hillside & Acropolis (c. 5th-1st c. BC -> k1 Rhodes)",
+        "cell_file": "cells/claudia-ancient_1_p02_r1c1.jpg"
+      },
+      {
+        "slot": 2,
+        "source": "PROPER-CLAUDIA-raw-02.png",
+        "grid": "r1c2",
+        "visual_era": "Crouched classical observer on hillside (c. 4th-2nd c. BC -> k1/k2)",
+        "cell_file": "cells/claudia-ancient_2_p02_r1c2.jpg"
+      },
+      {
+        "slot": 3,
+        "source": "PROPER-CLAUDIA-raw-02.png",
+        "grid": "r1c5",
+        "visual_era": "Classical marble colonnade, pointing to archive (c. 2nd-1st c. BC -> k3)",
+        "cell_file": "cells/claudia-ancient_3_p02_r1c5.jpg"
+      },
+      {
+        "slot": 4,
+        "source": "PROPER-CLAUDIA-raw-02.png",
+        "grid": "r2c1",
+        "visual_era": "Reading scroll/ledger in Roman/Alexandrian colonnade (c. 1st-4th c. AD -> k4 Alexandria)",
+        "cell_file": "cells/claudia-ancient_4_p02_r2c1.jpg"
+      },
+      {
+        "slot": 5,
+        "source": "PROPER-CLAUDIA-raw-02.png",
+        "grid": "r2c5",
+        "visual_era": "Byzantine gold mosaic basilica (c. 6th c. AD -> k14/k15)",
+        "cell_file": "cells/claudia-ancient_5_p02_r2c5.jpg"
+      },
+      {
+        "slot": 6,
+        "source": "PROPER-CLAUDIA-raw-02.png",
+        "grid": "r2c6",
+        "visual_era": "Overlooking Hagia Sophia domes (c. 7th c. AD -> k15 Constantinople)",
+        "cell_file": "cells/claudia-ancient_6_p02_r2c6.jpg"
+      }
+    ]
+  },
+  "claudia-ledger": {
+    "strip": "strips/claudia-ledger.jpg",
+    "size": "1344x896",
+    "bytes": 289597,
+    "frames": [
+      {
+        "slot": 1,
+        "source": "PROPER-CLAUDIA-raw-02.png",
+        "grid": "r2c3",
+        "visual_era": "Sheltering refugees before Byzantine mural (late antiquity/medieval)",
+        "cell_file": "cells/claudia-ledger_1_p02_r2c3.jpg"
+      },
+      {
+        "slot": 2,
+        "source": "PROPER-CLAUDIA-raw-02.png",
+        "grid": "r2c4",
+        "visual_era": "Overlooking stone fortress at dusk (early medieval)",
+        "cell_file": "cells/claudia-ledger_2_p02_r2c4.jpg"
+      },
+      {
+        "slot": 3,
+        "source": "PROPER-CLAUDIA-raw-02.png",
+        "grid": "r3c6",
+        "visual_era": "Candlelit map & ledger table (c. 13th-14th c. -> k6 Baghdad / k23)",
+        "cell_file": "cells/claudia-ledger_3_p02_r3c6.jpg"
+      },
+      {
+        "slot": 4,
+        "source": "PROPER-CLAUDIA-raw-02.png",
+        "grid": "r4c1",
+        "visual_era": "Renaissance arcaded gallery (c. 14th-15th c. Italy -> k24/k25)",
+        "cell_file": "cells/claudia-ledger_4_p02_r4c1.jpg"
+      },
+      {
+        "slot": 5,
+        "source": "PROPER-CLAUDIA-raw-02.png",
+        "grid": "r4c2",
+        "visual_era": "Overlooking Florence/Rome cathedral dome (c. 16th-17th c. -> k26 Galileo)",
+        "cell_file": "cells/claudia-ledger_5_p02_r4c2.jpg"
+      },
+      {
+        "slot": 6,
+        "source": "PROPER-CLAUDIA-raw-02.png",
+        "grid": "r5c1",
+        "visual_era": "Holding folded blueprint beside workshop wheel (early 20th c. -> k36 Geneva / k37 Loma Yard)",
+        "cell_file": "cells/claudia-ledger_6_p02_r5c1.jpg"
+      }
+    ]
+  },
+  "claudia-hem": {
+    "strip": "strips/claudia-hem.jpg",
+    "size": "1344x896",
+    "bytes": 321230,
+    "frames": [
+      {
+        "slot": 1,
+        "source": "PROPER-CLAUDIA-raw-02.png",
+        "grid": "r6c2",
+        "visual_era": "Industrial assembly floor holding diagnostic tablet (2026 -> k38)",
+        "cell_file": "cells/claudia-hem_1_p02_r6c2.jpg"
+      },
+      {
+        "slot": 2,
+        "source": "PROPER-CLAUDIA-raw-02.png",
+        "grid": "r5c5",
+        "visual_era": "Botanical dome inspecting small autonomous rover (2026 -> Station Punctual)",
+        "cell_file": "cells/claudia-hem_2_p02_r5c5.jpg"
+      },
+      {
+        "slot": 3,
+        "source": "PROPER-CLAUDIA-raw-02.png",
+        "grid": "r5c6",
+        "visual_era": "Projecting holographic star-maps in archive hall (2019-2026)",
+        "cell_file": "cells/claudia-hem_3_p02_r5c6.jpg"
+      },
+      {
+        "slot": 4,
+        "source": "PROPER-CLAUDIA-raw-02.png",
+        "grid": "r6c4",
+        "visual_era": "Leaning over holographic planetary map table (2026 -> k39 climax)",
+        "cell_file": "cells/claudia-hem_4_p02_r6c4.jpg"
+      },
+      {
+        "slot": 5,
+        "source": "PROPER-CLAUDIA-raw-02.png",
+        "grid": "r5c3",
+        "visual_era": "Orbital observatory deck overlooking blue planet (Beyond the Hem)",
+        "cell_file": "cells/claudia-hem_5_p02_r5c3.jpg"
+      },
+      {
+        "slot": 6,
+        "source": "PROPER-CLAUDIA-raw-02.png",
+        "grid": "r6c6",
+        "visual_era": "Cloaked observer facing ringed planet & orbital station (The Chronicle complete)",
+        "cell_file": "cells/claudia-hem_6_p02_r6c6.jpg"
+      }
+    ]
+  }
+}

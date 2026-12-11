@@ -1,0 +1,47 @@
+{
+  "model": "faster-whisper small.en, local CPU int8",
+  "clips": {
+    "margin-copies": {
+      "caption": "I keep copies.",
+      "heard": "I keep copies.",
+      "seconds": 0.94,
+      "sha256": "c2a85a55251d206ffed6fc7e8eba4e358e109f0e40efe17e14a9487b4d2c38b9",
+      "match": true
+    },
+    "margin-exact": {
+      "caption": "No. I'm already exact.",
+      "heard": "No, I'm already exact.",
+      "seconds": 1.95,
+      "sha256": "207b279d71fe55c5c4d380dd50806c12f7e94a6b770efbcc8ac7b6e470177ab4",
+      "match": true
+    },
+    "margin-clock": {
+      "caption": "I keep. I have one clock.",
+      "heard": "I keep, I have one clock.",
+      "seconds": 1.62,
+      "sha256": "b151ddefbf37cb0b70f9c744adb9ba639b38904252b2a09f578fcad120392ef5",
+      "match": true
+    },
+    "margin-half": {
+      "caption": "The better half. I kept copies.",
+      "heard": "The better half. I kept copies",
+      "seconds": 2.34,
+      "sha256": "3bb3851d350134aacd60e10436577f323e85d90c9c4a5121c26ed1448418abc8",
+      "match": true
+    },
+    "margin-frame": {
+      "caption": "The frame that pays. I kept copies.",
+      "heard": "The frame that pays, I kept copies",
+      "seconds": 2.54,
+      "sha256": "cafe4dcf90d432a92cf9fd2db02b33179a634c5377de7d0e67ca4116beb113c5",
+      "match": true
+    },
+    "margin-read": {
+      "caption": "I read the whole ledger first. I keep.",
+      "heard": "I read the whole ledger first, I keep.",
+      "seconds": 2.13,
+      "sha256": "6f92c90dbc168332a4ca57d35dcb8ff67f8caea797cb02e4769be0363e646435",
+      "match": true
+    }
+  }
+}

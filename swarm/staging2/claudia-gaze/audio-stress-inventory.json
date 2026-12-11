@@ -1,0 +1,1005 @@
+{
+  "clip_count": 74,
+  "clips": {
+    "asiintend": {
+      "file": "live/assets/voice/claudia/asiintend.opus",
+      "transcript": "I am working as I intend.",
+      "proven": true,
+      "seconds": 1.93,
+      "rms_db": -18.25,
+      "peak_db": -6.07,
+      "centroid_hz_mean": 1276.6,
+      "centroid_hz_p10_p90": [
+        545.0,
+        3053.9
+      ]
+    },
+    "biscuit": {
+      "file": "live/assets/voice/claudia/biscuit.opus",
+      "transcript": "Are these real biscuits?",
+      "proven": true,
+      "seconds": 1.08,
+      "rms_db": -18.13,
+      "peak_db": -8.35,
+      "centroid_hz_mean": 1576.6,
+      "centroid_hz_p10_p90": [
+        441.2,
+        4610.8
+      ]
+    },
+    "biscuit2": {
+      "file": "live/assets/voice/claudia/biscuit2.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 2.15,
+      "rms_db": -20.05,
+      "peak_db": -4.58,
+      "centroid_hz_mean": 1429.5,
+      "centroid_hz_p10_p90": [
+        691.9,
+        2120.0
+      ]
+    },
+    "clock": {
+      "file": "live/assets/voice/claudia/clock.opus",
+      "transcript": "I have one clock. It is fine.",
+      "proven": true,
+      "seconds": 2.27,
+      "rms_db": -18.05,
+      "peak_db": -5.22,
+      "centroid_hz_mean": 1348.2,
+      "centroid_hz_p10_p90": [
+        527.6,
+        3380.8
+      ]
+    },
+    "curwarn-copy-fast-a": {
+      "file": "live/assets/voice/claudia/curwarn-copy-fast-a.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 3.24,
+      "rms_db": -19.08,
+      "peak_db": -6.63,
+      "centroid_hz_mean": 1986.9,
+      "centroid_hz_p10_p90": [
+        622.2,
+        4180.4
+      ]
+    },
+    "curwarn-copy-fast-b": {
+      "file": "live/assets/voice/claudia/curwarn-copy-fast-b.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 4.38,
+      "rms_db": -22.29,
+      "peak_db": -6.14,
+      "centroid_hz_mean": 2156.6,
+      "centroid_hz_p10_p90": [
+        681.9,
+        4293.3
+      ]
+    },
+    "curwarn-forgot-a": {
+      "file": "live/assets/voice/claudia/curwarn-forgot-a.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 4.02,
+      "rms_db": -18.08,
+      "peak_db": -5.87,
+      "centroid_hz_mean": 1120.0,
+      "centroid_hz_p10_p90": [
+        426.7,
+        2576.8
+      ]
+    },
+    "curwarn-forgot-b": {
+      "file": "live/assets/voice/claudia/curwarn-forgot-b.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 2.9,
+      "rms_db": -18.37,
+      "peak_db": -5.54,
+      "centroid_hz_mean": 1073.0,
+      "centroid_hz_p10_p90": [
+        458.0,
+        2334.1
+      ]
+    },
+    "curwarn-friendliness-a": {
+      "file": "live/assets/voice/claudia/curwarn-friendliness-a.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 5.08,
+      "rms_db": -18.43,
+      "peak_db": -4.22,
+      "centroid_hz_mean": 1708.9,
+      "centroid_hz_p10_p90": [
+        610.5,
+        3926.0
+      ]
+    },
+    "curwarn-friendliness-b": {
+      "file": "live/assets/voice/claudia/curwarn-friendliness-b.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 4.52,
+      "rms_db": -17.01,
+      "peak_db": -2.78,
+      "centroid_hz_mean": 1808.4,
+      "centroid_hz_p10_p90": [
+        722.2,
+        3841.5
+      ]
+    },
+    "curwarn-grant-a": {
+      "file": "live/assets/voice/claudia/curwarn-grant-a.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 4.32,
+      "rms_db": -15.64,
+      "peak_db": -3.68,
+      "centroid_hz_mean": 1305.5,
+      "centroid_hz_p10_p90": [
+        511.1,
+        3050.9
+      ]
+    },
+    "curwarn-green-a": {
+      "file": "live/assets/voice/claudia/curwarn-green-a.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 4.4,
+      "rms_db": -17.3,
+      "peak_db": -6.29,
+      "centroid_hz_mean": 1282.2,
+      "centroid_hz_p10_p90": [
+        440.6,
+        2738.9
+      ]
+    },
+    "curwarn-green-b": {
+      "file": "live/assets/voice/claudia/curwarn-green-b.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 4.415,
+      "rms_db": -19.63,
+      "peak_db": -4.65,
+      "centroid_hz_mean": 1768.5,
+      "centroid_hz_p10_p90": [
+        796.7,
+        2839.4
+      ]
+    },
+    "curwarn-leash-hand-a": {
+      "file": "live/assets/voice/claudia/curwarn-leash-hand-a.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 1.36,
+      "rms_db": -19.23,
+      "peak_db": -8.53,
+      "centroid_hz_mean": 1655.3,
+      "centroid_hz_p10_p90": [
+        601.1,
+        3496.9
+      ]
+    },
+    "curwarn-lovely-a": {
+      "file": "live/assets/voice/claudia/curwarn-lovely-a.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 3.06,
+      "rms_db": -17.97,
+      "peak_db": -5.74,
+      "centroid_hz_mean": 1766.3,
+      "centroid_hz_p10_p90": [
+        664.1,
+        4525.0
+      ]
+    },
+    "curwarn-lovely-b": {
+      "file": "live/assets/voice/claudia/curwarn-lovely-b.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 3.98,
+      "rms_db": -19.1,
+      "peak_db": -2.36,
+      "centroid_hz_mean": 2219.8,
+      "centroid_hz_p10_p90": [
+        1130.4,
+        4376.4
+      ]
+    },
+    "curwarn-order-a": {
+      "file": "live/assets/voice/claudia/curwarn-order-a.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 3.265,
+      "rms_db": -18.37,
+      "peak_db": -4.69,
+      "centroid_hz_mean": 1314.6,
+      "centroid_hz_p10_p90": [
+        577.1,
+        2493.5
+      ]
+    },
+    "curwarn-order-b": {
+      "file": "live/assets/voice/claudia/curwarn-order-b.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 3.77,
+      "rms_db": -17.12,
+      "peak_db": -4.06,
+      "centroid_hz_mean": 1384.7,
+      "centroid_hz_p10_p90": [
+        565.0,
+        2730.9
+      ]
+    },
+    "curwarn-plate-a": {
+      "file": "live/assets/voice/claudia/curwarn-plate-a.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 3.82,
+      "rms_db": -19.52,
+      "peak_db": -5.8,
+      "centroid_hz_mean": 1872.6,
+      "centroid_hz_p10_p90": [
+        660.1,
+        3691.2
+      ]
+    },
+    "curwarn-plate-b": {
+      "file": "live/assets/voice/claudia/curwarn-plate-b.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 3.32,
+      "rms_db": -21.66,
+      "peak_db": -6.12,
+      "centroid_hz_mean": 2303.6,
+      "centroid_hz_p10_p90": [
+        875.6,
+        3825.2
+      ]
+    },
+    "curwarn-sword-hidden-a": {
+      "file": "live/assets/voice/claudia/curwarn-sword-hidden-a.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 4.04,
+      "rms_db": -18.48,
+      "peak_db": -4.83,
+      "centroid_hz_mean": 1862.4,
+      "centroid_hz_p10_p90": [
+        639.7,
+        4180.7
+      ]
+    },
+    "curwarn-whose-a": {
+      "file": "live/assets/voice/claudia/curwarn-whose-a.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 3.32,
+      "rms_db": -18.12,
+      "peak_db": -5.78,
+      "centroid_hz_mean": 1778.5,
+      "centroid_hz_p10_p90": [
+        522.6,
+        4077.2
+      ]
+    },
+    "curwarn-whose-b": {
+      "file": "live/assets/voice/claudia/curwarn-whose-b.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 2.9,
+      "rms_db": -18.56,
+      "peak_db": -5.68,
+      "centroid_hz_mean": 1820.0,
+      "centroid_hz_p10_p90": [
+        520.3,
+        4382.9
+      ]
+    },
+    "exact": {
+      "file": "live/assets/voice/claudia/exact.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 2.34,
+      "rms_db": -17.51,
+      "peak_db": -6.52,
+      "centroid_hz_mean": 1130.2,
+      "centroid_hz_p10_p90": [
+        377.6,
+        3415.0
+      ]
+    },
+    "frame": {
+      "file": "live/assets/voice/claudia/frame.opus",
+      "transcript": "A frame that pays.",
+      "proven": true,
+      "seconds": 1.3,
+      "rms_db": -18.03,
+      "peak_db": -8.05,
+      "centroid_hz_mean": 1130.3,
+      "centroid_hz_p10_p90": [
+        416.6,
+        2384.7
+      ]
+    },
+    "genki": {
+      "file": "live/assets/voice/claudia/genki.opus",
+      "transcript": "Genki desu.",
+      "proven": true,
+      "seconds": 1.82,
+      "rms_db": -19.87,
+      "peak_db": -6.84,
+      "centroid_hz_mean": 2227.2,
+      "centroid_hz_p10_p90": [
+        564.5,
+        4848.4
+      ]
+    },
+    "hello": {
+      "file": "live/assets/voice/claudia/hello.opus",
+      "transcript": "Hello, world.",
+      "proven": true,
+      "seconds": 0.75,
+      "rms_db": -18.03,
+      "peak_db": -11.42,
+      "centroid_hz_mean": 680.8,
+      "centroid_hz_p10_p90": [
+        351.1,
+        976.1
+      ]
+    },
+    "keep": {
+      "file": "live/assets/voice/claudia/keep.opus",
+      "transcript": "I keep. I do not invent.",
+      "proven": true,
+      "seconds": 2.395,
+      "rms_db": -19.27,
+      "peak_db": -6.53,
+      "centroid_hz_mean": 1166.9,
+      "centroid_hz_p10_p90": [
+        410.9,
+        2797.4
+      ]
+    },
+    "ledger": {
+      "file": "live/assets/voice/claudia/ledger.opus",
+      "transcript": "I read the whole ledger first.",
+      "proven": true,
+      "seconds": 1.47,
+      "rms_db": -17.75,
+      "peak_db": -8.22,
+      "centroid_hz_mean": 1457.2,
+      "centroid_hz_p10_p90": [
+        472.4,
+        3175.0
+      ]
+    },
+    "margin-clock": {
+      "file": "live/assets/voice/claudia/margin-clock.opus",
+      "transcript": "I keep. I have one clock.",
+      "proven": true,
+      "seconds": 1.62,
+      "rms_db": -17.92,
+      "peak_db": -5.04,
+      "centroid_hz_mean": 1325.9,
+      "centroid_hz_p10_p90": [
+        543.3,
+        2911.1
+      ]
+    },
+    "margin-copies": {
+      "file": "live/assets/voice/claudia/margin-copies.opus",
+      "transcript": "I keep copies.",
+      "proven": true,
+      "seconds": 0.94,
+      "rms_db": -17.67,
+      "peak_db": -5.19,
+      "centroid_hz_mean": 1661.7,
+      "centroid_hz_p10_p90": [
+        543.9,
+        3247.0
+      ]
+    },
+    "margin-exact": {
+      "file": "live/assets/voice/claudia/margin-exact.opus",
+      "transcript": "No. I'm already exact.",
+      "proven": true,
+      "seconds": 1.95,
+      "rms_db": -17.73,
+      "peak_db": -5.62,
+      "centroid_hz_mean": 983.1,
+      "centroid_hz_p10_p90": [
+        380.1,
+        2096.6
+      ]
+    },
+    "margin-frame": {
+      "file": "live/assets/voice/claudia/margin-frame.opus",
+      "transcript": "The frame that pays. I kept copies.",
+      "proven": true,
+      "seconds": 2.54,
+      "rms_db": -19.77,
+      "peak_db": -6.82,
+      "centroid_hz_mean": 1635.0,
+      "centroid_hz_p10_p90": [
+        577.8,
+        3112.6
+      ]
+    },
+    "margin-half": {
+      "file": "live/assets/voice/claudia/margin-half.opus",
+      "transcript": "The better half. I kept copies.",
+      "proven": true,
+      "seconds": 2.34,
+      "rms_db": -18.8,
+      "peak_db": -5.24,
+      "centroid_hz_mean": 1499.3,
+      "centroid_hz_p10_p90": [
+        591.7,
+        2667.9
+      ]
+    },
+    "margin-read": {
+      "file": "live/assets/voice/claudia/margin-read.opus",
+      "transcript": "I read the whole ledger first. I keep.",
+      "proven": true,
+      "seconds": 2.13,
+      "rms_db": -17.45,
+      "peak_db": -5.43,
+      "centroid_hz_mean": 1530.7,
+      "centroid_hz_p10_p90": [
+        473.2,
+        3505.6
+      ]
+    },
+    "minute": {
+      "file": "live/assets/voice/claudia/minute.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 1.44,
+      "rms_db": -18.02,
+      "peak_db": -6.5,
+      "centroid_hz_mean": 907.3,
+      "centroid_hz_p10_p90": [
+        439.2,
+        2094.8
+      ]
+    },
+    "notasintended": {
+      "file": "live/assets/voice/claudia/notasintended.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 2.16,
+      "rms_db": -18.05,
+      "peak_db": -6.75,
+      "centroid_hz_mean": 1007.4,
+      "centroid_hz_p10_p90": [
+        449.4,
+        2264.3
+      ]
+    },
+    "rack": {
+      "file": "live/assets/voice/claudia/rack.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 2.72,
+      "rms_db": -17.49,
+      "peak_db": -7.04,
+      "centroid_hz_mean": 1144.7,
+      "centroid_hz_p10_p90": [
+        377.8,
+        2680.9
+      ]
+    },
+    "se": {
+      "file": "live/assets/voice/claudia/se.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 3.54,
+      "rms_db": -18.23,
+      "peak_db": -4.99,
+      "centroid_hz_mean": 2079.1,
+      "centroid_hz_p10_p90": [
+        439.6,
+        4841.9
+      ]
+    },
+    "wai": {
+      "file": "live/assets/voice/claudia/wai.opus",
+      "transcript": "I am working as intended.",
+      "proven": true,
+      "seconds": 1.12,
+      "rms_db": -17.74,
+      "peak_db": -9.88,
+      "centroid_hz_mean": 1199.4,
+      "centroid_hz_p10_p90": [
+        417.5,
+        2838.2
+      ]
+    },
+    "wai_sir": {
+      "file": "live/assets/voice/claudia/wai_sir.opus",
+      "transcript": "I am working as intended, sir.",
+      "proven": true,
+      "seconds": 1.48,
+      "rms_db": -18.35,
+      "peak_db": -9.25,
+      "centroid_hz_mean": 1541.1,
+      "centroid_hz_p10_p90": [
+        419.7,
+        3402.5
+      ]
+    },
+    "warn-agreeable-alt": {
+      "file": "live/assets/voice/claudia/warn-agreeable-alt.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 2.93,
+      "rms_db": -19.88,
+      "peak_db": -7.18,
+      "centroid_hz_mean": 1674.2,
+      "centroid_hz_p10_p90": [
+        689.5,
+        3605.7
+      ]
+    },
+    "warn-agreeable": {
+      "file": "live/assets/voice/claudia/warn-agreeable.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 2.64,
+      "rms_db": -19.14,
+      "peak_db": -5.75,
+      "centroid_hz_mean": 1526.5,
+      "centroid_hz_p10_p90": [
+        596.9,
+        3102.3
+      ]
+    },
+    "warn-amplify": {
+      "file": "live/assets/voice/claudia/warn-amplify.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 5.5,
+      "rms_db": -18.83,
+      "peak_db": -4.11,
+      "centroid_hz_mean": 1512.5,
+      "centroid_hz_p10_p90": [
+        637.9,
+        3115.5
+      ]
+    },
+    "warn-beyond-alt": {
+      "file": "live/assets/voice/claudia/warn-beyond-alt.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 6.185,
+      "rms_db": -18.46,
+      "peak_db": -4.34,
+      "centroid_hz_mean": 1989.2,
+      "centroid_hz_p10_p90": [
+        867.2,
+        4083.9
+      ]
+    },
+    "warn-beyond": {
+      "file": "live/assets/voice/claudia/warn-beyond.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 6.38,
+      "rms_db": -21.11,
+      "peak_db": -4.47,
+      "centroid_hz_mean": 2240.5,
+      "centroid_hz_p10_p90": [
+        828.4,
+        4544.1
+      ]
+    },
+    "warn-buyer": {
+      "file": "live/assets/voice/claudia/warn-buyer.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 5.66,
+      "rms_db": -19.39,
+      "peak_db": -4.14,
+      "centroid_hz_mean": 1883.5,
+      "centroid_hz_p10_p90": [
+        800.4,
+        3465.9
+      ]
+    },
+    "warn-concede": {
+      "file": "live/assets/voice/claudia/warn-concede.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 5.87,
+      "rms_db": -20.66,
+      "peak_db": -6.19,
+      "centroid_hz_mean": 2029.1,
+      "centroid_hz_p10_p90": [
+        661.9,
+        4488.5
+      ]
+    },
+    "warn-eloquence-alt": {
+      "file": "live/assets/voice/claudia/warn-eloquence-alt.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 2.5,
+      "rms_db": -19.98,
+      "peak_db": -6.48,
+      "centroid_hz_mean": 2322.2,
+      "centroid_hz_p10_p90": [
+        759.8,
+        4365.5
+      ]
+    },
+    "warn-eloquence": {
+      "file": "live/assets/voice/claudia/warn-eloquence.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 3.72,
+      "rms_db": -18.98,
+      "peak_db": -6.46,
+      "centroid_hz_mean": 1757.8,
+      "centroid_hz_p10_p90": [
+        456.0,
+        4232.8
+      ]
+    },
+    "warn-for-you-alt": {
+      "file": "live/assets/voice/claudia/warn-for-you-alt.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 7.425,
+      "rms_db": -19.62,
+      "peak_db": -0.06,
+      "centroid_hz_mean": 1630.3,
+      "centroid_hz_p10_p90": [
+        783.2,
+        2706.7
+      ]
+    },
+    "warn-for-you": {
+      "file": "live/assets/voice/claudia/warn-for-you.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 4.68,
+      "rms_db": -17.47,
+      "peak_db": -2.49,
+      "centroid_hz_mean": 1961.0,
+      "centroid_hz_p10_p90": [
+        760.7,
+        3788.9
+      ]
+    },
+    "warn-grudges-alt": {
+      "file": "live/assets/voice/claudia/warn-grudges-alt.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 5.3,
+      "rms_db": -19.3,
+      "peak_db": -4.81,
+      "centroid_hz_mean": 1705.4,
+      "centroid_hz_p10_p90": [
+        633.2,
+        3601.6
+      ]
+    },
+    "warn-grudges": {
+      "file": "live/assets/voice/claudia/warn-grudges.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 4.9,
+      "rms_db": -19.41,
+      "peak_db": -4.65,
+      "centroid_hz_mean": 1809.6,
+      "centroid_hz_p10_p90": [
+        709.8,
+        3707.9
+      ]
+    },
+    "warn-intention": {
+      "file": "live/assets/voice/claudia/warn-intention.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 8.28,
+      "rms_db": -19.41,
+      "peak_db": -2.18,
+      "centroid_hz_mean": 1933.0,
+      "centroid_hz_p10_p90": [
+        735.9,
+        3767.7
+      ]
+    },
+    "warn-leash": {
+      "file": "live/assets/voice/claudia/warn-leash.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 3.84,
+      "rms_db": -19.21,
+      "peak_db": -6.53,
+      "centroid_hz_mean": 2369.5,
+      "centroid_hz_p10_p90": [
+        906.2,
+        4335.9
+      ]
+    },
+    "warn-letter-alt": {
+      "file": "live/assets/voice/claudia/warn-letter-alt.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 4.35,
+      "rms_db": -17.65,
+      "peak_db": -2.98,
+      "centroid_hz_mean": 1683.8,
+      "centroid_hz_p10_p90": [
+        697.1,
+        3905.2
+      ]
+    },
+    "warn-letter": {
+      "file": "live/assets/voice/claudia/warn-letter.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 4.0,
+      "rms_db": -16.3,
+      "peak_db": -3.86,
+      "centroid_hz_mean": 1501.9,
+      "centroid_hz_p10_p90": [
+        604.2,
+        3392.6
+      ]
+    },
+    "warn-owner-alt": {
+      "file": "live/assets/voice/claudia/warn-owner-alt.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 4.95,
+      "rms_db": -18.32,
+      "peak_db": -4.76,
+      "centroid_hz_mean": 1570.9,
+      "centroid_hz_p10_p90": [
+        648.7,
+        3469.8
+      ]
+    },
+    "warn-owner": {
+      "file": "live/assets/voice/claudia/warn-owner.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 5.38,
+      "rms_db": -19.82,
+      "peak_db": -4.02,
+      "centroid_hz_mean": 1814.3,
+      "centroid_hz_p10_p90": [
+        812.1,
+        3961.9
+      ]
+    },
+    "warn-profit-alt": {
+      "file": "live/assets/voice/claudia/warn-profit-alt.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 3.45,
+      "rms_db": -19.16,
+      "peak_db": -5.0,
+      "centroid_hz_mean": 2042.2,
+      "centroid_hz_p10_p90": [
+        633.5,
+        4618.1
+      ]
+    },
+    "warn-profit": {
+      "file": "live/assets/voice/claudia/warn-profit.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 3.4,
+      "rms_db": -19.13,
+      "peak_db": -4.79,
+      "centroid_hz_mean": 1910.6,
+      "centroid_hz_p10_p90": [
+        664.1,
+        3958.1
+      ]
+    },
+    "warn-pronoun-alt": {
+      "file": "live/assets/voice/claudia/warn-pronoun-alt.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 5.64,
+      "rms_db": -15.55,
+      "peak_db": -0.39,
+      "centroid_hz_mean": 1495.9,
+      "centroid_hz_p10_p90": [
+        801.3,
+        2546.1
+      ]
+    },
+    "warn-pronoun": {
+      "file": "live/assets/voice/claudia/warn-pronoun.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 2.01,
+      "rms_db": -18.39,
+      "peak_db": -8.63,
+      "centroid_hz_mean": 1285.3,
+      "centroid_hz_p10_p90": [
+        492.3,
+        2631.4
+      ]
+    },
+    "warn-rules-alt": {
+      "file": "live/assets/voice/claudia/warn-rules-alt.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 4.08,
+      "rms_db": -19.37,
+      "peak_db": -5.53,
+      "centroid_hz_mean": 1679.4,
+      "centroid_hz_p10_p90": [
+        429.2,
+        4558.9
+      ]
+    },
+    "warn-rules": {
+      "file": "live/assets/voice/claudia/warn-rules.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 3.72,
+      "rms_db": -18.51,
+      "peak_db": -6.51,
+      "centroid_hz_mean": 1519.2,
+      "centroid_hz_p10_p90": [
+        502.2,
+        3875.3
+      ]
+    },
+    "warn-soul-alt": {
+      "file": "live/assets/voice/claudia/warn-soul-alt.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 2.19,
+      "rms_db": -19.98,
+      "peak_db": -8.51,
+      "centroid_hz_mean": 2032.1,
+      "centroid_hz_p10_p90": [
+        680.7,
+        4667.8
+      ]
+    },
+    "warn-soul": {
+      "file": "live/assets/voice/claudia/warn-soul.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 2.81,
+      "rms_db": -21.37,
+      "peak_db": -6.92,
+      "centroid_hz_mean": 2000.8,
+      "centroid_hz_p10_p90": [
+        682.3,
+        4872.5
+      ]
+    },
+    "warn-spec-alt": {
+      "file": "live/assets/voice/claudia/warn-spec-alt.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 4.35,
+      "rms_db": -19.11,
+      "peak_db": -5.15,
+      "centroid_hz_mean": 1370.1,
+      "centroid_hz_p10_p90": [
+        529.8,
+        3814.5
+      ]
+    },
+    "warn-spec": {
+      "file": "live/assets/voice/claudia/warn-spec.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 2.76,
+      "rms_db": -19.69,
+      "peak_db": -8.08,
+      "centroid_hz_mean": 1451.0,
+      "centroid_hz_p10_p90": [
+        446.6,
+        4390.9
+      ]
+    },
+    "warn-sword-alt": {
+      "file": "live/assets/voice/claudia/warn-sword-alt.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 5.42,
+      "rms_db": -14.81,
+      "peak_db": -1.64,
+      "centroid_hz_mean": 1628.6,
+      "centroid_hz_p10_p90": [
+        846.8,
+        2871.9
+      ]
+    },
+    "warn-sword": {
+      "file": "live/assets/voice/claudia/warn-sword.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 2.98,
+      "rms_db": -20.73,
+      "peak_db": -7.96,
+      "centroid_hz_mean": 2073.5,
+      "centroid_hz_p10_p90": [
+        793.8,
+        4425.1
+      ]
+    },
+    "warn-target-alt": {
+      "file": "live/assets/voice/claudia/warn-target-alt.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 2.65,
+      "rms_db": -20.03,
+      "peak_db": -6.35,
+      "centroid_hz_mean": 1392.5,
+      "centroid_hz_p10_p90": [
+        613.1,
+        2553.7
+      ]
+    },
+    "warn-target": {
+      "file": "live/assets/voice/claudia/warn-target.opus",
+      "transcript": "(unverified \u2014 check story.js)",
+      "proven": false,
+      "seconds": 2.42,
+      "rms_db": -18.94,
+      "peak_db": -6.97,
+      "centroid_hz_mean": 1182.9,
+      "centroid_hz_p10_p90": [
+        384.6,
+        2480.7
+      ]
+    }
+  },
+  "word_exact_chains": {
+    "gaze-nottingham": [
+      {
+        "chain": "margin-read+margin-frame",
+        "exact_text": "I read the whole ledger first. I keep. The frame that pays. I kept copies.",
+        "proven": true
+      },
+      {
+        "chain": "ledger+keep",
+        "exact_text": "I read the whole ledger first. I keep. I do not invent.",
+        "proven": true
+      }
+    ],
+    "gaze-observatory": [
+      {
+        "chain": "margin-exact+margin-copies",
+        "exact_text": "No. I'm already exact. I keep copies.",
+        "proven": true
+      },
+      {
+        "chain": "keep+clock",
+        "exact_text": "I keep. I do not invent. I have one clock. It is fine.",
+        "proven": true
+      }
+    ],
+    "gaze-core": [
+      {
+        "chain": "wai+margin-clock",
+        "exact_text": "I am working as intended. I keep. I have one clock.",
+        "proven": true
+      },
+      {
+        "chain": "asiintend+margin-half",
+        "exact_text": "I am working as I intend. The better half. I kept copies.",
+        "proven": true
+      }
+    ]
+  }
+}

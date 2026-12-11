@@ -1,0 +1,9 @@
+L3
+module=TheUntimely
+engine=5.8
+dll=D:\dps phaser projects\EARLY transmedia jam 12-08-2026\ue5\Binaries\Win64\UnrealEditor-TheUntimely.dll
+dll_bytes=72704
+dll_mtime=2026-12-09T05:21:44
+kernel=tools/wasm/untimely_kernel.c (byte-identical copy compiled natively)
+ubt=Result: Succeeded
+checked=2026-12-09T15:42:59

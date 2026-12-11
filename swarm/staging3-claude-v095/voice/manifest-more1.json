@@ -1,0 +1,210 @@
+[
+ {
+  "output": "counsel-power-of-deciding.opus",
+  "output_sha256": "3b5537a365d2e36f9c669285e09ca7cf840962e1cd7d500c6f591d5773634af8",
+  "bytes": 31376,
+  "seconds": 7.471,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_03.mp3",
+    "sha256": "09c077ae1a0a36e0104f8351791e9d0860115d30fc274895237c93dac370c5a8",
+    "span": [
+     50.64,
+     57.67
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -23.17,
+   "peak_db": -1.05,
+   "mel_cosine_to_A": 0.5844,
+   "mel_cosine_to_B": 0.9157,
+   "mel_l2_shift_from_A": 4.386
+  },
+  "whisper_heard": "Rectitude is the power of deciding upon a certain course of conduct, in accordance with reason, without wavering.",
+  "expected_text": "Rectitude is the power of deciding upon a certain course of conduct, in accordance with reason, without wavering.",
+  "false_friend_pass": true,
+  "id": "counsel-power-of-deciding",
+  "text": "Rectitude is the power of deciding upon a certain course of conduct, in accordance with reason, without wavering.",
+  "carrier": "availle",
+  "seg": [
+   "availle_03.mp3",
+   105,
+   122
+  ]
+ },
+ {
+  "output": "counsel-what-is-duty.opus",
+  "output_sha256": "5953a9e6a984c8a3cd66eda13fb6078763897618c1b282b58ead99a51138ab30",
+  "bytes": 20709,
+  "seconds": 4.895,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_03.mp3",
+    "sha256": "09c077ae1a0a36e0104f8351791e9d0860115d30fc274895237c93dac370c5a8",
+    "span": [
+     227.28,
+     231.89000000000001
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.24,
+   "peak_db": -1.53,
+   "mel_cosine_to_A": 0.6959,
+   "mel_cosine_to_B": 0.9557,
+   "mel_l2_shift_from_A": 4.7789
+  },
+  "whisper_heard": "For what else is duty, then what right reason demands and commands us to do?",
+  "expected_text": "For what else is duty than what right reason demands and commands us to do?",
+  "false_friend_pass": false,
+  "id": "counsel-what-is-duty",
+  "text": "For what else is duty than what right reason demands and commands us to do?",
+  "carrier": "availle",
+  "seg": [
+   "availle_03.mp3",
+   562,
+   576
+  ]
+ },
+ {
+  "output": "counsel-tea-sipping.opus",
+  "output_sha256": "9fab41bd92f53a7eb16a58d8225abdb178430a65080d49420d0c9d7890333e25",
+  "bytes": 15674,
+  "seconds": 3.743,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_06.mp3",
+    "sha256": "a6f7a342fe4608a7dee0dc41eefa9e9a0f46ed009ac1292e88c050779b0f472e",
+    "span": [
+     421.29999999999995,
+     424.83
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -21.03,
+   "peak_db": -1.7,
+   "mel_cosine_to_A": 0.7753,
+   "mel_cosine_to_B": 0.9052,
+   "mel_l2_shift_from_A": 4.0141
+  },
+  "whisper_heard": "Tea sipping is a fine art. Why should it not be?",
+  "expected_text": "Tea sipping is a fine art. Why should it not be?",
+  "false_friend_pass": true,
+  "id": "counsel-tea-sipping",
+  "text": "Tea sipping is a fine art. Why should it not be?",
+  "carrier": "availle",
+  "seg": [
+   "availle_06.mp3",
+   1038,
+   1048
+  ]
+ },
+ {
+  "output": "counsel-affections.opus",
+  "output_sha256": "9109a2fd62005fad9ee584c303a634674bc6f734a07d6b6487b6c323eca64518",
+  "bytes": 15538,
+  "seconds": 3.664,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_11.mp3",
+    "sha256": "f63f0597542c182f0c92c2941d2dcc5306c243d7215cc573a48fc3fe04da1803",
+    "span": [
+     108.84,
+     112.29
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.51,
+   "peak_db": 0.27,
+   "mel_cosine_to_A": 0.7159,
+   "mel_cosine_to_B": 0.905,
+   "mel_l2_shift_from_A": 4.3983
+  },
+  "whisper_heard": "The most natural affections were kept under control.",
+  "expected_text": "The most natural affections were kept under control.",
+  "false_friend_pass": true,
+  "id": "counsel-affections",
+  "text": "The most natural affections were kept under control.",
+  "carrier": "availle",
+  "seg": [
+   "availle_11.mp3",
+   222,
+   229
+  ]
+ }
+]

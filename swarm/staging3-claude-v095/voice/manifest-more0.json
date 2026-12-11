@@ -1,0 +1,210 @@
+[
+ {
+  "output": "counsel-underhand.opus",
+  "output_sha256": "f283e5c7198dcb753d01a5416a868dc0b8aef7b04b08e8558af794092f48307c",
+  "bytes": 20835,
+  "seconds": 4.913,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_03.mp3",
+    "sha256": "09c077ae1a0a36e0104f8351791e9d0860115d30fc274895237c93dac370c5a8",
+    "span": [
+     36.52,
+     41.15
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -21.57,
+   "peak_db": 0.54,
+   "mel_cosine_to_A": 0.4844,
+   "mel_cosine_to_B": 0.9603,
+   "mel_l2_shift_from_A": 6.5054
+  },
+  "whisper_heard": "Nothing is more loathsome to him than underhand dealings and crooked undertaking.",
+  "expected_text": "Nothing is more loathsome to him than underhand dealings and crooked undertakings.",
+  "false_friend_pass": false,
+  "id": "counsel-underhand",
+  "text": "Nothing is more loathsome to him than underhand dealings and crooked undertakings.",
+  "carrier": "availle",
+  "seg": [
+   "availle_03.mp3",
+   71,
+   82
+  ]
+ },
+ {
+  "output": "counsel-duty-pure.opus",
+  "output_sha256": "a767d5b139676313200b1d1971572a4151613d2a8bb7cfd1aea4a7b9922125c1",
+  "bytes": 24302,
+  "seconds": 5.681,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_03.mp3",
+    "sha256": "09c077ae1a0a36e0104f8351791e9d0860115d30fc274895237c93dac370c5a8",
+    "span": [
+     209.76,
+     215.11
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.95,
+   "peak_db": -0.61,
+   "mel_cosine_to_A": 0.6171,
+   "mel_cosine_to_B": 0.9573,
+   "mel_l2_shift_from_A": 5.138
+  },
+  "whisper_heard": "In its original and unalloyed sense, it meant duty, pure and simple.",
+  "expected_text": "In its original and unalloyed sense it meant duty, pure and simple.",
+  "false_friend_pass": true,
+  "id": "counsel-duty-pure",
+  "text": "In its original and unalloyed sense it meant duty, pure and simple.",
+  "carrier": "availle",
+  "seg": [
+   "availle_03.mp3",
+   523,
+   534
+  ]
+ },
+ {
+  "output": "counsel-roads-to-rome.opus",
+  "output_sha256": "1694dd8796f5ebaee5fabc52256ee5929083989ea569b7547ad2810bab13449d",
+  "bytes": 31204,
+  "seconds": 7.518,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_06.mp3",
+    "sha256": "a6f7a342fe4608a7dee0dc41eefa9e9a0f46ed009ac1292e88c050779b0f472e",
+    "span": [
+     403.05999999999995,
+     410.13
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.25,
+   "peak_db": -1.15,
+   "mel_cosine_to_A": 0.6494,
+   "mel_cosine_to_B": 0.9324,
+   "mel_l2_shift_from_A": 5.387
+  },
+  "whisper_heard": "Is lofty spiritual attainment really possible through etiquette? Why not? All roads lead to Rome.",
+  "expected_text": "Is lofty spiritual attainment really possible through etiquette? Why not? All roads lead to Rome.",
+  "false_friend_pass": true,
+  "id": "counsel-roads-to-rome",
+  "text": "Is lofty spiritual attainment really possible through etiquette? Why not? All roads lead to Rome.",
+  "carrier": "availle",
+  "seg": [
+   "availle_06.mp3",
+   995,
+   1009
+  ]
+ },
+ {
+  "output": "counsel-youngest-virtue.opus",
+  "output_sha256": "d75b235197397953b1fdbc33bd4e32200ab81fbda051eab7b69606cd936b0681",
+  "bytes": 17629,
+  "seconds": 4.103,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_07.mp3",
+    "sha256": "f57f7ae75c7df73f617025fd48840f52f86d1ddc55d56e0c29901660d661cdbd",
+    "span": [
+     602.9,
+     606.77
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.79,
+   "peak_db": -1.12,
+   "mel_cosine_to_A": 0.8448,
+   "mel_cosine_to_B": 0.9237,
+   "mel_l2_shift_from_A": 3.453
+  },
+  "whisper_heard": "As Nietzsche puts it, honesty is the youngest of virtues.",
+  "expected_text": "As Nietzsche puts it, honesty is the youngest of virtues.",
+  "false_friend_pass": true,
+  "id": "counsel-youngest-virtue",
+  "text": "As Nietzsche puts it, honesty is the youngest of virtues.",
+  "carrier": "availle",
+  "seg": [
+   "availle_07.mp3",
+   1444,
+   1453
+  ]
+ }
+]

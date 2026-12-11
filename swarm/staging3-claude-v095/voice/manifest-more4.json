@@ -1,0 +1,210 @@
+[
+ {
+  "output": "counsel-narrow-path.opus",
+  "output_sha256": "e670088731bd23221dd98ee35fa4f0b09f61bffc5efe6d1c55242f493facd464",
+  "bytes": 32326,
+  "seconds": 7.657,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_03.mp3",
+    "sha256": "09c077ae1a0a36e0104f8351791e9d0860115d30fc274895237c93dac370c5a8",
+    "span": [
+     127.2,
+     134.41
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -22.88,
+   "peak_db": -1.42,
+   "mel_cosine_to_A": 0.6508,
+   "mel_cosine_to_B": 0.9091,
+   "mel_l2_shift_from_A": 3.7718
+  },
+  "whisper_heard": "Righteousness, according to mentions, is a straight and narrow path which men ought to take to regain the lost paradise.",
+  "expected_text": "Righteousness, according to Mencius, is a straight and narrow path, which a man ought to take to regain the lost paradise.",
+  "false_friend_pass": false,
+  "id": "counsel-narrow-path",
+  "text": "Righteousness, according to Mencius, is a straight and narrow path, which a man ought to take to regain the lost paradise.",
+  "carrier": "availle",
+  "seg": [
+   "availle_03.mp3",
+   305,
+   325
+  ]
+ },
+ {
+  "output": "counsel-self-possession.opus",
+  "output_sha256": "17286203c333762bd172e85f64097ee5d791bfa4f0d32cd9f115a5e7b72b4a4b",
+  "bytes": 31984,
+  "seconds": 7.386,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_04.mp3",
+    "sha256": "b83a8d429274382a0a6294b72d79ed80e3fcbf8d9db7f89c4c17bc46637cc0f5",
+    "span": [
+     317.91999999999996,
+     324.87
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.0,
+   "peak_db": 0.15,
+   "mel_cosine_to_A": 0.7965,
+   "mel_cosine_to_B": 0.9506,
+   "mel_l2_shift_from_A": 4.4759
+  },
+  "whisper_heard": "We admire him as truly great who, in the menacing presence of danger or death, retains his self-possession.",
+  "expected_text": "We admire him as truly great who, in the menacing presence of danger or death, retains his self-possession",
+  "false_friend_pass": true,
+  "id": "counsel-self-possession",
+  "text": "We admire him as truly great who, in the menacing presence of danger or death, retains his self-possession",
+  "carrier": "availle",
+  "seg": [
+   "availle_04.mp3",
+   794,
+   812
+  ]
+ },
+ {
+  "output": "counsel-becomes-a-lie.opus",
+  "output_sha256": "e70722a6a3a61f1aefa3f6d948e9b4f8dc3c010297fef5818a076a961cc67cde",
+  "bytes": 23898,
+  "seconds": 5.708,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_07.mp3",
+    "sha256": "f57f7ae75c7df73f617025fd48840f52f86d1ddc55d56e0c29901660d661cdbd",
+    "span": [
+     23.96,
+     29.33
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -21.09,
+   "peak_db": -1.22,
+   "mel_cosine_to_A": 0.7744,
+   "mel_cosine_to_B": 0.9449,
+   "mel_l2_shift_from_A": 3.8937
+  },
+  "whisper_heard": "Propriety carried beyond right bounds, says Mazamune, becomes a lie.",
+  "expected_text": "Propriety carried beyond right bounds, says Masamune, becomes a lie.",
+  "false_friend_pass": false,
+  "id": "counsel-becomes-a-lie",
+  "text": "Propriety carried beyond right bounds, says Masamune, becomes a lie.",
+  "carrier": "availle",
+  "seg": [
+   "availle_07.mp3",
+   36,
+   45
+  ]
+ },
+ {
+  "output": "counsel-counterpoise.opus",
+  "output_sha256": "fda996e4f78d796f4c70558ec518bf431b93b6b1e96ecb49a8ca9d0a886160c7",
+  "bytes": 15478,
+  "seconds": 3.681,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_11.mp3",
+    "sha256": "f63f0597542c182f0c92c2941d2dcc5306c243d7215cc573a48fc3fe04da1803",
+    "span": [
+     399.7,
+     403.16999999999996
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.77,
+   "peak_db": -1.46,
+   "mel_cosine_to_A": 0.6802,
+   "mel_cosine_to_B": 0.9283,
+   "mel_l2_shift_from_A": 4.4132
+  },
+  "whisper_heard": "It is a counter-point of sorrow or rage.",
+  "expected_text": "It is a counter-poise of sorrow or rage.",
+  "false_friend_pass": false,
+  "id": "counsel-counterpoise",
+  "text": "It is a counter-poise of sorrow or rage.",
+  "carrier": "availle",
+  "seg": [
+   "availle_11.mp3",
+   941,
+   949
+  ]
+ }
+]

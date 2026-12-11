@@ -1,0 +1,230 @@
+[
+ {
+  "output": "jon-tmb-19.opus",
+  "output_sha256": "fe5f27b83b9e9e524be599ff1a3ddfbe7ecb816519d4f0f66746092fda754253",
+  "bytes": 30394,
+  "seconds": 7.539,
+  "weights": {
+   "carrier_A": 0.05,
+   "timbre_B": 0.95
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.98,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "jon-tmb-19-shift.wav",
+    "sha256": "09f31d4ee351197d72799f1c1d5c5856fa5cc203e34c91c312c259421209eab9",
+    "span": [
+     null,
+     null
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "3f76f7adc713c6c3e5f54779870d9f0a0962e6e3b7db292b979d7f39ae2f870a",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -17.52,
+   "peak_db": -2.12,
+   "mel_cosine_to_A": 0.2882,
+   "mel_cosine_to_B": 0.7333,
+   "mel_l2_shift_from_A": 15.1106
+  },
+  "whisper_heard": "I began to get interested in my case, and determined to shift it to the bottom, and so started alphabetically.",
+  "expected_text": "Began to get interested in my case and determined to sift it to the bottom and so started alphabetically.",
+  "false_friend_pass": false,
+  "carrier_f0_hz": 153.8,
+  "pitch_ratio": 0.7801,
+  "id": "jon-tmb-19",
+  "text": "Began to get interested in my case and determined to sift it to the bottom and so started alphabetically.",
+  "carrier": "bulka",
+  "file": "tmb3_01.mp3",
+  "span": [
+   215.06,
+   222.28
+  ],
+  "f0_median_hz": 119.0,
+  "pitch_pass": true,
+  "pass": false
+ },
+ {
+  "output": "jon-tmb-21.opus",
+  "output_sha256": "5f4b97e2528a9bafe1d4e418006dd28ee0ea7562a12d6e24d4549cb10df58dbb",
+  "bytes": 29441,
+  "seconds": 7.332,
+  "weights": {
+   "carrier_A": 0.05,
+   "timbre_B": 0.95
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.98,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "jon-tmb-21-shift.wav",
+    "sha256": "427f8866e288a1df207dcaee6dd57e638cd51ff79f776ed48a3c0582f89f4d48",
+    "span": [
+     null,
+     null
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "3f76f7adc713c6c3e5f54779870d9f0a0962e6e3b7db292b979d7f39ae2f870a",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -17.13,
+   "peak_db": -0.24,
+   "mel_cosine_to_A": 0.3565,
+   "mel_cosine_to_B": 0.7482,
+   "mel_l2_shift_from_A": 15.8314
+  },
+  "whisper_heard": "Those simple old fashioned remedies are sometimes more efficacious than all the dispensary stuff.",
+  "expected_text": "Those simple old-fashioned remedies are sometimes more efficacious than all the dispensary stuff.",
+  "false_friend_pass": true,
+  "carrier_f0_hz": 155.6,
+  "pitch_ratio": 0.7711,
+  "id": "jon-tmb-21",
+  "text": "Those simple old-fashioned remedies are sometimes more efficacious than all the dispensary stuff.",
+  "carrier": "bulka",
+  "file": "tmb3_01.mp3",
+  "span": [
+   636.32,
+   643.34
+  ],
+  "f0_median_hz": 119.3,
+  "pitch_pass": true,
+  "pass": true
+ },
+ {
+  "output": "jon-tmb-22.opus",
+  "output_sha256": "7593e9fa76851d449a31205a1fe21ffa84792acaab290760f50144b9f501ab30",
+  "bytes": 16959,
+  "seconds": 4.316,
+  "weights": {
+   "carrier_A": 0.05,
+   "timbre_B": 0.95
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.98,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "jon-tmb-22-shift.wav",
+    "sha256": "e98a1b9dadea514a39d256d7a3f1096d1b7318113db3c2107df9fe666070626f",
+    "span": [
+     null,
+     null
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "3f76f7adc713c6c3e5f54779870d9f0a0962e6e3b7db292b979d7f39ae2f870a",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -16.98,
+   "peak_db": -1.53,
+   "mel_cosine_to_A": 0.4386,
+   "mel_cosine_to_B": 0.7096,
+   "mel_l2_shift_from_A": 14.6875
+  },
+  "whisper_heard": "That my life was preserved and is still going on.",
+  "expected_text": "That my life was preserved and is still going on.",
+  "false_friend_pass": true,
+  "carrier_f0_hz": 155.6,
+  "pitch_ratio": 0.7711,
+  "id": "jon-tmb-22",
+  "text": "That my life was preserved and is still going on.",
+  "carrier": "bulka",
+  "file": "tmb3_01.mp3",
+  "span": [
+   552.72,
+   556.78
+  ],
+  "f0_median_hz": 119.3,
+  "pitch_pass": true,
+  "pass": true
+ },
+ {
+  "output": "jon-tmb-33.opus",
+  "output_sha256": "e8448b59d16ea3918224d30019ba4e7e545a4d6fc28044087bedb105e81c5938",
+  "bytes": 44964,
+  "seconds": 10.95,
+  "weights": {
+   "carrier_A": 0.05,
+   "timbre_B": 0.95
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.98,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "jon-tmb-33-shift.wav",
+    "sha256": "0e7912f1ac3fb0b43274871a67d05e8159ab62a0b3b30e2c9dfc72f541b1b78a",
+    "span": [
+     null,
+     null
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "3f76f7adc713c6c3e5f54779870d9f0a0962e6e3b7db292b979d7f39ae2f870a",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -17.9,
+   "peak_db": -0.34,
+   "mel_cosine_to_A": 0.1956,
+   "mel_cosine_to_B": 0.7392,
+   "mel_l2_shift_from_A": 15.6156
+  },
+  "whisper_heard": "I was thinking of other things and forgot, as anyone might easily understand, that I was steering, and the consequence was that we had got mixed up a good deal with the tow path.",
+  "expected_text": "I was thinking of other things and forgot, as anyone might easily understand, that I was steering, and the consequence was that we had got mixed up a good deal with the tow-path.",
+  "false_friend_pass": true,
+  "carrier_f0_hz": 135.5,
+  "pitch_ratio": 0.8858,
+  "id": "jon-tmb-33",
+  "text": "I was thinking of other things and forgot, as anyone might easily understand, that I was steering, and the consequence was that we had got mixed up a good deal with the tow-path.",
+  "carrier": "bulka",
+  "file": "tmb3_06.mp3",
+  "span": [
+   982.62,
+   993.06
+  ],
+  "f0_median_hz": 119.3,
+  "pitch_pass": true,
+  "pass": true
+ }
+]

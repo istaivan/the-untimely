@@ -1,0 +1,12 @@
+{
+  "lane": "doctrine",
+  "owner": "muse",
+  "pid": null,
+  "writes": [
+    "swarm/reports/artifact-learnings.md"
+  ],
+  "task": "append three-seat learnings at milestone time through v0.80",
+  "claimedAt": 1796792928076,
+  "heartbeat": 1796792928076,
+  "status": "working"
+}

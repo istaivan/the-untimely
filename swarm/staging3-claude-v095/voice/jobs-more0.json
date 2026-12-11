@@ -1,0 +1,30 @@
+[
+ {
+  "carrier": "availle",
+  "file": "availle_03.mp3",
+  "id": "counsel-underhand",
+  "find": "Nothing is more loathsome to him than underhand dealings and crooked undertakings.",
+  "lead": 0.22
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_03.mp3",
+  "id": "counsel-duty-pure",
+  "find": "In its original and unalloyed sense it meant duty, pure and simple.",
+  "lead": 0.22
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_06.mp3",
+  "id": "counsel-roads-to-rome",
+  "find": "Is lofty spiritual attainment really possible through etiquette? Why not? All roads lead to Rome.",
+  "lead": 0.22
+ },
+ {
+  "carrier": "availle",
+  "file": "availle_07.mp3",
+  "id": "counsel-youngest-virtue",
+  "find": "As Nietzsche puts it, honesty is the youngest of virtues.",
+  "lead": 0.22
+ }
+]

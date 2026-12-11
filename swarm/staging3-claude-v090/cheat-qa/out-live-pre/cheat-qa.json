@@ -1,0 +1,86 @@
+{
+ "rows": [
+  {
+   "name": "plain:select-1-4",
+   "verdict": "ok",
+   "detail": "pressed 2 -> K1 (want K1), 1 -> K0 (want K0)"
+  },
+  {
+   "name": "plain:undo-u",
+   "verdict": "ok",
+   "detail": "moved=true undo 1->0 back=2,3 vs 2,3"
+  },
+  {
+   "name": "plain:autopilot-t",
+   "verdict": "ok",
+   "detail": "round 1 -> 2"
+  },
+  {
+   "name": "plain:esc-pause",
+   "verdict": "ok",
+   "detail": "pause opened=true after ESC cards=0 hud=true"
+  },
+  {
+   "name": "plain:help-esc",
+   "verdict": "ok",
+   "detail": "help opened=true after ESC cards=0 keys alive=true"
+  },
+  {
+   "name": "plain:music-m",
+   "verdict": "ok",
+   "detail": "M twice: playing false->true->false enabled true->true->false"
+  },
+  {
+   "name": "plain:lost-retry-enter-esc",
+   "verdict": "ok",
+   "detail": "click=retry/0 enter=retry/0 esc=ok/0"
+  },
+  {
+   "name": "cheat:help-lists-five",
+   "verdict": "SKIP",
+   "detail": "cheats not landed (no shiftKey in src/main.js or src/ui.js)"
+  },
+  {
+   "name": "cheat:shift-u-unlocks-invents-nothing",
+   "verdict": "SKIP",
+   "detail": "cheats not landed (no shiftKey in src/main.js or src/ui.js)"
+  },
+  {
+   "name": "cheat:shift-u-on-board-is-not-undo",
+   "verdict": "SKIP",
+   "detail": "cheats not landed (no shiftKey in src/main.js or src/ui.js)"
+  },
+  {
+   "name": "cheat:shift-k-inert-off-board",
+   "verdict": "SKIP",
+   "detail": "cheats not landed (no shiftKey in src/main.js or src/ui.js)"
+  },
+  {
+   "name": "cheat:shift-k-wins-active-board",
+   "verdict": "SKIP",
+   "detail": "cheats not landed (no shiftKey in src/main.js or src/ui.js)"
+  },
+  {
+   "name": "cheat:shift-d-one-line",
+   "verdict": "SKIP",
+   "detail": "cheats not landed (no shiftKey in src/main.js or src/ui.js)"
+  },
+  {
+   "name": "cheat:shift-g-skips-scenes",
+   "verdict": "SKIP",
+   "detail": "cheats not landed (no shiftKey in src/main.js or src/ui.js)"
+  },
+  {
+   "name": "cheat:shift-e-next-episode",
+   "verdict": "SKIP",
+   "detail": "cheats not landed (no shiftKey in src/main.js or src/ui.js)"
+  },
+  {
+   "name": "cheat:inert-during-initials",
+   "verdict": "SKIP",
+   "detail": "cheats not landed (no shiftKey in src/main.js or src/ui.js)"
+  }
+ ],
+ "errors": [],
+ "overlay": null
+}

@@ -1,0 +1,86 @@
+{
+ "rows": [
+  {
+   "name": "plain:select-1-4",
+   "verdict": "SKIP",
+   "detail": "not selected (--only)"
+  },
+  {
+   "name": "plain:undo-u",
+   "verdict": "SKIP",
+   "detail": "not selected (--only)"
+  },
+  {
+   "name": "plain:autopilot-t",
+   "verdict": "SKIP",
+   "detail": "not selected (--only)"
+  },
+  {
+   "name": "plain:esc-pause",
+   "verdict": "SKIP",
+   "detail": "not selected (--only)"
+  },
+  {
+   "name": "plain:help-esc",
+   "verdict": "SKIP",
+   "detail": "not selected (--only)"
+  },
+  {
+   "name": "plain:music-m",
+   "verdict": "SKIP",
+   "detail": "not selected (--only)"
+  },
+  {
+   "name": "plain:lost-retry-enter-esc",
+   "verdict": "SKIP",
+   "detail": "not selected (--only)"
+  },
+  {
+   "name": "cheat:help-lists-five",
+   "verdict": "SKIP",
+   "detail": "not selected (--only)"
+  },
+  {
+   "name": "cheat:shift-u-unlocks-invents-nothing",
+   "verdict": "SKIP",
+   "detail": "not selected (--only)"
+  },
+  {
+   "name": "cheat:shift-u-on-board-is-not-undo",
+   "verdict": "SKIP",
+   "detail": "not selected (--only)"
+  },
+  {
+   "name": "cheat:shift-k-inert-off-board",
+   "verdict": "SKIP",
+   "detail": "not selected (--only)"
+  },
+  {
+   "name": "cheat:shift-k-wins-active-board",
+   "verdict": "SKIP",
+   "detail": "not selected (--only)"
+  },
+  {
+   "name": "cheat:shift-d-one-line",
+   "verdict": "SKIP",
+   "detail": "not selected (--only)"
+  },
+  {
+   "name": "cheat:shift-g-skips-scenes",
+   "verdict": "SKIP",
+   "detail": "not selected (--only)"
+  },
+  {
+   "name": "cheat:shift-e-next-episode",
+   "verdict": "SKIP",
+   "detail": "not selected (--only)"
+  },
+  {
+   "name": "cheat:inert-during-initials",
+   "verdict": "ok",
+   "detail": "rotary still open=true results unchanged board unchanged keep k1->k1"
+  }
+ ],
+ "errors": [],
+ "overlay": "C:\\Users\\exede\\AppData\\Local\\Temp\\claude\\s\\235264964847\\scratchpad\\overlay-cheatfix"
+}

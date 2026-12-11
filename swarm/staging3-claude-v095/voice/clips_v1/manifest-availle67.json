@@ -1,0 +1,1042 @@
+[
+ {
+  "output": "counsel-politeness-love.opus",
+  "output_sha256": "4e0fbebda0f3705129d07e5f35e0c5289f46113c53256d10f087ba8b7a52e41f",
+  "bytes": 18622,
+  "seconds": 4.369,
+  "weights": {
+   "carrier_A": 0.45,
+   "timbre_B": 0.55
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_06.mp3",
+    "sha256": "a6f7a342fe4608a7dee0dc41eefa9e9a0f46ed009ac1292e88c050779b0f472e",
+    "span": [
+     77.69,
+     81.81
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.7,
+   "peak_db": -0.7,
+   "mel_cosine_to_A": 0.8852,
+   "mel_cosine_to_B": 0.808,
+   "mel_l2_shift_from_A": 3.2811
+  },
+  "whisper_heard": "In its highest form, politeness almost approaches love.",
+  "expected_text": "In its highest form, politeness almost approaches love.",
+  "false_friend_pass": true,
+  "id": "counsel-politeness-love",
+  "text": "In its highest form, politeness almost approaches love.",
+  "carrier": "availle",
+  "seg": [
+   "availle_06.mp3",
+   168,
+   175
+  ]
+ },
+ {
+  "output": "counsel-poor-virtue.opus",
+  "output_sha256": "d5484374b681e2a42d6e532b1763730fc64acdcaf79e5ffa4bd4f9b55e4f106c",
+  "bytes": 49443,
+  "seconds": 11.747,
+  "weights": {
+   "carrier_A": 0.45,
+   "timbre_B": 0.55
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_06.mp3",
+    "sha256": "a6f7a342fe4608a7dee0dc41eefa9e9a0f46ed009ac1292e88c050779b0f472e",
+    "span": [
+     51.870000000000005,
+     62.93
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.48,
+   "peak_db": -0.36,
+   "mel_cosine_to_A": 0.8745,
+   "mel_cosine_to_B": 0.882,
+   "mel_l2_shift_from_A": 3.6685
+  },
+  "whisper_heard": "Politeness is a poor virtue if it is actuated only by a fear of offending good taste, whereas it should be the outward manifestation of a sympathetic regard for the feelings of others.",
+  "expected_text": "Politeness is a poor virtue, if it is actuated only by a fear of offending good taste, whereas it should be the outward manifestation of a sympathetic regard for the feelings of others.",
+  "false_friend_pass": true,
+  "id": "counsel-poor-virtue",
+  "text": "Politeness is a poor virtue, if it is actuated only by a fear of offending good taste, whereas it should be the outward manifestation of a sympathetic regard for the feelings of others.",
+  "carrier": "availle",
+  "seg": [
+   "availle_06.mp3",
+   104,
+   136
+  ]
+ },
+ {
+  "output": "counsel-best-way.opus",
+  "output_sha256": "0d332441f1a8585d4c0bbaed25ed0c712ba5e475214172d8f617989ca03f562b",
+  "bytes": 38476,
+  "seconds": 9.155,
+  "weights": {
+   "carrier_A": 0.45,
+   "timbre_B": 0.55
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_06.mp3",
+    "sha256": "a6f7a342fe4608a7dee0dc41eefa9e9a0f46ed009ac1292e88c050779b0f472e",
+    "span": [
+     241.29,
+     249.91
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.85,
+   "peak_db": -1.81,
+   "mel_cosine_to_A": 0.861,
+   "mel_cosine_to_B": 0.8308,
+   "mel_l2_shift_from_A": 3.1583
+  },
+  "whisper_heard": "If there is anything to do, there is certainly a best way to do it and the best way is both the most economical and the most graceful.",
+  "expected_text": "If there is anything to do, there is certainly a best way to do it, and the best way is both the most economical and the most graceful.",
+  "false_friend_pass": true,
+  "id": "counsel-best-way",
+  "text": "If there is anything to do, there is certainly a best way to do it, and the best way is both the most economical and the most graceful.",
+  "carrier": "availle",
+  "seg": [
+   "availle_06.mp3",
+   578,
+   605
+  ]
+ },
+ {
+  "output": "counsel-quietly-seated.opus",
+  "output_sha256": "a0d78f06e193306be7f5e2d0222993342bbeda257a47e377dd95d5df6c2495f9",
+  "bytes": 47955,
+  "seconds": 11.09,
+  "weights": {
+   "carrier_A": 0.45,
+   "timbre_B": 0.55
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_06.mp3",
+    "sha256": "a6f7a342fe4608a7dee0dc41eefa9e9a0f46ed009ac1292e88c050779b0f472e",
+    "span": [
+     337.69,
+     348.13
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.13,
+   "peak_db": -1.32,
+   "mel_cosine_to_A": 0.907,
+   "mel_cosine_to_B": 0.8525,
+   "mel_l2_shift_from_A": 2.8534
+  },
+  "whisper_heard": "The end of all etiquette is to so cultivate your mind that even when you are quietly seated, not the roughest ruffian can dare make onset on your person.",
+  "expected_text": "The end of all etiquette is to so cultivate your mind that even when you are quietly seated, not the roughest ruffian can dare make onset on your person.",
+  "false_friend_pass": true,
+  "id": "counsel-quietly-seated",
+  "text": "The end of all etiquette is to so cultivate your mind that even when you are quietly seated, not the roughest ruffian can dare make onset on your person.",
+  "carrier": "availle",
+  "seg": [
+   "availle_06.mp3",
+   825,
+   853
+  ]
+ },
+ {
+  "output": "counsel-power-repose.opus",
+  "output_sha256": "c7df952eb13c739c85bc4d9ccb102e35c5d3141d49205c1afcf5abc915311eec",
+  "bytes": 13965,
+  "seconds": 3.201,
+  "weights": {
+   "carrier_A": 0.45,
+   "timbre_B": 0.55
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_06.mp3",
+    "sha256": "a6f7a342fe4608a7dee0dc41eefa9e9a0f46ed009ac1292e88c050779b0f472e",
+    "span": [
+     384.99,
+     388.01
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -18.27,
+   "peak_db": -1.26,
+   "mel_cosine_to_A": 0.7588,
+   "mel_cosine_to_B": 0.7484,
+   "mel_l2_shift_from_A": 3.9893
+  },
+  "whisper_heard": "In manners, therefore, mean power and repose.",
+  "expected_text": "Fine manners, therefore, mean power and repose.",
+  "false_friend_pass": false,
+  "id": "counsel-power-repose",
+  "text": "Fine manners, therefore, mean power and repose.",
+  "carrier": "availle",
+  "seg": [
+   "availle_06.mp3",
+   948,
+   954
+  ]
+ },
+ {
+  "output": "counsel-tea-room.opus",
+  "output_sha256": "c789cd30785c4d440095bf67147fab1e8d95f885cad2e6c0f58eb916ef15889c",
+  "bytes": 65176,
+  "seconds": 15.563,
+  "weights": {
+   "carrier_A": 0.45,
+   "timbre_B": 0.55
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_06.mp3",
+    "sha256": "a6f7a342fe4608a7dee0dc41eefa9e9a0f46ed009ac1292e88c050779b0f472e",
+    "span": [
+     510.63,
+     525.27
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.58,
+   "peak_db": -1.09,
+   "mel_cosine_to_A": 0.8833,
+   "mel_cosine_to_B": 0.8359,
+   "mel_l2_shift_from_A": 3.0296
+  },
+  "whisper_heard": "Before entering the quiet precinct of the Tea Room, the company assembling to partake of the ceremony laid aside, together with their swords, the ferocity of the battlefield or the cares of government, there to find peace and friendship.",
+  "expected_text": "Before entering the quiet precincts of the tea-room, the company assembling to partake of the ceremony laid aside, together with their swords, the ferocity of the battlefield or the cares of government, there to find peace and friendship.",
+  "false_friend_pass": false,
+  "id": "counsel-tea-room",
+  "text": "Before entering the quiet precincts of the tea-room, the company assembling to partake of the ceremony laid aside, together with their swords, the ferocity of the battlefield or the cares of government, there to find peace and friendship.",
+  "carrier": "availle",
+  "seg": [
+   "availle_06.mp3",
+   1272,
+   1310
+  ]
+ },
+ {
+  "output": "counsel-weep-rejoice.opus",
+  "output_sha256": "87f7bff184ad56e8c4405f8e00f0f2405f3a0de8095b85df0b5f3c76d4045667",
+  "bytes": 22948,
+  "seconds": 5.417,
+  "weights": {
+   "carrier_A": 0.45,
+   "timbre_B": 0.55
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_06.mp3",
+    "sha256": "a6f7a342fe4608a7dee0dc41eefa9e9a0f46ed009ac1292e88c050779b0f472e",
+    "span": [
+     570.7900000000001,
+     575.89
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.25,
+   "peak_db": -1.14,
+   "mel_cosine_to_A": 0.8118,
+   "mel_cosine_to_B": 0.879,
+   "mel_l2_shift_from_A": 4.221
+  },
+  "whisper_heard": "Its requirement is that we should weep with those that weep and rejoice with those that rejoice.",
+  "expected_text": "Its requirement is that we should weep with those that weep and rejoice with those that rejoice.",
+  "false_friend_pass": true,
+  "id": "counsel-weep-rejoice",
+  "text": "Its requirement is that we should weep with those that weep and rejoice with those that rejoice.",
+  "carrier": "availle",
+  "seg": [
+   "availle_06.mp3",
+   1426,
+   1442
+  ]
+ },
+ {
+  "output": "counsel-refinement.opus",
+  "output_sha256": "91f075b7e6de27dd5e43d4ee49c0f502514dc363b01e7365c34fb0a563b41d62",
+  "bytes": 34598,
+  "seconds": 8.206,
+  "weights": {
+   "carrier_A": 0.45,
+   "timbre_B": 0.55
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_06.mp3",
+    "sha256": "a6f7a342fe4608a7dee0dc41eefa9e9a0f46ed009ac1292e88c050779b0f472e",
+    "span": [
+     488.59,
+     496.31
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.18,
+   "peak_db": -0.7,
+   "mel_cosine_to_A": 0.8671,
+   "mel_cosine_to_B": 0.8681,
+   "mel_l2_shift_from_A": 3.8607
+  },
+  "whisper_heard": "The utmost refinement of taste is the object aimed at, whereas anything like display is banished with religious horror.",
+  "expected_text": "The utmost refinement of taste is the object aimed at, whereas anything like display is banished with religious horror.",
+  "false_friend_pass": true,
+  "id": "counsel-refinement",
+  "text": "The utmost refinement of taste is the object aimed at, whereas anything like display is banished with religious horror.",
+  "carrier": "availle",
+  "seg": [
+   "availle_06.mp3",
+   1217,
+   1235
+  ]
+ },
+ {
+  "output": "counsel-tender-feelings.opus",
+  "output_sha256": "12d664c929a0c751a1a21ef4ce6e7b0111b9e0dfdf89b25a3004aa5c227a4eed",
+  "bytes": 22093,
+  "seconds": 5.202,
+  "weights": {
+   "carrier_A": 0.45,
+   "timbre_B": 0.55
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_06.mp3",
+    "sha256": "a6f7a342fe4608a7dee0dc41eefa9e9a0f46ed009ac1292e88c050779b0f472e",
+    "span": [
+     31.79,
+     36.69
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.31,
+   "peak_db": -0.17,
+   "mel_cosine_to_A": 0.8092,
+   "mel_cosine_to_B": 0.8803,
+   "mel_l2_shift_from_A": 4.0464
+  },
+  "whisper_heard": "Cultivation of tender feelings breeds considerate regard for the sufferings of others.",
+  "expected_text": "The cultivation of tender feelings breeds considerate regard for the sufferings of others.",
+  "false_friend_pass": false,
+  "id": "counsel-tender-feelings",
+  "text": "The cultivation of tender feelings breeds considerate regard for the sufferings of others.",
+  "carrier": "availle",
+  "seg": [
+   "availle_06.mp3",
+   57,
+   69
+  ]
+ },
+ {
+  "output": "counsel-side-by-side.opus",
+  "output_sha256": "fa01bceeac8e94fb6d976ac5db23ce819395624950674bb56f13267eb7993ded",
+  "bytes": 25953,
+  "seconds": 6.075,
+  "weights": {
+   "carrier_A": 0.45,
+   "timbre_B": 0.55
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_06.mp3",
+    "sha256": "a6f7a342fe4608a7dee0dc41eefa9e9a0f46ed009ac1292e88c050779b0f472e",
+    "span": [
+     708.07,
+     713.79
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.08,
+   "peak_db": -0.94,
+   "mel_cosine_to_A": 0.9248,
+   "mel_cosine_to_B": 0.8574,
+   "mel_l2_shift_from_A": 2.5901
+  },
+  "whisper_heard": "Place the two ideas side by side and we see that the ultimate idea is one and the same.",
+  "expected_text": "Place the two ideas side by side, and we see that the ultimate idea is one and the same.",
+  "false_friend_pass": true,
+  "id": "counsel-side-by-side",
+  "text": "Place the two ideas side by side, and we see that the ultimate idea is one and the same.",
+  "carrier": "availle",
+  "seg": [
+   "availle_06.mp3",
+   1793,
+   1811
+  ]
+ },
+ {
+  "output": "counsel-modus-operandi.opus",
+  "output_sha256": "f84472125e8de1f90a68fea154678f1dbb5e97d5ac4c392368f837c40a710c57",
+  "bytes": 15515,
+  "seconds": 3.548,
+  "weights": {
+   "carrier_A": 0.45,
+   "timbre_B": 0.55
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_06.mp3",
+    "sha256": "a6f7a342fe4608a7dee0dc41eefa9e9a0f46ed009ac1292e88c050779b0f472e",
+    "span": [
+     533.59,
+     536.93
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.28,
+   "peak_db": -0.18,
+   "mel_cosine_to_A": 0.7818,
+   "mel_cosine_to_B": 0.8433,
+   "mel_l2_shift_from_A": 3.8132
+  },
+  "whisper_heard": "It is a modus operandi of soul discipline.",
+  "expected_text": "it is a modus operandi of soul-discipline.",
+  "false_friend_pass": true,
+  "id": "counsel-modus-operandi",
+  "text": "it is a modus operandi of soul-discipline.",
+  "carrier": "availle",
+  "seg": [
+   "availle_06.mp3",
+   1332,
+   1339
+  ]
+ },
+ {
+  "output": "counsel-stands-alone.opus",
+  "output_sha256": "4ed3a663a5f6f6ded622044c424aa68c541b9d3b7a5210b3f6d2e69f9bc0b232",
+  "bytes": 7503,
+  "seconds": 1.739,
+  "weights": {
+   "carrier_A": 0.45,
+   "timbre_B": 0.55
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_06.mp3",
+    "sha256": "a6f7a342fe4608a7dee0dc41eefa9e9a0f46ed009ac1292e88c050779b0f472e",
+    "span": [
+     125.81,
+     127.45
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -18.65,
+   "peak_db": -2.9,
+   "mel_cosine_to_A": 0.7134,
+   "mel_cosine_to_B": 0.8173,
+   "mel_l2_shift_from_A": 4.677
+  },
+  "whisper_heard": "For what virtue stands alone?",
+  "expected_text": "for what virtue stands alone.",
+  "false_friend_pass": true,
+  "id": "counsel-stands-alone",
+  "text": "for what virtue stands alone.",
+  "carrier": "availle",
+  "seg": [
+   "availle_06.mp3",
+   278,
+   282
+  ]
+ },
+ {
+  "output": "counsel-sincerity.opus",
+  "output_sha256": "3f41ec5fa1b676f8bb4fc81a78b8d148e2b450cd7b30b42c70dadf4415257fa8",
+  "bytes": 28129,
+  "seconds": 6.692,
+  "weights": {
+   "carrier_A": 0.45,
+   "timbre_B": 0.55
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_07.mp3",
+    "sha256": "f57f7ae75c7df73f617025fd48840f52f86d1ddc55d56e0c29901660d661cdbd",
+    "span": [
+     57.07,
+     63.37
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.75,
+   "peak_db": -1.1,
+   "mel_cosine_to_A": 0.8612,
+   "mel_cosine_to_B": 0.8817,
+   "mel_l2_shift_from_A": 3.3918
+  },
+  "whisper_heard": "Sincerity is the end and the beginning of all things. Without sincerity, there would be nothing.",
+  "expected_text": "Sincerity is the end and the beginning of all things. Without sincerity there would be nothing.",
+  "false_friend_pass": true,
+  "id": "counsel-sincerity",
+  "text": "Sincerity is the end and the beginning of all things. Without sincerity there would be nothing.",
+  "carrier": "availle",
+  "seg": [
+   "availle_07.mp3",
+   106,
+   121
+  ]
+ },
+ {
+  "output": "counsel-equivocation.opus",
+  "output_sha256": "7eaa2d59c72bda71070de12580869efa0633ccd474a6eae8d40512bf39025527",
+  "bytes": 14878,
+  "seconds": 3.477,
+  "weights": {
+   "carrier_A": 0.45,
+   "timbre_B": 0.55
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_07.mp3",
+    "sha256": "f57f7ae75c7df73f617025fd48840f52f86d1ddc55d56e0c29901660d661cdbd",
+    "span": [
+     96.65,
+     99.93
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -18.64,
+   "peak_db": -2.49,
+   "mel_cosine_to_A": 0.8674,
+   "mel_cosine_to_B": 0.8291,
+   "mel_l2_shift_from_A": 4.4431
+  },
+  "whisper_heard": "Dying or equivocation were deemed equally cowardly.",
+  "expected_text": "Lying or equivocation were deemed equally cowardly.",
+  "false_friend_pass": false,
+  "id": "counsel-equivocation",
+  "text": "Lying or equivocation were deemed equally cowardly.",
+  "carrier": "availle",
+  "seg": [
+   "availle_07.mp3",
+   195,
+   201
+  ]
+ },
+ {
+  "output": "counsel-faithful.opus",
+  "output_sha256": "3054da2932021d4fac8836dd7f5343feb764a9c54d4293b502564cc7f3baae29",
+  "bytes": 38045,
+  "seconds": 9.1,
+  "weights": {
+   "carrier_A": 0.45,
+   "timbre_B": 0.55
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_07.mp3",
+    "sha256": "f57f7ae75c7df73f617025fd48840f52f86d1ddc55d56e0c29901660d661cdbd",
+    "span": [
+     35.21,
+     43.769999999999996
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.4,
+   "peak_db": -1.46,
+   "mel_cosine_to_A": 0.9491,
+   "mel_cosine_to_B": 0.7801,
+   "mel_l2_shift_from_A": 2.5416
+  },
+  "whisper_heard": "To thyself be faithful, if in thy heart thou strewest not from truth, without prayer of thine the gods will keep thee whole.",
+  "expected_text": "To thyself be faithful, if in thy heart thou strayest not from truth, without prayer of thine the gods will keep thee whole.",
+  "false_friend_pass": false,
+  "id": "counsel-faithful",
+  "text": "To thyself be faithful, if in thy heart thou strayest not from truth, without prayer of thine the gods will keep thee whole.",
+  "carrier": "availle",
+  "seg": [
+   "availle_07.mp3",
+   57,
+   79
+  ]
+ },
+ {
+  "output": "counsel-own-reward.opus",
+  "output_sha256": "3c334445d410c94846535bae7b9daba8c835ff1bd7078fc6a7171a5348817fab",
+  "bytes": 12224,
+  "seconds": 2.922,
+  "weights": {
+   "carrier_A": 0.45,
+   "timbre_B": 0.55
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_07.mp3",
+    "sha256": "f57f7ae75c7df73f617025fd48840f52f86d1ddc55d56e0c29901660d661cdbd",
+    "span": [
+     576.59,
+     579.35
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -22.62,
+   "peak_db": -2.41,
+   "mel_cosine_to_A": 0.958,
+   "mel_cosine_to_B": 0.7766,
+   "mel_l2_shift_from_A": 1.6386
+  },
+  "whisper_heard": "Is not this virtue then its own reward?",
+  "expected_text": "Is not this virtue, then, its own reward?",
+  "false_friend_pass": true,
+  "id": "counsel-own-reward",
+  "text": "Is not this virtue, then, its own reward?",
+  "carrier": "availle",
+  "seg": [
+   "availle_07.mp3",
+   1383,
+   1390
+  ]
+ },
+ {
+  "output": "counsel-stigma.opus",
+  "output_sha256": "361e85d0cab0d7c4437b097da066cc9c3ba7a0c60b587987af40aaee5ca3d00e",
+  "bytes": 20410,
+  "seconds": 4.819,
+  "weights": {
+   "carrier_A": 0.45,
+   "timbre_B": 0.55
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_07.mp3",
+    "sha256": "f57f7ae75c7df73f617025fd48840f52f86d1ddc55d56e0c29901660d661cdbd",
+    "span": [
+     378.34999999999997,
+     382.89
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.33,
+   "peak_db": -1.41,
+   "mel_cosine_to_A": 0.8783,
+   "mel_cosine_to_B": 0.8766,
+   "mel_l2_shift_from_A": 3.008
+  },
+  "whisper_heard": "Put a stigma on a calling and its followers adjust their morals to it.",
+  "expected_text": "Put a stigma on a calling, and its followers adjust their morals to it.",
+  "false_friend_pass": true,
+  "id": "counsel-stigma",
+  "text": "Put a stigma on a calling, and its followers adjust their morals to it.",
+  "carrier": "availle",
+  "seg": [
+   "availle_07.mp3",
+   884,
+   897
+  ]
+ },
+ {
+  "output": "counsel-without-movement.opus",
+  "output_sha256": "b5c8c9047957e66ed579520e5d7582c28b6634d4b6babda6e35250964cca8f8a",
+  "bytes": 32595,
+  "seconds": 7.758,
+  "weights": {
+   "carrier_A": 0.45,
+   "timbre_B": 0.55
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_07.mp3",
+    "sha256": "f57f7ae75c7df73f617025fd48840f52f86d1ddc55d56e0c29901660d661cdbd",
+    "span": [
+     69.61,
+     76.91000000000001
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.14,
+   "peak_db": -0.66,
+   "mel_cosine_to_A": 0.8854,
+   "mel_cosine_to_B": 0.8906,
+   "mel_l2_shift_from_A": 3.3752
+  },
+  "whisper_heard": "Its power to produce changes without movement and by its mere presence to accomplish its purpose without effort.",
+  "expected_text": "its power to produce changes without movement and by its mere presence to accomplish its purpose without effort.",
+  "false_friend_pass": true,
+  "id": "counsel-without-movement",
+  "text": "its power to produce changes without movement and by its mere presence to accomplish its purpose without effort.",
+  "carrier": "availle",
+  "seg": [
+   "availle_07.mp3",
+   135,
+   152
+  ]
+ },
+ {
+  "output": "counsel-weakness.opus",
+  "output_sha256": "5d249283d01556d561c968b8a55342a46a47c0c56ca21959c59e3f4dfe6c3212",
+  "bytes": 29564,
+  "seconds": 7.014,
+  "weights": {
+   "carrier_A": 0.45,
+   "timbre_B": 0.55
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_07.mp3",
+    "sha256": "f57f7ae75c7df73f617025fd48840f52f86d1ddc55d56e0c29901660d661cdbd",
+    "span": [
+     730.5500000000001,
+     737.15
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.75,
+   "peak_db": -2.45,
+   "mel_cosine_to_A": 0.9379,
+   "mel_cosine_to_B": 0.9064,
+   "mel_l2_shift_from_A": 2.1168
+  },
+  "whisper_heard": "Being was not condemned as sin, but simply denounced as weakness, and, as such, highly dishonorable.",
+  "expected_text": "lying was not condemned as sin, but simply denounced as weakness, and, as such, highly dishonorable.",
+  "false_friend_pass": false,
+  "id": "counsel-weakness",
+  "text": "lying was not condemned as sin, but simply denounced as weakness, and, as such, highly dishonorable.",
+  "carrier": "availle",
+  "seg": [
+   "availle_07.mp3",
+   1733,
+   1748
+  ]
+ },
+ {
+  "output": "counsel-calmly-study.opus",
+  "output_sha256": "3b931b3e589dd223fe2cf5d0dc81cf1d2bc7d80cb2dd90e885f5d7cb55e309bf",
+  "bytes": 22202,
+  "seconds": 5.224,
+  "weights": {
+   "carrier_A": 0.45,
+   "timbre_B": 0.55
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_07.mp3",
+    "sha256": "f57f7ae75c7df73f617025fd48840f52f86d1ddc55d56e0c29901660d661cdbd",
+    "span": [
+     281.28999999999996,
+     286.21
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.98,
+   "peak_db": -2.19,
+   "mel_cosine_to_A": 0.8671,
+   "mel_cosine_to_B": 0.8786,
+   "mel_l2_shift_from_A": 3.7971
+  },
+  "whisper_heard": "Let us calmly study it and we shall be rewarded with consolation for the future.",
+  "expected_text": "let us calmly study it, and we shall be rewarded with consolation for the future.",
+  "false_friend_pass": true,
+  "id": "counsel-calmly-study",
+  "text": "let us calmly study it, and we shall be rewarded with consolation for the future.",
+  "carrier": "availle",
+  "seg": [
+   "availle_07.mp3",
+   645,
+   659
+  ]
+ }
+]

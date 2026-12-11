@@ -1,0 +1,418 @@
+[
+ {
+  "output": "pres-clever-fighter.opus",
+  "output_sha256": "37ec136b81eeef86f107136668caf231a95022c3d7fa56014f52cc05aae72d54",
+  "bytes": 26745,
+  "seconds": 6.241,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.03,
+   "tempo_scale": 0.97,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "fogarty_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     358.15,
+     364.21
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.04,
+   "peak_db": -2.48,
+   "mel_cosine_to_A": -0.1448,
+   "mel_cosine_to_B": 0.9177,
+   "mel_l2_shift_from_A": 8.802
+  },
+  "whisper_heard": "What the ancients called a clever fighter is one who not only wins, but excels in winning with ease.",
+  "expected_text": "What the ancients called a clever fighter is one who not only wins, but excels in winning with ease.",
+  "false_friend_pass": true,
+  "id": "pres-clever-fighter",
+  "text": "What the ancients called a clever fighter is one who not only wins, but excels in winning with ease.",
+  "carrier": "fogarty",
+  "seg": [
+   "fogarty_03-04.mp3",
+   81,
+   82
+  ]
+ },
+ {
+  "output": "pres-know-how-to-conquer.opus",
+  "output_sha256": "7f0860b1a4e86027b386079df80ae9e3046cbbca067701332226feaab85be8da",
+  "bytes": 23376,
+  "seconds": 5.669,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.03,
+   "tempo_scale": 0.97,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "fogarty_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     295.57,
+     301.07
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -22.63,
+   "peak_db": -1.36,
+   "mel_cosine_to_A": -0.3593,
+   "mel_cosine_to_B": 0.8811,
+   "mel_l2_shift_from_A": 10.5516
+  },
+  "whisper_heard": "Hence the saying, one may know how to conquer without being able to do it.",
+  "expected_text": "Hence the saying, one may know how to conquer without being able to do it.",
+  "false_friend_pass": true,
+  "id": "pres-know-how-to-conquer",
+  "text": "Hence the saying, one may know how to conquer without being able to do it.",
+  "carrier": "fogarty",
+  "seg": [
+   "fogarty_03-04.mp3",
+   65,
+   65
+  ]
+ },
+ {
+  "output": "pres-secret-recesses.opus",
+  "output_sha256": "f15d0875cf5bd854a55894221d6488d756ae5bfae3dc908c479945916d23dcb9",
+  "bytes": 40491,
+  "seconds": 9.586,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.03,
+   "tempo_scale": 0.97,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "fogarty_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     316.33,
+     325.63
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.27,
+   "peak_db": -1.74,
+   "mel_cosine_to_A": 0.0976,
+   "mel_cosine_to_B": 0.9181,
+   "mel_l2_shift_from_A": 6.8846
+  },
+  "whisper_heard": "The general who is skilled in defense hides in the most secret recesses of the earth. He who is skilled in attack flashes forth from the topmost heights of heaven.",
+  "expected_text": "The general who is skilled in defense hides in the most secret recesses of the earth. He who is skilled in attack flashes forth from the topmost heights of heaven.",
+  "false_friend_pass": true,
+  "id": "pres-secret-recesses",
+  "text": "The general who is skilled in defense hides in the most secret recesses of the earth. He who is skilled in attack flashes forth from the topmost heights of heaven.",
+  "carrier": "fogarty",
+  "seg": [
+   "fogarty_03-04.mp3",
+   70,
+   71
+  ]
+ },
+ {
+  "output": "counsel-quietly-seated.opus",
+  "output_sha256": "b780262c39386934e34ddfa0f26cf26a236b0f724a84da689e05ec0b461ff20a",
+  "bytes": 48532,
+  "seconds": 11.09,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_06.mp3",
+    "sha256": "a6f7a342fe4608a7dee0dc41eefa9e9a0f46ed009ac1292e88c050779b0f472e",
+    "span": [
+     337.69,
+     348.13
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -21.45,
+   "peak_db": -0.5,
+   "mel_cosine_to_A": 0.7774,
+   "mel_cosine_to_B": 0.9136,
+   "mel_l2_shift_from_A": 3.5092
+  },
+  "whisper_heard": "The end of all etiquette is to so cultivate your mind, that even when you are quietly seated, not the roughest ruffian can dare make onset on your person.",
+  "expected_text": "The end of all etiquette is to so cultivate your mind that even when you are quietly seated, not the roughest ruffian can dare make onset on your person.",
+  "false_friend_pass": true,
+  "id": "counsel-quietly-seated",
+  "text": "The end of all etiquette is to so cultivate your mind that even when you are quietly seated, not the roughest ruffian can dare make onset on your person.",
+  "carrier": "availle",
+  "seg": [
+   "availle_06.mp3",
+   825,
+   853
+  ]
+ },
+ {
+  "output": "counsel-faithful.opus",
+  "output_sha256": "96bcbee9315111416c16a2f2ef346c6b67ea49cdc30822358351300225c7ba78",
+  "bytes": 38259,
+  "seconds": 9.1,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_07.mp3",
+    "sha256": "f57f7ae75c7df73f617025fd48840f52f86d1ddc55d56e0c29901660d661cdbd",
+    "span": [
+     35.21,
+     43.769999999999996
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -21.5,
+   "peak_db": -0.58,
+   "mel_cosine_to_A": 0.8115,
+   "mel_cosine_to_B": 0.8928,
+   "mel_l2_shift_from_A": 3.5986
+  },
+  "whisper_heard": "To thyself be faithful, if in thy heart thou strewest not from truth, without prayer of thine the gods will keep thee whole.",
+  "expected_text": "To thyself be faithful, if in thy heart thou strayest not from truth, without prayer of thine the gods will keep thee whole.",
+  "false_friend_pass": false,
+  "id": "counsel-faithful",
+  "text": "To thyself be faithful, if in thy heart thou strayest not from truth, without prayer of thine the gods will keep thee whole.",
+  "carrier": "availle",
+  "seg": [
+   "availle_07.mp3",
+   57,
+   79
+  ]
+ },
+ {
+  "output": "counsel-lack-of-courage.opus",
+  "output_sha256": "26c76057561b00c38b3160ec4d50c3ae57c2c9510f4e5a63cf65166be9db4b68",
+  "bytes": 25895,
+  "seconds": 6.229,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_04.mp3",
+    "sha256": "b83a8d429274382a0a6294b72d79ed80e3fcbf8d9db7f89c4c17bc46637cc0f5",
+    "span": [
+     38.04,
+     43.91
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -21.22,
+   "peak_db": -1.47,
+   "mel_cosine_to_A": 0.7103,
+   "mel_cosine_to_B": 0.9199,
+   "mel_l2_shift_from_A": 3.7266
+  },
+  "whisper_heard": "Perceiving what is right, he says, and doing it not, argues lack of courage.",
+  "expected_text": "Perceiving what is right, he says, and doing it not, argues lack of courage.",
+  "false_friend_pass": true,
+  "id": "counsel-lack-of-courage",
+  "text": "Perceiving what is right, he says, and doing it not, argues lack of courage.",
+  "carrier": "availle",
+  "seg": [
+   "availle_04.mp3",
+   44,
+   57
+  ]
+ },
+ {
+  "output": "counsel-remains-cool.opus",
+  "output_sha256": "ae579f8b9d189865f044e11052db388e1d12a9281ef9e74192bef6f2e9a2fec3",
+  "bytes": 11974,
+  "seconds": 2.855,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_04.mp3",
+    "sha256": "b83a8d429274382a0a6294b72d79ed80e3fcbf8d9db7f89c4c17bc46637cc0f5",
+    "span": [
+     308.29999999999995,
+     310.98999999999995
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -22.0,
+   "peak_db": -1.07,
+   "mel_cosine_to_A": 0.5184,
+   "mel_cosine_to_B": 0.9355,
+   "mel_l2_shift_from_A": 5.2589
+  },
+  "whisper_heard": "In the heat of battle he remains cool.",
+  "expected_text": "In the heat of battle he remains cool.",
+  "false_friend_pass": true,
+  "id": "counsel-remains-cool",
+  "text": "In the heat of battle he remains cool.",
+  "carrier": "availle",
+  "seg": [
+   "availle_04.mp3",
+   767,
+   774
+  ]
+ },
+ {
+  "output": "counsel-they-who-meet.opus",
+  "output_sha256": "59bc120a4bcaed470675091bcbad97ae1e378c0cd5a0ad23e75c453bf9aba27b",
+  "bytes": 17318,
+  "seconds": 4.151,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_11.mp3",
+    "sha256": "f63f0597542c182f0c92c2941d2dcc5306c243d7215cc573a48fc3fe04da1803",
+    "span": [
+     351.02,
+     354.92999999999995
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.49,
+   "peak_db": -1.9,
+   "mel_cosine_to_A": 0.7618,
+   "mel_cosine_to_B": 0.8132,
+   "mel_l2_shift_from_A": 3.5235
+  },
+  "whisper_heard": "Human life has sorrow. They who meet must part.",
+  "expected_text": "Human life has sorrow. They who meet must part.",
+  "false_friend_pass": true,
+  "id": "counsel-they-who-meet",
+  "text": "Human life has sorrow. They who meet must part.",
+  "carrier": "availle",
+  "seg": [
+   "availle_11.mp3",
+   831,
+   839
+  ]
+ }
+]

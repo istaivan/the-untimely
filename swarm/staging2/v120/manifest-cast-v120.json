@@ -1,0 +1,226 @@
+[
+  {
+    "speaker": "POSIDONIUS",
+    "id": "hist-01",
+    "file": "live/assets/voice/posidonius/hist-01.opus",
+    "donor": "epictetus",
+    "text": "You will do nothing against your will.",
+    "bytes": 7732
+  },
+  {
+    "speaker": "POSIDONIUS",
+    "id": "hist-02",
+    "file": "live/assets/voice/posidonius/hist-02.opus",
+    "donor": "epictetus",
+    "text": "Only your reaction to the appearances of things.",
+    "bytes": 13375
+  },
+  {
+    "speaker": "CAI",
+    "id": "hist-01",
+    "file": "live/assets/voice/cai/hist-01.opus",
+    "donor": "epictetus",
+    "text": "Don't be prideful with any excellence that is not your own.",
+    "bytes": 20481
+  },
+  {
+    "speaker": "CAI",
+    "id": "hist-02",
+    "file": "live/assets/voice/cai/hist-02.opus",
+    "donor": "suntzu_m",
+    "text": "He who knows them will be victorious.",
+    "bytes": 10648
+  },
+  {
+    "speaker": "TAQI",
+    "id": "hist-01",
+    "file": "live/assets/voice/taqi/hist-01.opus",
+    "donor": "suntzu_m",
+    "text": "With whom lie the advantages derived from heaven and earth?",
+    "bytes": 18985
+  },
+  {
+    "speaker": "TAQI",
+    "id": "hist-02",
+    "file": "live/assets/voice/taqi/hist-02.opus",
+    "donor": "epictetus",
+    "text": "What then is your own?",
+    "bytes": 8558
+  },
+  {
+    "speaker": "GALILEO",
+    "id": "hist-01",
+    "file": "live/assets/voice/galileo/hist-01.opus",
+    "donor": "epictetus",
+    "text": "No one will hurt you, you will have no enemies, and you will not be harmed.",
+    "bytes": 18245
+  },
+  {
+    "speaker": "GALILEO",
+    "id": "hist-02",
+    "file": "live/assets/voice/galileo/hist-02.opus",
+    "donor": "epictetus",
+    "text": "So it is with life.",
+    "bytes": 6172
+  },
+  {
+    "speaker": "LEIBNIZ",
+    "id": "hist-01",
+    "file": "live/assets/voice/leibniz/hist-01.opus",
+    "donor": "suntzu_m",
+    "text": "These five heads should be familiar to every general.",
+    "bytes": 17430
+  },
+  {
+    "speaker": "LEIBNIZ",
+    "id": "hist-02",
+    "file": "live/assets/voice/leibniz/hist-02.opus",
+    "donor": "suntzu_m",
+    "text": "How much more, no calculation at all.",
+    "bytes": 12953
+  },
+  {
+    "speaker": "MIKKA",
+    "id": "hist-01",
+    "file": "live/assets/voice/mikka/hist-01.opus",
+    "donor": "epictetus",
+    "text": "Someone just starting instruction will lay the fault on himself.",
+    "bytes": 15661
+  },
+  {
+    "speaker": "MIKKA",
+    "id": "hist-02",
+    "file": "live/assets/voice/mikka/hist-02.opus",
+    "donor": "suntzu_m",
+    "text": "Let such a one be retained in command.",
+    "bytes": 12567
+  },
+  {
+    "speaker": "KALLISTO",
+    "id": "hist-01",
+    "file": "live/assets/voice/kallisto/hist-01.opus",
+    "donor": "twain",
+    "text": "We agree that we are overworked and need rest.",
+    "bytes": 11413
+  },
+  {
+    "speaker": "KALLISTO",
+    "id": "hist-02",
+    "file": "live/assets/voice/kallisto/hist-02.opus",
+    "donor": "twain",
+    "text": "I got down the book and read all I came to read.",
+    "bytes": 16795
+  },
+  {
+    "speaker": "HYPATIA",
+    "id": "hist-01",
+    "file": "live/assets/voice/hypatia/hist-01.opus",
+    "donor": "twain",
+    "text": "I sat and pondered.",
+    "bytes": 7207
+  },
+  {
+    "speaker": "HYPATIA",
+    "id": "hist-02",
+    "file": "live/assets/voice/hypatia/hist-02.opus",
+    "donor": "twain",
+    "text": "Bad from a medical point of view, I mean, of course.",
+    "bytes": 11399
+  },
+  {
+    "speaker": "ZAYNAB",
+    "id": "hist-01",
+    "file": "live/assets/voice/zaynab/hist-01.opus",
+    "donor": "twain",
+    "text": "I got down the book and read all I came to read.",
+    "bytes": 17521
+  },
+  {
+    "speaker": "ZAYNAB",
+    "id": "hist-02",
+    "file": "live/assets/voice/zaynab/hist-02.opus",
+    "donor": "twain",
+    "text": "I had them all.",
+    "bytes": 5863
+  },
+  {
+    "speaker": "MARIEANNE",
+    "id": "hist-01",
+    "file": "live/assets/voice/marieanne/hist-01.opus",
+    "donor": "twain",
+    "text": "I sat and pondered.",
+    "bytes": 6778
+  },
+  {
+    "speaker": "MARIEANNE",
+    "id": "hist-02",
+    "file": "live/assets/voice/marieanne/hist-02.opus",
+    "donor": "twain",
+    "text": "I tried to examine myself.",
+    "bytes": 8180
+  },
+  {
+    "speaker": "ABIGAIL",
+    "id": "hist-01",
+    "file": "live/assets/voice/abigail/hist-01.opus",
+    "donor": "twain",
+    "text": "We agree that we are overworked and need rest.",
+    "bytes": 12051
+  },
+  {
+    "speaker": "ABIGAIL",
+    "id": "hist-02",
+    "file": "live/assets/voice/abigail/hist-02.opus",
+    "donor": "twain",
+    "text": "We were all feeling seedy, and we were getting quite nervous about it.",
+    "bytes": 17787
+  },
+  {
+    "speaker": "ADA",
+    "id": "hist-01",
+    "file": "live/assets/voice/ada/hist-01.opus",
+    "donor": "twain",
+    "text": "I got down the book and read all I came to read.",
+    "bytes": 17137
+  },
+  {
+    "speaker": "ADA",
+    "id": "hist-02",
+    "file": "live/assets/voice/ada/hist-02.opus",
+    "donor": "twain",
+    "text": "I thought, what an interesting case I must be from a medical point of view.",
+    "bytes": 18070
+  },
+  {
+    "speaker": "HONORIA",
+    "id": "hist-01",
+    "file": "live/assets/voice/honoria/hist-01.opus",
+    "donor": "twain",
+    "text": "Students would have no need to walk the hospitals if they had me.",
+    "bytes": 16967
+  },
+  {
+    "speaker": "HONORIA",
+    "id": "hist-02",
+    "file": "live/assets/voice/honoria/hist-02.opus",
+    "donor": "twain",
+    "text": "I was a hospital in myself.",
+    "bytes": 9521
+  },
+  {
+    "speaker": "INES",
+    "id": "hist-01",
+    "file": "live/assets/voice/ines/hist-01.opus",
+    "donor": "twain",
+    "text": "We agree that we are overworked and need rest.",
+    "bytes": 11499
+  },
+  {
+    "speaker": "INES",
+    "id": "hist-02",
+    "file": "live/assets/voice/ines/hist-02.opus",
+    "donor": "twain",
+    "text": "I sat and pondered.",
+    "bytes": 6771
+  }
+]

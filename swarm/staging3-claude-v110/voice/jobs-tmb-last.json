@@ -1,0 +1,23 @@
+[
+ {
+  "id": "jon-tmb-23",
+  "file": "tmb3_01.mp3",
+  "find": "I followed the directions with the happy result speaking for myself.",
+  "f0_target": 130.0
+ },
+ {
+  "id": "jon-tmb-24",
+  "file": "tmb3_03.mp3",
+  "find": "It is lumber, man, all lumber, throw it overboard.",
+  "f0_target": 120.0,
+  "lead": 0.05
+ },
+ {
+  "id": "jon-tmb-29",
+  "file": "tmb3_06.mp3",
+  "find": "We'll just go in here so that you can say you've been but it's very simple.",
+  "say": "We'll just go in here, so that you can say you've been, but it's very simple.",
+  "f0_target": 145.0,
+  "lead": 0.25
+ }
+]

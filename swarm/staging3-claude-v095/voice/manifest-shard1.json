@@ -1,0 +1,418 @@
+[
+ {
+  "output": "pres-beyond-possibility-defeat.opus",
+  "output_sha256": "d1f93ed173f3ea55122e98fd13456991b6cc650d4f0cf42db8df28e1fa710b67",
+  "bytes": 37297,
+  "seconds": 8.822,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.03,
+   "tempo_scale": 0.97,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "fogarty_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     272.13,
+     280.69
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -21.06,
+   "peak_db": -2.85,
+   "mel_cosine_to_A": 0.0493,
+   "mel_cosine_to_B": 0.907,
+   "mel_l2_shift_from_A": 7.5338
+  },
+  "whisper_heard": "Sun Tzu said, the good fighters of old first put themselves beyond the possibility of defeat, and then waited for an opportunity of defeating the enemy.",
+  "expected_text": "Sun Tzu said, the good fighters of old first put themselves beyond the possibility of defeat and then waited for an opportunity of defeating the enemy.",
+  "false_friend_pass": true,
+  "id": "pres-beyond-possibility-defeat",
+  "text": "Sun Tzu said, the good fighters of old first put themselves beyond the possibility of defeat and then waited for an opportunity of defeating the enemy.",
+  "carrier": "fogarty",
+  "seg": [
+   "fogarty_03-04.mp3",
+   59,
+   60
+  ]
+ },
+ {
+  "output": "pres-attacking-by-stratagem.opus",
+  "output_sha256": "29d190609c9c1033e838520fdea0794ac1fc5ceb1c4950200bcab71753209b53",
+  "bytes": 11072,
+  "seconds": 2.595,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.03,
+   "tempo_scale": 0.97,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "fogarty_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     122.55,
+     125.07000000000001
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -23.53,
+   "peak_db": -2.83,
+   "mel_cosine_to_A": -0.3409,
+   "mel_cosine_to_B": 0.8792,
+   "mel_l2_shift_from_A": 7.8723
+  },
+  "whisper_heard": "This is the method of attacking by stratagem.",
+  "expected_text": "This is the method of attacking by stratagem.",
+  "false_friend_pass": true,
+  "id": "pres-attacking-by-stratagem",
+  "text": "This is the method of attacking by stratagem.",
+  "carrier": "fogarty",
+  "seg": [
+   "fogarty_03-04.mp3",
+   23,
+   23
+  ]
+ },
+ {
+  "output": "pres-disastrous-siege.opus",
+  "output_sha256": "74901f18c62f6ed91dc5563c9cb214bef3b4f2fe7197e17199747ec827a01dd0",
+  "bytes": 10407,
+  "seconds": 2.424,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.03,
+   "tempo_scale": 0.97,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "fogarty_03-04.mp3",
+    "sha256": "77496808b0361391582bcf1967bac6f7a41f2eb4a36bbd3f3f7fae2390221651",
+    "span": [
+     99.47,
+     101.83000000000001
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -22.17,
+   "peak_db": -3.37,
+   "mel_cosine_to_A": 0.0173,
+   "mel_cosine_to_B": 0.913,
+   "mel_l2_shift_from_A": 5.9907
+  },
+  "whisper_heard": "Such are the disastrous effects of a siege.",
+  "expected_text": "Such are the disastrous effects of a siege.",
+  "false_friend_pass": true,
+  "id": "pres-disastrous-siege",
+  "text": "Such are the disastrous effects of a siege.",
+  "carrier": "fogarty",
+  "seg": [
+   "fogarty_03-04.mp3",
+   17,
+   17
+  ]
+ },
+ {
+  "output": "counsel-politeness-love.opus",
+  "output_sha256": "cdfc21c3c40dd6994aacb57a60ec29911c2ab7197d8a38ab01252e30748d0cf8",
+  "bytes": 18174,
+  "seconds": 4.369,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_06.mp3",
+    "sha256": "a6f7a342fe4608a7dee0dc41eefa9e9a0f46ed009ac1292e88c050779b0f472e",
+    "span": [
+     77.69,
+     81.81
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -21.12,
+   "peak_db": -0.61,
+   "mel_cosine_to_A": 0.7217,
+   "mel_cosine_to_B": 0.9015,
+   "mel_l2_shift_from_A": 3.9943
+  },
+  "whisper_heard": "In its highest form, politeness almost approaches love.",
+  "expected_text": "In its highest form, politeness almost approaches love.",
+  "false_friend_pass": true,
+  "id": "counsel-politeness-love",
+  "text": "In its highest form, politeness almost approaches love.",
+  "carrier": "availle",
+  "seg": [
+   "availle_06.mp3",
+   168,
+   175
+  ]
+ },
+ {
+  "output": "counsel-stands-alone.opus",
+  "output_sha256": "95f9dca1ba3b230fc66ad56b8fdda42b0fc12d5b34e0acb2220ff66228edfb53",
+  "bytes": 7518,
+  "seconds": 1.739,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_06.mp3",
+    "sha256": "a6f7a342fe4608a7dee0dc41eefa9e9a0f46ed009ac1292e88c050779b0f472e",
+    "span": [
+     125.81,
+     127.45
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -21.39,
+   "peak_db": -2.53,
+   "mel_cosine_to_A": 0.5213,
+   "mel_cosine_to_B": 0.9372,
+   "mel_l2_shift_from_A": 5.1315
+  },
+  "whisper_heard": "For what virtue stands alone?",
+  "expected_text": "for what virtue stands alone.",
+  "false_friend_pass": true,
+  "id": "counsel-stands-alone",
+  "text": "for what virtue stands alone.",
+  "carrier": "availle",
+  "seg": [
+   "availle_06.mp3",
+   278,
+   282
+  ]
+ },
+ {
+  "output": "counsel-without-movement.opus",
+  "output_sha256": "22a95b37d694f7c08182396a864b6683c93ddbec1258673491a8b1a53cc18537",
+  "bytes": 32599,
+  "seconds": 7.758,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_07.mp3",
+    "sha256": "f57f7ae75c7df73f617025fd48840f52f86d1ddc55d56e0c29901660d661cdbd",
+    "span": [
+     69.61,
+     76.91000000000001
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -21.09,
+   "peak_db": -1.47,
+   "mel_cosine_to_A": 0.763,
+   "mel_cosine_to_B": 0.9485,
+   "mel_l2_shift_from_A": 3.8094
+  },
+  "whisper_heard": "Its power to produce changes without movement and by its mere presence to accomplish its purpose without effort.",
+  "expected_text": "its power to produce changes without movement and by its mere presence to accomplish its purpose without effort.",
+  "false_friend_pass": true,
+  "id": "counsel-without-movement",
+  "text": "its power to produce changes without movement and by its mere presence to accomplish its purpose without effort.",
+  "carrier": "availle",
+  "seg": [
+   "availle_07.mp3",
+   135,
+   152
+  ]
+ },
+ {
+  "output": "counsel-composure.opus",
+  "output_sha256": "d42f9eb1ea7bc7fde63aa88e57d454a8e07d4284df358cd45772a233101caec8",
+  "bytes": 24444,
+  "seconds": 5.823,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_04.mp3",
+    "sha256": "b83a8d429274382a0a6294b72d79ed80e3fcbf8d9db7f89c4c17bc46637cc0f5",
+    "span": [
+     287.23999999999995,
+     292.72999999999996
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -22.12,
+   "peak_db": -1.54,
+   "mel_cosine_to_A": 0.6158,
+   "mel_cosine_to_B": 0.9459,
+   "mel_l2_shift_from_A": 5.2312
+  },
+  "whisper_heard": "The spiritual aspect of valor is evidenced by composure, calm presence of mind.",
+  "expected_text": "The spiritual aspect of valor is evidenced by composure, calm presence of mind.",
+  "false_friend_pass": true,
+  "id": "counsel-composure",
+  "text": "The spiritual aspect of valor is evidenced by composure, calm presence of mind.",
+  "carrier": "availle",
+  "seg": [
+   "availle_04.mp3",
+   717,
+   729
+  ]
+ },
+ {
+  "output": "counsel-seeds-sprout.opus",
+  "output_sha256": "39c94a6f0dc57a51ea941f638338dab1566a238528aa4f42f959ddb10a262c4d",
+  "bytes": 35662,
+  "seconds": 8.385,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_11.mp3",
+    "sha256": "f63f0597542c182f0c92c2941d2dcc5306c243d7215cc573a48fc3fe04da1803",
+    "span": [
+     281.34,
+     289.22999999999996
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -21.07,
+   "peak_db": -1.21,
+   "mel_cosine_to_A": 0.7951,
+   "mel_cosine_to_B": 0.9058,
+   "mel_l2_shift_from_A": 3.2429
+  },
+  "whisper_heard": "It is time for seeds to sprout. Disturb it not with speech, but let it work alone in quietness and secrecy.",
+  "expected_text": "It is time for seeds to sprout. Disturb it not with speech, but let it work alone in quietness and secrecy.",
+  "false_friend_pass": true,
+  "id": "counsel-seeds-sprout",
+  "text": "It is time for seeds to sprout. Disturb it not with speech, but let it work alone in quietness and secrecy.",
+  "carrier": "availle",
+  "seg": [
+   "availle_11.mp3",
+   664,
+   684
+  ]
+ }
+]

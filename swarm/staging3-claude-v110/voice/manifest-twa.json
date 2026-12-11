@@ -1,0 +1,1047 @@
+[
+ {
+  "output": "jon-twa-25.opus",
+  "output_sha256": "7f7fed38911fcffffec0b8646c5d0cf34a9e7d5274d93ca142b43fcf6cde3216",
+  "bytes": 16011,
+  "seconds": 3.903,
+  "weights": {
+   "carrier_A": 0.05,
+   "timbre_B": 0.95
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.98,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "tmb3_01.mp3",
+    "sha256": "b8aee640747ee84cb3c38e34d87f75b46ea681f3e30c745295c45d3769893dc5",
+    "span": [
+     39.160000000000004,
+     43.0
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "3f76f7adc713c6c3e5f54779870d9f0a0962e6e3b7db292b979d7f39ae2f870a",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -18.06,
+   "peak_db": -2.16,
+   "mel_cosine_to_A": 0.5665,
+   "mel_cosine_to_B": 0.7377,
+   "mel_l2_shift_from_A": 13.5849
+  },
+  "whisper_heard": "We agree that we are overworked and need rest.",
+  "expected_text": "We agree that we are overworked and need rest.",
+  "false_friend_pass": true,
+  "id": "jon-twa-25",
+  "text": "We agree that we are overworked and need rest.",
+  "carrier": "bulka",
+  "file": "tmb3_01.mp3",
+  "span": [
+   39.28,
+   42.82
+  ],
+  "f0_median_hz": 111.3,
+  "pitch_pass": true,
+  "pass": true
+ },
+ {
+  "output": "jon-twa-26.opus",
+  "output_sha256": "a9e9c5a6f56ed91b8a60ca83016b5a10592202ab45a6a83e5e9381490732825b",
+  "bytes": 22935,
+  "seconds": 6.25,
+  "weights": {
+   "carrier_A": 0.05,
+   "timbre_B": 0.95
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.98,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "tmb3_01.mp3",
+    "sha256": "b8aee640747ee84cb3c38e34d87f75b46ea681f3e30c745295c45d3769893dc5",
+    "span": [
+     44.400000000000006,
+     50.54
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "3f76f7adc713c6c3e5f54779870d9f0a0962e6e3b7db292b979d7f39ae2f870a",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -18.5,
+   "peak_db": -0.04,
+   "mel_cosine_to_A": 0.7738,
+   "mel_cosine_to_B": 0.7169,
+   "mel_l2_shift_from_A": 11.2464
+  },
+  "whisper_heard": "A week on the Rolling Deep, George suggests the river.",
+  "expected_text": "A week on the Rolling Deep, George suggests the river.",
+  "false_friend_pass": true,
+  "id": "jon-twa-26",
+  "text": "A week on the Rolling Deep, George suggests the river.",
+  "carrier": "bulka",
+  "file": "tmb3_01.mp3",
+  "span": [
+   44.52,
+   50.36
+  ],
+  "f0_median_hz": 131.6,
+  "pitch_pass": true,
+  "pass": true
+ },
+ {
+  "output": "jon-twa-27.opus",
+  "output_sha256": "519b0500c268b5f73b100692717ff528008b9f9885ab8abfb940de16f3ff5981",
+  "bytes": 19393,
+  "seconds": 4.766,
+  "weights": {
+   "carrier_A": 0.05,
+   "timbre_B": 0.95
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.98,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "tmb3_01.mp3",
+    "sha256": "b8aee640747ee84cb3c38e34d87f75b46ea681f3e30c745295c45d3769893dc5",
+    "span": [
+     70.39999999999999,
+     75.08000000000001
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "3f76f7adc713c6c3e5f54779870d9f0a0962e6e3b7db292b979d7f39ae2f870a",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -18.23,
+   "peak_db": -1.73,
+   "mel_cosine_to_A": 0.5062,
+   "mel_cosine_to_B": 0.668,
+   "mel_l2_shift_from_A": 14.4183
+  },
+  "whisper_heard": "We were sitting in my room smoking and talking about how bad we were.",
+  "expected_text": "We were sitting in my room smoking and talking about how bad we were.",
+  "false_friend_pass": true,
+  "id": "jon-twa-27",
+  "text": "We were sitting in my room smoking and talking about how bad we were.",
+  "carrier": "bulka",
+  "file": "tmb3_01.mp3",
+  "span": [
+   70.52,
+   74.9
+  ],
+  "f0_median_hz": 119.7,
+  "pitch_pass": true,
+  "pass": true
+ },
+ {
+  "output": "jon-twa-28.opus",
+  "output_sha256": "47989aa8b2d4dfd0b970a8d94508af4e84f16a40f7c278199acfc050052f2a72",
+  "bytes": 13083,
+  "seconds": 3.112,
+  "weights": {
+   "carrier_A": 0.05,
+   "timbre_B": 0.95
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.98,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "tmb3_01.mp3",
+    "sha256": "b8aee640747ee84cb3c38e34d87f75b46ea681f3e30c745295c45d3769893dc5",
+    "span": [
+     75.24,
+     78.30000000000001
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "3f76f7adc713c6c3e5f54779870d9f0a0962e6e3b7db292b979d7f39ae2f870a",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -17.78,
+   "peak_db": -0.76,
+   "mel_cosine_to_A": 0.4241,
+   "mel_cosine_to_B": 0.7265,
+   "mel_l2_shift_from_A": 17.6293
+  },
+  "whisper_heard": "Bad from the medical point of view i mean of course.",
+  "expected_text": "Bad from a medical point of view, I mean, of course.",
+  "false_friend_pass": false,
+  "id": "jon-twa-28",
+  "text": "Bad from a medical point of view, I mean, of course.",
+  "carrier": "bulka",
+  "file": "tmb3_01.mp3",
+  "span": [
+   75.36,
+   78.12
+  ],
+  "f0_median_hz": 122.1,
+  "pitch_pass": true,
+  "pass": false
+ },
+ {
+  "output": "jon-twa-29.opus",
+  "output_sha256": "e7717f3afad0f8cc19bbbb8b3c3792865c942fdfe7ad68bfb732d1a1cadaeb0a",
+  "bytes": 20114,
+  "seconds": 5.064,
+  "weights": {
+   "carrier_A": 0.05,
+   "timbre_B": 0.95
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.98,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "tmb3_01.mp3",
+    "sha256": "b8aee640747ee84cb3c38e34d87f75b46ea681f3e30c745295c45d3769893dc5",
+    "span": [
+     79.47999999999999,
+     84.46000000000001
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "3f76f7adc713c6c3e5f54779870d9f0a0962e6e3b7db292b979d7f39ae2f870a",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -17.46,
+   "peak_db": -1.61,
+   "mel_cosine_to_A": 0.5402,
+   "mel_cosine_to_B": 0.7295,
+   "mel_l2_shift_from_A": 14.0504
+  },
+  "whisper_heard": "We were all feeling seedy, and we were getting quite nervous about it.",
+  "expected_text": "We were all feeling seedy, and we were getting quite nervous about it.",
+  "false_friend_pass": true,
+  "id": "jon-twa-29",
+  "text": "We were all feeling seedy, and we were getting quite nervous about it.",
+  "carrier": "bulka",
+  "file": "tmb3_01.mp3",
+  "span": [
+   79.6,
+   84.28
+  ],
+  "f0_median_hz": 122.1,
+  "pitch_pass": true,
+  "pass": true
+ },
+ {
+  "output": "jon-twa-30.opus",
+  "output_sha256": "2b9237971dc7095107cef1c6640167cbd574bc6968b2275e101d178277790cd8",
+  "bytes": 14713,
+  "seconds": 3.519,
+  "weights": {
+   "carrier_A": 0.05,
+   "timbre_B": 0.95
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.98,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "tmb3_01.mp3",
+    "sha256": "b8aee640747ee84cb3c38e34d87f75b46ea681f3e30c745295c45d3769893dc5",
+    "span": [
+     99.72,
+     103.18
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "3f76f7adc713c6c3e5f54779870d9f0a0962e6e3b7db292b979d7f39ae2f870a",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -18.21,
+   "peak_db": -2.11,
+   "mel_cosine_to_A": 0.3541,
+   "mel_cosine_to_B": 0.6316,
+   "mel_l2_shift_from_A": 14.9749
+  },
+  "whisper_heard": "With me, it was my liver that was out of order.",
+  "expected_text": "With me it was my liver that was out of order.",
+  "false_friend_pass": true,
+  "id": "jon-twa-30",
+  "text": "With me it was my liver that was out of order.",
+  "carrier": "bulka",
+  "file": "tmb3_01.mp3",
+  "span": [
+   99.84,
+   103.0
+  ],
+  "f0_median_hz": 117.9,
+  "pitch_pass": true,
+  "pass": true
+ },
+ {
+  "output": "jon-twa-31.opus",
+  "output_sha256": "a23534663dacdd4c432c830b90981ee32e731eade1607b4f6a965cf21fdeef6e",
+  "bytes": 5595,
+  "seconds": 1.316,
+  "weights": {
+   "carrier_A": 0.05,
+   "timbre_B": 0.95
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.98,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "tmb3_01.mp3",
+    "sha256": "b8aee640747ee84cb3c38e34d87f75b46ea681f3e30c745295c45d3769893dc5",
+    "span": [
+     118.38,
+     119.68
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "3f76f7adc713c6c3e5f54779870d9f0a0962e6e3b7db292b979d7f39ae2f870a",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -18.52,
+   "peak_db": -3.81,
+   "mel_cosine_to_A": 0.3799,
+   "mel_cosine_to_B": 0.6904,
+   "mel_l2_shift_from_A": 18.6142
+  },
+  "whisper_heard": "I had them all.",
+  "expected_text": "I had them all.",
+  "false_friend_pass": true,
+  "id": "jon-twa-31",
+  "text": "I had them all.",
+  "carrier": "bulka",
+  "file": "tmb3_01.mp3",
+  "span": [
+   118.5,
+   119.5
+  ],
+  "f0_median_hz": 93.1,
+  "pitch_pass": false,
+  "pass": false
+ },
+ {
+  "output": "jon-twa-32.opus",
+  "output_sha256": "32a79ad9c7f972299bc3bc3cec246a3ebf6f5f8aea5034e04a34d2fac6e15276",
+  "bytes": 8880,
+  "seconds": 2.108,
+  "weights": {
+   "carrier_A": 0.05,
+   "timbre_B": 0.95
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.98,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "tmb3_01.mp3",
+    "sha256": "b8aee640747ee84cb3c38e34d87f75b46ea681f3e30c745295c45d3769893dc5",
+    "span": [
+     154.5,
+     156.58
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "3f76f7adc713c6c3e5f54779870d9f0a0962e6e3b7db292b979d7f39ae2f870a",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.38,
+   "peak_db": -0.93,
+   "mel_cosine_to_A": 0.5346,
+   "mel_cosine_to_B": 0.6527,
+   "mel_l2_shift_from_A": 13.5308
+  },
+  "whisper_heard": "Hey fever, I fancy it was",
+  "expected_text": "Hey, fever, I fancy it was.",
+  "false_friend_pass": true,
+  "id": "jon-twa-32",
+  "text": "Hey, fever, I fancy it was.",
+  "carrier": "bulka",
+  "file": "tmb3_01.mp3",
+  "span": [
+   154.62,
+   156.4
+  ],
+  "f0_median_hz": 110.0,
+  "pitch_pass": true,
+  "pass": true
+ },
+ {
+  "output": "jon-twa-33.opus",
+  "output_sha256": "ca5746a03614a2dd33101b4c35d0086dc770bf2c0aee228f61cef1e1e965997a",
+  "bytes": 15729,
+  "seconds": 3.77,
+  "weights": {
+   "carrier_A": 0.05,
+   "timbre_B": 0.95
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.98,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "tmb3_01.mp3",
+    "sha256": "b8aee640747ee84cb3c38e34d87f75b46ea681f3e30c745295c45d3769893dc5",
+    "span": [
+     156.92,
+     160.62
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "3f76f7adc713c6c3e5f54779870d9f0a0962e6e3b7db292b979d7f39ae2f870a",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -17.65,
+   "peak_db": -3.09,
+   "mel_cosine_to_A": 0.4377,
+   "mel_cosine_to_B": 0.5962,
+   "mel_l2_shift_from_A": 13.9132
+  },
+  "whisper_heard": "I got down the book and read all I came to read.",
+  "expected_text": "I got down the book and read all I came to read.",
+  "false_friend_pass": true,
+  "id": "jon-twa-33",
+  "text": "I got down the book and read all I came to read.",
+  "carrier": "bulka",
+  "file": "tmb3_01.mp3",
+  "span": [
+   157.04,
+   160.44
+  ],
+  "f0_median_hz": 141.1,
+  "pitch_pass": true,
+  "pass": true
+ },
+ {
+  "output": "jon-twa-34.opus",
+  "output_sha256": "e0657dbad9a951f4f6b6914650b9772cb5d84771e026df5f5e0d26bd7eea496c",
+  "bytes": 14127,
+  "seconds": 3.522,
+  "weights": {
+   "carrier_A": 0.05,
+   "timbre_B": 0.95
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.98,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "tmb3_01.mp3",
+    "sha256": "b8aee640747ee84cb3c38e34d87f75b46ea681f3e30c745295c45d3769893dc5",
+    "span": [
+     258.32,
+     261.78000000000003
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "3f76f7adc713c6c3e5f54779870d9f0a0962e6e3b7db292b979d7f39ae2f870a",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -18.1,
+   "peak_db": -1.76,
+   "mel_cosine_to_A": 0.5156,
+   "mel_cosine_to_B": 0.6131,
+   "mel_l2_shift_from_A": 13.6859
+  },
+  "whisper_heard": "I felt rather hurt about this at first.",
+  "expected_text": "I felt rather hurt about this at first.",
+  "false_friend_pass": true,
+  "id": "jon-twa-34",
+  "text": "I felt rather hurt about this at first.",
+  "carrier": "bulka",
+  "file": "tmb3_01.mp3",
+  "span": [
+   258.44,
+   261.6
+  ],
+  "f0_median_hz": 122.5,
+  "pitch_pass": true,
+  "pass": true
+ },
+ {
+  "output": "jon-twa-36.opus",
+  "output_sha256": "80a7c693fe6041a4f235b84e47bb34cea7ec84989b9ff80e2bf0c5bd2e49a15e",
+  "bytes": 7786,
+  "seconds": 1.887,
+  "weights": {
+   "carrier_A": 0.05,
+   "timbre_B": 0.95
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.98,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "tmb3_01.mp3",
+    "sha256": "b8aee640747ee84cb3c38e34d87f75b46ea681f3e30c745295c45d3769893dc5",
+    "span": [
+     307.02,
+     308.88
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "3f76f7adc713c6c3e5f54779870d9f0a0962e6e3b7db292b979d7f39ae2f870a",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -18.78,
+   "peak_db": -4.81,
+   "mel_cosine_to_A": 0.4225,
+   "mel_cosine_to_B": 0.6205,
+   "mel_l2_shift_from_A": 13.8247
+  },
+  "whisper_heard": "I sat and pondered.",
+  "expected_text": "I sat and pondered.",
+  "false_friend_pass": true,
+  "id": "jon-twa-36",
+  "text": "I sat and pondered.",
+  "carrier": "bulka",
+  "file": "tmb3_01.mp3",
+  "span": [
+   307.14,
+   308.7
+  ],
+  "f0_median_hz": 134.7,
+  "pitch_pass": true,
+  "pass": true
+ },
+ {
+  "output": "jon-twa-38.opus",
+  "output_sha256": "0a073deb2ca86f24f825aaa8dd3a817a51a95a1ebbc0729b519a385f784e38dd",
+  "bytes": 14346,
+  "seconds": 3.602,
+  "weights": {
+   "carrier_A": 0.05,
+   "timbre_B": 0.95
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.98,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "tmb3_01.mp3",
+    "sha256": "b8aee640747ee84cb3c38e34d87f75b46ea681f3e30c745295c45d3769893dc5",
+    "span": [
+     313.88,
+     317.42
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "3f76f7adc713c6c3e5f54779870d9f0a0962e6e3b7db292b979d7f39ae2f870a",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -18.06,
+   "peak_db": -2.15,
+   "mel_cosine_to_A": 0.5146,
+   "mel_cosine_to_B": 0.6623,
+   "mel_l2_shift_from_A": 12.8128
+  },
+  "whisper_heard": "What an acquisition I should be to a class.",
+  "expected_text": "What an acquisition I should be to a class.",
+  "false_friend_pass": true,
+  "id": "jon-twa-38",
+  "text": "What an acquisition I should be to a class.",
+  "carrier": "bulka",
+  "file": "tmb3_01.mp3",
+  "span": [
+   314.0,
+   317.24
+  ],
+  "f0_median_hz": 120.4,
+  "pitch_pass": true,
+  "pass": true
+ },
+ {
+  "output": "jon-twa-39.opus",
+  "output_sha256": "806b154986d6011a7bfaf69bf96e6f89b66bcff9aeb0f6894a67a5f8ed94828f",
+  "bytes": 18686,
+  "seconds": 4.501,
+  "weights": {
+   "carrier_A": 0.05,
+   "timbre_B": 0.95
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.98,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "tmb3_01.mp3",
+    "sha256": "b8aee640747ee84cb3c38e34d87f75b46ea681f3e30c745295c45d3769893dc5",
+    "span": [
+     318.26,
+     322.68
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "3f76f7adc713c6c3e5f54779870d9f0a0962e6e3b7db292b979d7f39ae2f870a",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -18.65,
+   "peak_db": -0.18,
+   "mel_cosine_to_A": 0.3532,
+   "mel_cosine_to_B": 0.612,
+   "mel_l2_shift_from_A": 16.8643
+  },
+  "whisper_heard": "Students would have no need to walk the hospitals if they had me.",
+  "expected_text": "Students would have no need to walk the hospitals if they had me.",
+  "false_friend_pass": true,
+  "id": "jon-twa-39",
+  "text": "Students would have no need to walk the hospitals if they had me.",
+  "carrier": "bulka",
+  "file": "tmb3_01.mp3",
+  "span": [
+   318.38,
+   322.5
+  ],
+  "f0_median_hz": 117.9,
+  "pitch_pass": true,
+  "pass": true
+ },
+ {
+  "output": "jon-twa-40.opus",
+  "output_sha256": "e2ed5b7addb0062fba4f153ae9f8e955d33980a8ebd7a0f5c566ae0a693ee6b5",
+  "bytes": 9082,
+  "seconds": 2.156,
+  "weights": {
+   "carrier_A": 0.05,
+   "timbre_B": 0.95
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.98,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "tmb3_01.mp3",
+    "sha256": "b8aee640747ee84cb3c38e34d87f75b46ea681f3e30c745295c45d3769893dc5",
+    "span": [
+     322.86,
+     324.98
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "3f76f7adc713c6c3e5f54779870d9f0a0962e6e3b7db292b979d7f39ae2f870a",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -18.08,
+   "peak_db": -4.76,
+   "mel_cosine_to_A": 0.3803,
+   "mel_cosine_to_B": 0.4908,
+   "mel_l2_shift_from_A": 13.5788
+  },
+  "whisper_heard": "I was a hospital in myself.",
+  "expected_text": "I was a hospital in myself.",
+  "false_friend_pass": true,
+  "id": "jon-twa-40",
+  "text": "I was a hospital in myself.",
+  "carrier": "bulka",
+  "file": "tmb3_01.mp3",
+  "span": [
+   322.98,
+   324.8
+  ],
+  "f0_median_hz": 140.3,
+  "pitch_pass": true,
+  "pass": true
+ },
+ {
+  "output": "jon-twa-41.opus",
+  "output_sha256": "3d46af85bce7aa837cb364baf3d35a1fd5c56f60cb70f43f74cdbf4b81f5d07e",
+  "bytes": 10530,
+  "seconds": 2.521,
+  "weights": {
+   "carrier_A": 0.05,
+   "timbre_B": 0.95
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.98,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "tmb3_01.mp3",
+    "sha256": "b8aee640747ee84cb3c38e34d87f75b46ea681f3e30c745295c45d3769893dc5",
+    "span": [
+     331.7,
+     334.18
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "3f76f7adc713c6c3e5f54779870d9f0a0962e6e3b7db292b979d7f39ae2f870a",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -18.08,
+   "peak_db": -4.56,
+   "mel_cosine_to_A": 0.5348,
+   "mel_cosine_to_B": 0.5519,
+   "mel_l2_shift_from_A": 12.3794
+  },
+  "whisper_heard": "Then I wondered how long I had to live.",
+  "expected_text": "Then I wondered how long I had to live.",
+  "false_friend_pass": true,
+  "id": "jon-twa-41",
+  "text": "Then I wondered how long I had to live.",
+  "carrier": "bulka",
+  "file": "tmb3_01.mp3",
+  "span": [
+   331.82,
+   334.0
+  ],
+  "f0_median_hz": 133.9,
+  "pitch_pass": true,
+  "pass": true
+ },
+ {
+  "output": "jon-twa-42.opus",
+  "output_sha256": "53a94acb94dd694cf9a576f061265b1843afd89c533ddd2aca14d737951b1bee",
+  "bytes": 8599,
+  "seconds": 2.128,
+  "weights": {
+   "carrier_A": 0.05,
+   "timbre_B": 0.95
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.98,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "tmb3_01.mp3",
+    "sha256": "b8aee640747ee84cb3c38e34d87f75b46ea681f3e30c745295c45d3769893dc5",
+    "span": [
+     334.7,
+     336.8
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "3f76f7adc713c6c3e5f54779870d9f0a0962e6e3b7db292b979d7f39ae2f870a",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -18.2,
+   "peak_db": -5.4,
+   "mel_cosine_to_A": 0.4953,
+   "mel_cosine_to_B": 0.593,
+   "mel_l2_shift_from_A": 12.6744
+  },
+  "whisper_heard": "I try to examine myself.",
+  "expected_text": "I tried to examine myself.",
+  "false_friend_pass": false,
+  "id": "jon-twa-42",
+  "text": "I tried to examine myself.",
+  "carrier": "bulka",
+  "file": "tmb3_01.mp3",
+  "span": [
+   334.82,
+   336.62
+  ],
+  "f0_median_hz": 127.9,
+  "pitch_pass": true,
+  "pass": false
+ },
+ {
+  "output": "jon-twa-43.opus",
+  "output_sha256": "205e5d8faa9a4277433e8ab4c84664bf0937eaceeb892b78318106158c35b7c9",
+  "bytes": 11208,
+  "seconds": 2.705,
+  "weights": {
+   "carrier_A": 0.05,
+   "timbre_B": 0.95
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.98,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "tmb3_01.mp3",
+    "sha256": "b8aee640747ee84cb3c38e34d87f75b46ea681f3e30c745295c45d3769893dc5",
+    "span": [
+     339.2,
+     341.86
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "3f76f7adc713c6c3e5f54779870d9f0a0962e6e3b7db292b979d7f39ae2f870a",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -17.9,
+   "peak_db": -3.95,
+   "mel_cosine_to_A": 0.4791,
+   "mel_cosine_to_B": 0.5611,
+   "mel_l2_shift_from_A": 13.5177
+  },
+  "whisper_heard": "I could not at first feel any pulse at all.",
+  "expected_text": "I could not at first feel any pulse at all.",
+  "false_friend_pass": true,
+  "id": "jon-twa-43",
+  "text": "I could not at first feel any pulse at all.",
+  "carrier": "bulka",
+  "file": "tmb3_01.mp3",
+  "span": [
+   339.32,
+   341.68
+  ],
+  "f0_median_hz": 148.2,
+  "pitch_pass": true,
+  "pass": true
+ },
+ {
+  "output": "jon-twa-35.opus",
+  "output_sha256": "b43f623fe5ca8314b796edbd77e4520482d53dd7bcca111ba1dc2ac1acad0364",
+  "bytes": 12201,
+  "seconds": 2.99,
+  "weights": {
+   "carrier_A": 0.05,
+   "timbre_B": 0.95
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.98,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "tmb3_01.mp3",
+    "sha256": "b8aee640747ee84cb3c38e34d87f75b46ea681f3e30c745295c45d3769893dc5",
+    "span": [
+     262.32,
+     265.26
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "3f76f7adc713c6c3e5f54779870d9f0a0962e6e3b7db292b979d7f39ae2f870a",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -17.67,
+   "peak_db": -3.86,
+   "mel_cosine_to_A": 0.478,
+   "mel_cosine_to_B": 0.638,
+   "mel_l2_shift_from_A": 13.2788
+  },
+  "whisper_heard": "It seems somewhat to be a sort of slight.",
+  "expected_text": "It seemed somehow to be a sort of slight.",
+  "false_friend_pass": false,
+  "id": "jon-twa-35",
+  "text": "It seemed somehow to be a sort of slight.",
+  "carrier": "bulka",
+  "file": "tmb3_01.mp3",
+  "span": [
+   262.44,
+   265.08
+  ],
+  "f0_median_hz": 188.3,
+  "pitch_pass": false,
+  "pass": false
+ },
+ {
+  "output": "jon-twa-37.opus",
+  "output_sha256": "c99d195932eb373ddf3454f1ca6e0bb7dbd75c13fa4b6ad4a1faf132ff0edbd7",
+  "bytes": 19444,
+  "seconds": 4.725,
+  "weights": {
+   "carrier_A": 0.05,
+   "timbre_B": 0.95
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.98,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "tmb3_01.mp3",
+    "sha256": "b8aee640747ee84cb3c38e34d87f75b46ea681f3e30c745295c45d3769893dc5",
+    "span": [
+     309.54,
+     314.18
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "3f76f7adc713c6c3e5f54779870d9f0a0962e6e3b7db292b979d7f39ae2f870a",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -18.26,
+   "peak_db": -0.47,
+   "mel_cosine_to_A": 0.3932,
+   "mel_cosine_to_B": 0.6682,
+   "mel_l2_shift_from_A": 15.1889
+  },
+  "whisper_heard": "I thought, what interesting case I must be from a medical point of view.",
+  "expected_text": "I thought, what an interesting case I must be from a medical point of view.",
+  "false_friend_pass": false,
+  "id": "jon-twa-37",
+  "text": "I thought, what an interesting case I must be from a medical point of view.",
+  "carrier": "bulka",
+  "file": "tmb3_01.mp3",
+  "span": [
+   309.66,
+   314.0
+  ],
+  "f0_median_hz": 142.7,
+  "pitch_pass": true,
+  "pass": false
+ }
+]

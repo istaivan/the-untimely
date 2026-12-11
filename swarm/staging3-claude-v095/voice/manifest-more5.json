@@ -1,0 +1,210 @@
+[
+ {
+  "output": "counsel-twin-brother.opus",
+  "output_sha256": "95e35ac76ec275d4a537f674677bf9d0f2c3d7e604775b4f6aa821ecbe98edf0",
+  "bytes": 17860,
+  "seconds": 4.213,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_03.mp3",
+    "sha256": "09c077ae1a0a36e0104f8351791e9d0860115d30fc274895237c93dac370c5a8",
+    "span": [
+     177.36,
+     181.33
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -19.81,
+   "peak_db": -1.82,
+   "mel_cosine_to_A": 0.67,
+   "mel_cosine_to_B": 0.9478,
+   "mel_l2_shift_from_A": 6.1489
+  },
+  "whisper_heard": "Rectitude is a twin brother to Valor, another martial virtue.",
+  "expected_text": "Rectitude is a twin brother to valor, another martial virtue.",
+  "false_friend_pass": true,
+  "id": "counsel-twin-brother",
+  "text": "Rectitude is a twin brother to valor, another martial virtue.",
+  "carrier": "availle",
+  "seg": [
+   "availle_03.mp3",
+   439,
+   448
+  ]
+ },
+ {
+  "output": "counsel-modesty.opus",
+  "output_sha256": "2e914e6750f8a24c9f7bf43cf8151176eb9ae20e349c0132c0759d47fc633c4d",
+  "bytes": 29168,
+  "seconds": 6.888,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_06.mp3",
+    "sha256": "a6f7a342fe4608a7dee0dc41eefa9e9a0f46ed009ac1292e88c050779b0f472e",
+    "span": [
+     37.38,
+     43.87
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.53,
+   "peak_db": -2.19,
+   "mel_cosine_to_A": 0.5825,
+   "mel_cosine_to_B": 0.9521,
+   "mel_l2_shift_from_A": 4.79
+  },
+  "whisper_heard": "Modesty and complacence, actuated by respect for others' feelings, are at the root of politeness.",
+  "expected_text": "Modesty and complacence, actuated by respect for others' feelings, are at the root of politeness",
+  "false_friend_pass": true,
+  "id": "counsel-modesty",
+  "text": "Modesty and complacence, actuated by respect for others' feelings, are at the root of politeness",
+  "carrier": "availle",
+  "seg": [
+   "availle_06.mp3",
+   70,
+   84
+  ]
+ },
+ {
+  "output": "counsel-empty-form.opus",
+  "output_sha256": "763c2de0a3f3d4f38a3ade73e05ea63e40b510088022255801b05774fae2371e",
+  "bytes": 27551,
+  "seconds": 6.593,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_07.mp3",
+    "sha256": "f57f7ae75c7df73f617025fd48840f52f86d1ddc55d56e0c29901660d661cdbd",
+    "span": [
+     245.62,
+     251.83
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -20.57,
+   "peak_db": -1.1,
+   "mel_cosine_to_A": 0.8203,
+   "mel_cosine_to_B": 0.9395,
+   "mel_l2_shift_from_A": 3.306
+  },
+  "whisper_heard": "To sacrifice truth merely for the sake of politeness was regarded as an empty form.",
+  "expected_text": "To sacrifice truth merely for the sake of politeness was regarded as an empty form",
+  "false_friend_pass": true,
+  "id": "counsel-empty-form",
+  "text": "To sacrifice truth merely for the sake of politeness was regarded as an empty form",
+  "carrier": "availle",
+  "seg": [
+   "availle_07.mp3",
+   555,
+   569
+  ]
+ },
+ {
+  "output": "counsel-positive-ideal.opus",
+  "output_sha256": "d51051d600af98b3de4f04accb0b2cf297575cfb2dfe8d7af9c97fa3a601e344",
+  "bytes": 31391,
+  "seconds": 7.509,
+  "weights": {
+   "carrier_A": 0.1,
+   "timbre_B": 0.9
+  },
+  "normalization": {
+   "f0_semitones": 0.0,
+   "formant_scale": 1.0,
+   "tempo_scale": 0.94,
+   "loudnorm_lufs": -18.0
+  },
+  "sources": {
+   "A": {
+    "file": "availle_11.mp3",
+    "sha256": "f63f0597542c182f0c92c2941d2dcc5306c243d7215cc573a48fc3fe04da1803",
+    "span": [
+     542.74,
+     549.81
+    ]
+   },
+   "B": {
+    "file": "timbre.wav",
+    "sha256": "75ad62e188f307c3ec48634c4d43bb01a9c6f6e8eacd5b4ac4db976f0afd1962",
+    "span": [
+     null,
+     null
+    ]
+   }
+  },
+  "metrics": {
+   "rms_db": -21.18,
+   "peak_db": 0.73,
+   "mel_cosine_to_A": 0.7198,
+   "mel_cosine_to_B": 0.9286,
+   "mel_l2_shift_from_A": 4.2161
+  },
+  "whisper_heard": "We must recognize in each virtue its own positive excellence and follow its positive ideal.",
+  "expected_text": "We must recognize in each virtue its own positive excellence and follow its positive ideal",
+  "false_friend_pass": true,
+  "id": "counsel-positive-ideal",
+  "text": "We must recognize in each virtue its own positive excellence and follow its positive ideal",
+  "carrier": "availle",
+  "seg": [
+   "availle_11.mp3",
+   1280,
+   1294
+  ]
+ }
+]

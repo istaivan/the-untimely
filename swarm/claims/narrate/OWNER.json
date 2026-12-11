@@ -1,0 +1,16 @@
+{
+  "lane": "narrate",
+  "owner": "cursor",
+  "pid": null,
+  "writes": [
+    "swarm/CHECKLIST.md",
+    "swarm/SWARM_STATUS.txt",
+    "swarm/README.md",
+    "swarm/watch",
+    "swarm/reports/post050-split.md"
+  ],
+  "task": "narrate Codex primary on 0.50; no game writes; post-ship split is a proposal",
+  "claimedAt": 1796754809886,
+  "heartbeat": 1796754809886,
+  "status": "working"
+}
